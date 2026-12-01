@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T04:18:06Z",
-  "lastAttemptAt": "2026-12-01T04:18:06Z",
-  "lastSuccessfulUpdate": "2026-12-01T04:18:06Z",
-  "status": "current",
+  "generatedAt": "2026-12-01T08:18:11Z",
+  "lastAttemptAt": "2026-12-01T08:18:11Z",
+  "lastSuccessfulUpdate": "2026-12-01T08:18:11Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 41,
+  "articleCount": 45,
   "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-01T04:18:05Z",
-      "lastSuccessAt": "2026-12-01T04:18:05Z",
-      "articlesRetrieved": 35,
-      "responseTimeMs": 631,
+      "lastAttemptAt": "2026-12-01T08:18:11Z",
+      "lastSuccessAt": "2026-12-01T08:18:11Z",
+      "articlesRetrieved": 32,
+      "responseTimeMs": 220,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-01T04:18:05Z",
-      "lastSuccessAt": "2026-12-01T04:18:05Z",
+      "lastAttemptAt": "2026-12-01T08:18:11Z",
+      "lastSuccessAt": "2026-12-01T08:18:11Z",
       "articlesRetrieved": 140,
-      "responseTimeMs": 362,
+      "responseTimeMs": 285,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,26 +38,56 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-01T04:18:05Z",
-      "lastSuccessAt": "2026-12-01T04:18:05Z",
-      "articlesRetrieved": 8,
-      "responseTimeMs": 355,
+      "lastAttemptAt": "2026-12-01T08:18:11Z",
+      "lastSuccessAt": "2026-12-01T08:18:11Z",
+      "articlesRetrieved": 10,
+      "responseTimeMs": 389,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-01T04:18:05Z",
-      "lastSuccessAt": "2026-12-01T04:18:05Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 560,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-01T08:18:11Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
+    {
+      "id": "f52f38e8027e81c2327a6ea8",
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "translatedTitle": null,
+      "description": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw8083nzje0jo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T04:33:47Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "43364886baab2539e2f3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.7472
+    },
     {
       "id": "238b179b958a9de7050f79ac",
       "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
@@ -78,7 +108,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -86,15 +116,75 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 8.71371
+      "rankingScore": 8.01413
     },
     {
-      "id": "1ed76a7b389d3e6433ab6fb5",
-      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "id": "7e88336b4d921189fc422e27",
+      "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
       "translatedTitle": null,
-      "description": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cmx28pdqp3r3o?at_campaign=rss&at_medium=RSS",
+      "description": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’ Business live – latest updates Thames Water’s creditors have revealed their final rescue offer for the stricken utility after months of talks to try to avoid the government stepping in and taking it under public control. Britain’s largest water company by customers would receive an equity investment of £3.5bn and access to more than £6.5bn in new debt from its creditors, according to a st",
+      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T08:10:02Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b3d078a6178895cfcd239ae81920aad6e2ad6b6e/2065_28_3401_2722/master/3401.jpg?width=140&quality=85&auto=format&fit=max&s=d5b8e597ce2067b522f23c4817ddae81",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cdb1f1abc7d07360c1a2",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.52339
+    },
+    {
+      "id": "f0f7432cad36fdd7cf21c02f",
+      "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
+      "translatedTitle": null,
+      "description": "Once again, developing countries were being asked to take climate action without the means to do so. The UK, uniquely, could break that deadlock The failure of the UN climate summit should prompt soul-searching in the Labour party. After two weeks of negotiations, governments were unable to agree a way forward on some of the most pressing issues facing humanity. At the heart of the impasse was a familiar problem: developing countries are being asked to accelerate climate action while being denie",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T08:00:17Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/309a25d4a73054b623a6d398f5da934a9f547d1e/497_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=472fcec5158e3e97a0a18ae709ca0c8f",
+      "imageAlt": null,
+      "category": "Science & Health",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f587a646dea029f7bfdf",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.50377
+    },
+    {
+      "id": "0a23bb5f96df36d2c1c417e6",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "translatedTitle": null,
+      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -103,20 +193,320 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-01T01:21:27Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/984a/live/f3e1ecb0-eced-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-01T07:59:30Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
       "imageAlt": null,
-      "category": "Technology",
+      "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5a6ef358e649da7f223f",
+      "clusterId": "96a98a707a496f609828",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.47803
+      "rankingScore": 7.4222
+    },
+    {
+      "id": "a0bbf888d22b7a86e65b38c4",
+      "title": "Who won and what stars wore to the Fashion Awards 2026",
+      "translatedTitle": null,
+      "description": "Paloma Faith, Louis Partridge, Winnie Harlow and others show off their looks at London's Royal Albert Hall.",
+      "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmze7604xre3o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T07:11:28Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a2/live/de44f4c0-ed00-11f1-99a1-253766e7ad8b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ce0d7fa9211bc5370f7c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.32815
+    },
+    {
+      "id": "4a294a9570a8738c6dd62ef5",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "translatedTitle": null,
+      "description": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cv5y1pzre737o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T06:12:20Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1e18a662af3c2a59163d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.21795
+    },
+    {
+      "id": "7df3b0189842feaa2c17ab0c",
+      "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+      "translatedTitle": null,
+      "description": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+      "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/videos/cxj05enzn707o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T06:00:29Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc4e/live/71fe9250-ed58-11f1-99a1-253766e7ad8b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "01e6a0306f17e5b1af9e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.19659
+    },
+    {
+      "id": "ef5d59b3bef204c3af0cd2e1",
+      "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+      "translatedTitle": null,
+      "description": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T06:00:15Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d219/live/12cc6f30-eca6-11f1-99a1-253766e7ad8b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "76fb836d139d051a1a94",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.19617
+    },
+    {
+      "id": "4c3a536b50f80c56ac4e8205",
+      "title": "Trinity review – Jed Mercurio’s nuclear thriller is so terrible it’s criminal",
+      "translatedTitle": null,
+      "description": "He may have written some of the most magisterial TV around, but this submarine-based drama is derivative tosh. Let’s hope he pulls it out of the bag for the new Line of Duty Do you know the Latin expression Ex pede Herculem? It’s useful. It means “from the foot we may infer Hercules”. In other words: from a part we get a very good sense of the whole. The protagonist of Jed Mercurio’s new offering, Trinity, is Webb Preston. “Webb” as in, “You’re kidding me? As no one has or should ever be called?",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T08:01:17Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/98f6f58e010313f9f2a434ae17d6f4044fde843a/1200_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=69049a046ccd5d162c7797ce0b825081",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e73ffc0193648ff640d9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.15578
+    },
+    {
+      "id": "053574de78589efea8049fb2",
+      "title": "Clinics offering ‘permanent butt lifts’ using unsafe quantities of hormone injections",
+      "translatedTitle": null,
+      "description": "Guardian investigation finds procedure using large quantities of liquid containing progesterone, which experts warn could be fatal Clinics are offering “permanent butt lifts” involving hormone injections not licensed for cosmetic use, in quantities far larger than is recommended to be safe, a Guardian investigation has found. A package listed by one clinic offered the procedure using 4 litres of liquid containing progesterone. Experts warn the procedure could be fatal. Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/clinics-offering-permanent-butt-lifts-using-unsafe-quantities-of-hormone-injections",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/01/clinics-offering-permanent-butt-lifts-using-unsafe-quantities-of-hormone-injections",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T08:00:17Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/8fb88dfcae8de31deb1991b56aae0f0dce51d4ae/487_314_4131_3305/master/4131.jpg?width=140&quality=85&auto=format&fit=max&s=c6db822245bd100d3e12fb5f1efaad19",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9736bd8ce8257549fb12",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.15377
+    },
+    {
+      "id": "3639281e60de3c4d52e74616",
+      "title": "‘Channel 4 is platforming paedophiles’: survivors of childhood sexual abuse on harm of Huw Edwards documentary",
+      "translatedTitle": null,
+      "description": "Survivors say broadcaster’s documentary undoes their work to get voices heard and compounds victims’ trauma A survivor of childhood sexual abuse whose story was told in a Channel 4 documentary has accused the broadcaster of taking away her agency with its programme about Huw Edwards. Laura Hughes is one of three women whose case was disclosed in the Guardian when they combined to bring their rapist, Martin Butler, to justice decades after they were abused by him. All three decided to waive their",
+      "url": "https://www.theguardian.com/media/2026/dec/01/survivors-childhood-sexual-abuse-huw-edwards-documentary-channel-4",
+      "canonicalUrl": "https://theguardian.com/media/2026/dec/01/survivors-childhood-sexual-abuse-huw-edwards-documentary-channel-4",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T07:52:02Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/be24a87c0b13da8ae930886d38cf482d2f369573/1059_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=306be4b6622a34dc7c1d8d311c00a426",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "003f79a95c494dc33e52",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.13731
+    },
+    {
+      "id": "b86ef8d71ca24a21c5375aca",
+      "title": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite – business live",
+      "translatedTitle": null,
+      "description": "One estate agent says ‘Christmas has arrived early’ in quiet month; oil prices rise nearly 2% as attacks increase in strait of Hormuz Thames Water’s creditors have revealed their final rescue offer for the stricken utility after months of talks to try to avoid the government stepping in and taking it under public control. Britain’s largest water company by customers would receive an equity investment of £3.5bn and access to more than £6.5bn in new debt from its creditors, according to a statemen",
+      "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+      "canonicalUrl": "https://theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T07:40:36Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c6b38180f65f68ad20b0f5be58191c2bcc288d7a/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=f36238bd08cead31eaab2aa0b1ec0ac8",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d619fa31abca8f6a491b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.11469
+    },
+    {
+      "id": "5c849cdd0dd0104f03b46b71",
+      "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+      "translatedTitle": null,
+      "description": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address Every year, pollution season arrives in Delhi like clockwork, just before Diwali. An acrid haze envelops the city, as if a Mordor-esque filter has been laid over the sky. Emergency measures (the Graded Response Action Plan, or Grap in technocratic-speak) are imposed: construction sites are shut, coal-based tandoors",
+      "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+      "canonicalUrl": "https://theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T07:30:16Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/a5bfa206190fd60915d1264fe88fd91047c29d7c/204_0_2054_1643/master/2054.jpg?width=140&quality=85&auto=format&fit=max&s=5240fe1a3848e44e6fb610e2deebb494",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d8dc05dcab792f5ecf90",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.09446
+    },
+    {
+      "id": "1f3c8a8668bb08780dcd507a",
+      "title": "The best history and politics books of 2026",
+      "translatedTitle": null,
+      "description": "Tragic personal histories of the Russia-Ukraine and Syrian civil wars; the rise of the Nazi regime in Germany; a dark investigation into a young man’s death in London and a prize-winning study of Alexander the Great Some years pass almost without being noticed, others produce major events and inspire memorable works of history, recent or otherwise. It looks as though 2026 may be one of the more consequential, with the stunning rebuttal of Trumpism in the US and the rise and fading of populism (i",
+      "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+      "canonicalUrl": "https://theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T07:00:18Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c28b5740942a85973602fca340740ffd6d82f65a/0_274_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=af0a08ce7bd1bba1e9078a2a4f74ebb4",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8c53c2c0d0eb38fd0eae",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.03687
     },
     {
       "id": "505b25ecaba4d9e053d9ec2a",
@@ -145,74 +535,44 @@
       "clusterId": "399f44d7ba1e3a88e47d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.23057
+      "rankingScore": 6.83576,
+      "related": []
     },
     {
-      "id": "df3dcfd7b3b036753bc91bb6",
-      "title": "US issues rare warning over risks of doing business in China",
+      "id": "e1ac51be7eefb5cc6da45ff7",
+      "title": "Why Last Christmas by Wham! could help save a life",
       "translatedTitle": null,
-      "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm8x012rged9o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
+      "description": "Last Christmas by Wham! could save a life, health experts say.",
+      "url": "https://news.sky.com/story/why-last-christmas-by-wham-could-help-save-a-life-13618600",
+      "canonicalUrl": "https://news.sky.com/story/why-last-christmas-by-wham-could-help-save-a-life-13618600",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-01T01:55:03Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+      "publishedAt": "2026-12-01T03:13:00Z",
+      "imageUrl": "https://e3.365dm.com/21/01/1920x1080/skynews-wham-george-michael_5224120.jpg?20250423123417",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "cc1dab0867e143127f4e",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.18706
-    },
-    {
-      "id": "e3457f22a1fd4e0836d2d594",
-      "title": "US judge pauses Fort Hood attacker's planned execution",
-      "translatedTitle": null,
-      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cw30gv1myq3vo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:21:48Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "9894bb59934f4dfc8609",
+      "clusterId": "6cdfc8de2571f01e77d9",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
         {
-          "id": "0223f770fe8ee3e43df23402",
-          "title": "Firing squad execution of Fort Hood shooter blocked by judge with three days to spare",
+          "id": "beb1a9dfe12f753d13cac452",
+          "title": "The surprising way ‘Last Christmas’ by Wham! could save lives",
           "translatedTitle": null,
-          "description": "Nidal Malik Hasan will have time to prepare a petition arguing against his death sentence",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/nidal-hasan-fort-hood-firing-squad-execution-b3094237.html",
-          "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/nidal-hasan-fort-hood-firing-squad-execution-b3094237.html",
+          "description": "‘Last Christmas’ is around 108 beats per minute – perfect timing for CPR",
+          "url": "https://www.independent.co.uk/arts-entertainment/music/news/wham-last-christmas-cpr-bpm-b3094053.html",
+          "canonicalUrl": "https://independent.co.uk/arts-entertainment/music/news/wham-last-christmas-cpr-bpm-b3094053.html",
           "sourceName": "The Independent",
           "sourceDomain": "independent.co.uk",
           "sourceCountry": "GB",
@@ -221,8 +581,8 @@
             "GB"
           ],
           "language": "en",
-          "publishedAt": "2026-12-01T02:03:03Z",
-          "imageUrl": "https://static.independent.co.uk/2026/11/30/08/2026-11-29T210623Z_610329559_RC2XXOAY4MOG_RTRMADP_3_USA-MILITARY-EXECUTION.JPG?width=1200&auto=webp&trim=0%2C2%2C0%2C2",
+          "publishedAt": "2026-12-01T00:01:58Z",
+          "imageUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2012/11/05/14/image2571439330141760419.jpg?width=1200&auto=webp&crop=3%3A2",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
@@ -230,14 +590,15 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "9894bb59934f4dfc8609",
+          "clusterId": "6cdfc8de2571f01e77d9",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "firing squad execution of fort hood shooter blocked by judge with three days to spare"
+          "rankingScore": 5.28549,
+          "normalizedTitle": "the surprising way last christmas by wham could save lives",
+          "sourceQuality": 1.0
         }
       ],
-      "rankingScore": 7.07765
+      "rankingScore": 6.69839
     },
     {
       "id": "34afff63e94de8ace6e5a5cb",
@@ -266,8 +627,8 @@
       "clusterId": "749d19e972b3f412ed98",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.05865
+      "rankingScore": 6.62834,
+      "related": []
     },
     {
       "id": "d3688671c55a76001b99d826",
@@ -296,42 +657,12 @@
       "clusterId": "0b590f9f3f43b2c3cb0e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.032
+      "rankingScore": 6.607,
+      "related": []
     },
     {
-      "id": "3d030c66460b0510c5a5a72a",
-      "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
-      "translatedTitle": null,
-      "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools and warned that some public websites and services may temporarily be taken offline",
-      "url": "https://www.independent.co.uk/news/toronto-canada-b3094275.html",
-      "canonicalUrl": "https://independent.co.uk/news/toronto-canada-b3094275.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T02:24:05Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/02/Canada_Politics_33462.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d46dd3d7f055131810dd",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.87956
-    },
-    {
-      "id": "a7a3113df1af6d45e884ecdb",
-      "title": "Defence sec unveiling reforms to make the UK 'warfighting ready'",
+      "id": "b36601ffeb87b04463cbd187",
+      "title": "Streeting unveiling reforms to make the UK 'warfighting ready'",
       "translatedTitle": null,
       "description": "Defence Secretary Wes Streeting is set to announce reforms aimed at making the country's defence industry \"warfighting ready\".",
       "url": "https://news.sky.com/story/defence-secretary-unveiling-reforms-to-make-the-uk-warfighting-ready-13618599",
@@ -345,259 +676,49 @@
       ],
       "language": "en",
       "publishedAt": "2026-12-01T01:27:00Z",
-      "imageUrl": "https://e3.365dm.com/26/11/1920x1080/skynews-army-uk-military-reserves_7416867.jpg?20261126091201",
+      "imageUrl": "https://e3.365dm.com/26/11/1920x1080/skynews-wesstreeting-labour_7395328.jpg?20261102212817",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "2d3d6df72b06799aa8e2",
+      "clusterId": "5bf4b39a184ebcaffd91",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.49336,
+      "related": []
+    },
+    {
+      "id": "c15aab8b400b46f19c6d38ff",
+      "title": "Judge halts firing squad execution of mass killer",
+      "translatedTitle": null,
+      "description": "The planned firing squad execution of an ex-US army psychiatrist who killed 13 people on a military base has been temporarily halted by a federal judge - just days before it was due to take place.",
+      "url": "https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595",
+      "canonicalUrl": "https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T04:05:00Z",
+      "imageUrl": "https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261009002435",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a2d8baa9c01e9d545b4b",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.86765
-    },
-    {
-      "id": "585fece351435f0566ef09de",
-      "title": "Two children die hours after father drowns in Sydney, with mother later pulled from water",
-      "translatedTitle": null,
-      "description": "Discovery of woman’s body in water near Wedding Cake Rock led to police finding two children dead in a south-Sydney unit Get our breaking news email, free app or daily news podcast Police are investigating the deaths of a family of four after a woman and two children were found dead in Sydney on Monday and a fisherman drowned off a popular beach on Sunday. Emergency services were called to Wedding Cake Rock in the Royal national park about 2.30pm Monday after reports of a woman’s body in the wat",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
-      "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:45:18Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=f6da041b0a7843f628340f4ba53d4c40",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "43e9860003b50d972931",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.79654
-    },
-    {
-      "id": "206c24eb49584bf6ca323858",
-      "title": "Prediction markets give an ominous warning that Trump is about to lose a lot of ‘yes men’",
-      "translatedTitle": null,
-      "description": "Any new departures could leave key roles unfilled for months, with nearly 100 Senate-confirmed Cabinet leadership positions already vacant and only 29 nominees pending",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cabinet-exits-prediction-markets-b3094207.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-cabinet-exits-prediction-markets-b3094207.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T01:27:50Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/30/22/2306499269..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "69a0f0134a9686e0f9e1",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.7791
-    },
-    {
-      "id": "e581643dbb249bc8f48005a8",
-      "title": "Russell Brand accuser left ‘devastated’ after comedian’s rape acquittal",
-      "translatedTitle": null,
-      "description": "Saima Afzal, known only as ‘Woman A’ during the trial, has now revealed her identity, saying she regretted coming forward with her allegations ‘almost immediately’",
-      "url": "https://www.independent.co.uk/news/uk/crime/russell-brand-saima-afzal-acquittal-b3094247.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/crime/russell-brand-saima-afzal-acquittal-b3094247.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:47:02Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/0/35/Saima-Afzal.jpeg?width=1200&auto=webp&trim=0%2C22%2C0%2C657",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "eb57f3aca87ed7b6372f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.70944,
-      "related": []
-    },
-    {
-      "id": "74264d76a95482b883ed368c",
-      "title": "Argentina greenlights $24 billion gas export project as Iran war shakes markets",
-      "translatedTitle": null,
-      "description": "Argentina is betting big on natural gas",
-      "url": "https://www.independent.co.uk/news/argentina-javier-milei-eni-iran-patagonia-b3094264.html",
-      "canonicalUrl": "https://independent.co.uk/news/argentina-javier-milei-eni-iran-patagonia-b3094264.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:42:01Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/00/Paraguay_Argentina_57_41.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ee9df692d929dd1bc42a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.70105
-    },
-    {
-      "id": "590692fb0167ad90df4728b6",
-      "title": "Building an emergency fund is hardest in these five states",
-      "translatedTitle": null,
-      "description": "Fewer than half of Americans have enough savings to last three months without a paycheck",
-      "url": "https://www.independent.co.uk/us/money/emergency-fund-most-difficult-states-b3094199.html",
-      "canonicalUrl": "https://independent.co.uk/us/money/emergency-fund-most-difficult-states-b3094199.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:01:47Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/30/21/148312765..?width=1200&auto=webp&trim=0%2C70%2C0%2C70",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "79bf52320dec0de2130d",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.63519,
-      "related": []
-    },
-    {
-      "id": "db3a5bb892bf3235d124c8b4",
-      "title": "UK shop prices rising at fastest rate for two years ahead of Christmas – figures",
-      "translatedTitle": null,
-      "description": "The increase was partly linked to accelerating food price inflation, which rose to 3.3% for November.",
-      "url": "https://www.independent.co.uk/news/business/fruit-helen-dickinson-brc-government-b3094251.html",
-      "canonicalUrl": "https://independent.co.uk/news/business/fruit-helen-dickinson-brc-government-b3094251.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:01:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/00/a1bcc36f20b167efa580264e3aab79f3Y29udGVudHNlYXJjaGFwaSwxNzk2MTM3MTgz-2.85380458.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f2d50e1ae1bf385cc735",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.63393,
-      "related": []
-    },
-    {
-      "id": "bd1d4bd09626e46d0e2a9bc1",
-      "title": "New stamps celebrate top football clubs",
-      "translatedTitle": null,
-      "description": "Royal Mail worked closely with clubs to curate a selection of images that capture their history.",
-      "url": "https://www.independent.co.uk/news/business/royal-mail-bobby-robson-arsenal-manchester-city-newcastle-b3094252.html",
-      "canonicalUrl": "https://independent.co.uk/news/business/royal-mail-bobby-robson-arsenal-manchester-city-newcastle-b3094252.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:01:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/00/28173058-02c9ece5-f96e-40c0-9352-a41b44a88ea2.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4e0ab0ee0497e98eea81",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.63393,
-      "related": []
-    },
-    {
-      "id": "ff4b4df2b9812706a803528e",
-      "title": "Nearly half of Britons use AI for mental health support, poll shows",
-      "translatedTitle": null,
-      "description": "Experts warned AI chatbots must be subject to ‘rigorous testing’ in order to give safe advice",
-      "url": "https://www.independent.co.uk/news/uk/home-news/ai-chatbot-mental-health-support-uk-b3093981.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/ai-chatbot-mental-health-support-uk-b3093981.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:01:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/10/23/15/01M5ME70VXM1TZPWS7PGW3H7QM.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "81cef1b5058cabc77eb0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.63393,
-      "related": []
+      "rankingScore": 5.3802
     },
     {
       "id": "cdb03b4753dc654413e4f69e",
@@ -619,7 +740,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -627,7 +748,67 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.71743
+      "rankingScore": 5.35713
+    },
+    {
+      "id": "4598dc08622c3e9d940c3cc7",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "translatedTitle": null,
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmlywr43871do?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T00:04:39Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3ab6010676d99fae0348",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.30299
+    },
+    {
+      "id": "de520a8b51dc44aff72adcd0",
+      "title": "Vital pancreatic cancer drug supplies improve after shortage",
+      "translatedTitle": null,
+      "description": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm4gnp09x24lo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T00:04:19Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc5/live/53f96600-ed0c-11f1-99b6-a35a62fa4264.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f5482dfff2df898eac94",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.30256
     },
     {
       "id": "e6c589150ff0c0bf328f49e8",
@@ -656,14 +837,14 @@
       "clusterId": "4eceb68054f132fbafd7",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71462
+      "rankingScore": 5.28312,
+      "related": []
     },
     {
       "id": "cb297fdf5eed214fa70ee6cf",
       "title": "Haloti Ngata: Super Bowl champion and ‘gentle’ Ravens legend dies at age of 42",
       "translatedTitle": null,
-      "description": "Agent says former player died on Monday Defensive tackle was a five-time Pro Bowler Haloti Ngata, one of the greatest defensive tackles of his generation, has died at the age of 42. A cause of death has not been released. “We are stunned and heartbroken by the devastating news of Haloti Ngata’s sudden passing,” his former team, the Baltimore Ravens, said in a statement on Monday night. “Words cannot adequately express the love and respect we have for Haloti, who was one of the greatest men to ev",
+      "description": "Ravens pay tribute to ‘exceptional character’ Defensive tackle was a five-time Pro Bowler Haloti Ngata, one of the greatest defensive tackles of his generation, has died at the age of 42. A cause of death has not been released. “We are stunned and heartbroken by the devastating news of Haloti Ngata’s sudden passing,” his former team, the Baltimore Ravens, said in a statement on Monday night. “Words cannot adequately express the love and respect we have for Haloti, who was one of the greatest men",
       "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
       "canonicalUrl": "https://theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
       "sourceName": "The Guardian",
@@ -679,15 +860,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "1ac8d9f610d907244c11",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.66918
+      "rankingScore": 5.26468,
+      "related": []
     },
     {
       "id": "575c87af736c0df6eee7018c",
@@ -716,68 +897,8 @@
       "clusterId": "05e5e411d0af1dca7238",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.66822
-    },
-    {
-      "id": "4598dc08622c3e9d940c3cc7",
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-      "translatedTitle": null,
-      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cmlywr43871do?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:04:39Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png",
-      "imageAlt": null,
-      "category": "Technology",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "3ab6010676d99fae0348",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.6498
-    },
-    {
-      "id": "de520a8b51dc44aff72adcd0",
-      "title": "Vital pancreatic cancer drug supplies improve after shortage",
-      "translatedTitle": null,
-      "description": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm4gnp09x24lo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:04:19Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc5/live/53f96600-ed0c-11f1-99b6-a35a62fa4264.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f5482dfff2df898eac94",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.64927
+      "rankingScore": 5.24597,
+      "related": []
     },
     {
       "id": "fa958645bd8be22bf18b7f79",
@@ -799,15 +920,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "926f53a001c0261689e3",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.59969
+      "rankingScore": 5.20904,
+      "related": []
     },
     {
       "id": "a45bb430934505d507eed29e",
@@ -836,8 +957,8 @@
       "clusterId": "fa3d38cbd288151ab558",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.55889
+      "rankingScore": 5.15844,
+      "related": []
     },
     {
       "id": "e63206900b2c1c79ebb627ae",
@@ -866,8 +987,8 @@
       "clusterId": "f511b1116f98f02a7b55",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.43506
+      "rankingScore": 5.05929,
+      "related": []
     },
     {
       "id": "95d31c22f3ac4eab18f7c72b",
@@ -896,8 +1017,8 @@
       "clusterId": "63f7fe66ce4723786b54",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.42149
+      "rankingScore": 5.04843,
+      "related": []
     },
     {
       "id": "8ca3aa65c4fce00d7166cd2a",
@@ -926,8 +1047,8 @@
       "clusterId": "0c0c1cb5795ced951349",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.414
+      "rankingScore": 5.04243,
+      "related": []
     },
     {
       "id": "91146ffb9280df726adf836f",
@@ -956,8 +1077,8 @@
       "clusterId": "c7b434adbdedb62c2434",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40264
+      "rankingScore": 5.03333,
+      "related": []
     },
     {
       "id": "fa780cc45928b4d05acd02ce",
@@ -979,14 +1100,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "e9127ad2a39227546099",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.37412,
+      "rankingScore": 5.02844,
       "related": []
     },
     {
@@ -1009,15 +1130,45 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
+      "retrievedAt": "2026-12-01T08:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "67d39cbe51a047d6f61e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.37289,
+      "rankingScore": 5.02745,
       "related": []
+    },
+    {
+      "id": "cc8a285d2c3d08aca4621b89",
+      "title": "Labour accused of 'educational vandalism' amid exams overhaul",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://news.sky.com/story/labour-accused-of-educational-vandalism-amid-exams-overhaul-13618601",
+      "canonicalUrl": "https://news.sky.com/story/labour-accused-of-educational-vandalism-amid-exams-overhaul-13618601",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-01T04:21:00Z",
+      "imageUrl": "https://e3.365dm.com/26/11/1920x1080/skynews-gcses-exam_7396415.jpg?20261104031211",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-01T08:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b1a08e6df3386869fc50",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.00617
     },
     {
       "id": "35a82a16b745de13acabdf9f",
@@ -1046,8 +1197,8 @@
       "clusterId": "2aba1023fd754590283b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.32818
+      "rankingScore": 4.97372,
+      "related": []
     },
     {
       "id": "4257b5f779f98e1ae1445529",
@@ -1076,8 +1227,8 @@
       "clusterId": "5cbbc83932537e7eb3cd",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.32057
+      "rankingScore": 4.96762,
+      "related": []
     },
     {
       "id": "29bc22e2572aa0418055d853",
@@ -1106,8 +1257,8 @@
       "clusterId": "0fe84c4a6133f367417a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.30813
+      "rankingScore": 4.95766,
+      "related": []
     },
     {
       "id": "f193eec1819368acc0cbb3cf",
@@ -1136,7 +1287,7 @@
       "clusterId": "44387421562c2fc374c4",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.30591,
+      "rankingScore": 4.95588,
       "related": []
     },
     {
@@ -1166,7 +1317,7 @@
       "clusterId": "e2d6bb1b0b2a0cdd791f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.29771,
+      "rankingScore": 4.94932,
       "related": []
     },
     {
@@ -1196,37 +1347,7 @@
       "clusterId": "d0a7ebb74f3daaa12065",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.29545,
-      "related": []
-    },
-    {
-      "id": "beb1a9dfe12f753d13cac452",
-      "title": "The surprising way ‘Last Christmas’ by Wham! could save lives",
-      "translatedTitle": null,
-      "description": "‘Last Christmas’ is around 108 beats per minute – perfect timing for CPR",
-      "url": "https://www.independent.co.uk/arts-entertainment/music/news/wham-last-christmas-cpr-bpm-b3094053.html",
-      "canonicalUrl": "https://independent.co.uk/arts-entertainment/music/news/wham-last-christmas-cpr-bpm-b3094053.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-01T00:01:58Z",
-      "imageUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2012/11/05/14/image2571439330141760419.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-01T04:18:05Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "cba1c8c61a76bea02f1a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.28549,
+      "rankingScore": 4.94751,
       "related": []
     },
     {
@@ -1256,7 +1377,7 @@
       "clusterId": "cf1f8103463f403dd4e1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.28479,
+      "rankingScore": 4.93897,
       "related": []
     },
     {
@@ -1286,7 +1407,7 @@
       "clusterId": "db9bdf6ae5978fe11311",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.28393,
+      "rankingScore": 4.93829,
       "related": []
     },
     {
@@ -1316,7 +1437,7 @@
       "clusterId": "5124fc8029227a3904ab",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.28393,
+      "rankingScore": 4.93829,
       "related": []
     }
   ]
