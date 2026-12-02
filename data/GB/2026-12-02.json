@@ -4,10 +4,10 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T16:18:19Z",
-  "lastAttemptAt": "2026-12-02T16:18:19Z",
-  "lastSuccessfulUpdate": "2026-12-02T16:18:19Z",
-  "status": "current",
+  "generatedAt": "2026-12-02T20:18:18Z",
+  "lastAttemptAt": "2026-12-02T20:18:18Z",
+  "lastSuccessfulUpdate": "2026-12-02T20:18:18Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,10 +16,10 @@
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-02T16:18:18Z",
-      "lastSuccessAt": "2026-12-02T16:18:18Z",
-      "articlesRetrieved": 37,
-      "responseTimeMs": 607,
+      "lastAttemptAt": "2026-12-02T20:18:18Z",
+      "lastSuccessAt": "2026-12-02T20:18:18Z",
+      "articlesRetrieved": 29,
+      "responseTimeMs": 432,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-02T16:18:18Z",
-      "lastSuccessAt": "2026-12-02T16:18:18Z",
-      "articlesRetrieved": 144,
-      "responseTimeMs": 426,
+      "lastAttemptAt": "2026-12-02T20:18:18Z",
+      "lastSuccessAt": "2026-12-02T20:18:18Z",
+      "articlesRetrieved": 140,
+      "responseTimeMs": 199,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-02T16:18:18Z",
-      "lastSuccessAt": "2026-12-02T16:18:18Z",
-      "articlesRetrieved": 8,
-      "responseTimeMs": 600,
+      "lastAttemptAt": "2026-12-02T20:18:18Z",
+      "lastSuccessAt": "2026-12-02T20:18:18Z",
+      "articlesRetrieved": 7,
+      "responseTimeMs": 323,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-02T16:18:18Z",
-      "lastSuccessAt": "2026-12-02T16:18:18Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 364,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-02T20:18:18Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
@@ -73,12 +73,12 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-02T15:39:51Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88b/live/f0f79ee0-ee6a-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-12-02T17:43:20Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
+      "retrievedAt": "2026-12-02T20:18:18Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -148,10 +148,10 @@
           "normalizedTitle": "us seeing signs ukraine war threat has grown marco rubio"
         }
       ],
-      "rankingScore": 10.53267
+      "rankingScore": 10.31581
     },
     {
-      "id": "22871b4319f44fc047bc2279",
+      "id": "d681e99e5174653a6b06330f",
       "title": "Warren Buffett: Not your average billionaire",
       "translatedTitle": null,
       "description": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
@@ -170,11 +170,11 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
+      "retrievedAt": "2026-12-02T20:18:18Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "a4596ba67e736c91fdfe",
+      "clusterId": "328ca40e20bfe0fef4e9",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
@@ -202,7 +202,7 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "a4596ba67e736c91fdfe",
+          "clusterId": "328ca40e20bfe0fef4e9",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
@@ -232,7 +232,7 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "a4596ba67e736c91fdfe",
+          "clusterId": "328ca40e20bfe0fef4e9",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.05,
@@ -262,14 +262,44 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "a4596ba67e736c91fdfe",
+          "clusterId": "328ca40e20bfe0fef4e9",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
           "normalizedTitle": "warren buffett the boy who sold coca cola for pocket money before becoming one of the world s richest men"
+        },
+        {
+          "id": "77af37665e349f12391e780e",
+          "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+          "translatedTitle": null,
+          "description": "‘Oracle of Omaha’ led Berkshire Hathaway for more than 60 years and made investing in firms accessible Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Go long and don’t bet your house: Warren Buffett’s best investment tips Business live – latest updates Warren Buffett, the famed billionaire investor and philanthropist whose stock-picking record earned him the moniker the “oracle of Omaha”, has died aged 96. Nicknamed after the city in Nebraska where he was born in 1930 and liv",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+          "canonicalUrl": "https://theguardian.com/business/2026/dec/01/warren-buffett-dies",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-02T00:06:02Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/0d36b8cfa143239a52335a0f1b8340eea65082eb/0_15_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=ec04e09bc993836021862f47be24c96a",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-02T20:18:18Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "328ca40e20bfe0fef4e9",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "warren buffett famed investor and philanthropist dies aged 96"
         }
       ],
-      "rankingScore": 9.27839
+      "rankingScore": 9.03573
     },
     {
       "id": "47f48671421f9816045230de",
@@ -298,8 +328,189 @@
       "clusterId": "a4e75527c663a8efd379",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 8.35143,
+      "related": []
+    },
+    {
+      "id": "becc96c3c6329401813c1a26",
+      "title": "The Guardian view on Rodrigo Duterte’s trial: a test for the international criminal court as victims seek justice | Editorial",
+      "translatedTitle": null,
+      "description": "The former president of the Philippines denies crimes against humanity after thousands were killed in his ‘war on drugs’ No one disputes that Rodrigo Duterte’s threats were graphic and repeated. As president-elect of the Philippines, he claimed he would kill 100,000 criminals and that the fish in Manila Bay would grow fat on corpses. He said that he had killed criminals himself. No one disputes, either, that thousands died in his “war on drugs”: 6,000, according to police; 30,000, say human righ",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/02/the-guardian-view-on-rodrigo-dutertes-trial-a-test-for-the-international-criminal-court-as-victims-seek-justice",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/02/the-guardian-view-on-rodrigo-dutertes-trial-a-test-for-the-international-criminal-court-as-victims-seek-justice",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T18:25:28Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/cfbb7711060142da1aac0d42643415909b34ae0c/98_0_3445_2755/master/3445.jpg?width=140&quality=85&auto=format&fit=max&s=df1323af580cf3ad8103eee5ed4f31ef",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "da6117a0090edb402220",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 8.87701
+      "rankingScore": 8.32163
+    },
+    {
+      "id": "dd66dbf0ff02abbeefadc77f",
+      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
+      "translatedTitle": null,
+      "description": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqx2w3nr3jppo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T13:41:56Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d87/live/49fe13c0-ee48-11f1-a094-5fdc692f3e33.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2d3453dbf305443b84d3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "19429a3e6fea002dcd6e943c",
+          "title": "Ella Baron on Channel 4’s Huw Edwards documentary – cartoon",
+          "translatedTitle": null,
+          "description": "Continue reading...",
+          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/02/ella-baron-on-channel-4s-huw-edwards-documentary-cartoon",
+          "canonicalUrl": "https://theguardian.com/commentisfree/picture/2026/dec/02/ella-baron-on-channel-4s-huw-edwards-documentary-cartoon",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-02T19:02:39Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/187bd228e09ecee05a4e5adaa959a061164e6d6f/0_0_8566_6878/master/8566.jpg?width=140&quality=85&auto=format&fit=max&s=bc6843554d596376d224989278fa72f1",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-02T20:18:18Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "2d3453dbf305443b84d3",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "ella baron on channel 4 s huw edwards documentary cartoon"
+        },
+        {
+          "id": "185bc629d75390b419cdb06f",
+          "title": "Watch: Questions remain after Channel 4 'pause' Huw Edwards documentary",
+          "translatedTitle": null,
+          "description": "The broadcaster dropped its programme two hours before it was due to be broadcast after \"unprecedented levels of concern\" from victims' groups.",
+          "url": "https://www.bbc.co.uk/news/videos/cq23jez05yx3o?at_medium=RSS&at_campaign=rss",
+          "canonicalUrl": "https://bbc.co.uk/news/videos/cq23jez05yx3o?at_campaign=rss&at_medium=RSS",
+          "sourceName": "BBC News",
+          "sourceDomain": "bbc.co.uk",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-02T12:06:32Z",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5208/live/a8719980-ee44-11f1-95b3-bff07e36c896.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-02T20:18:18Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "2d3453dbf305443b84d3",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.2,
+          "normalizedTitle": "watch questions remain after channel 4 pause huw edwards documentary"
+        },
+        {
+          "id": "edaa9c403830a4f95eb4ab95",
+          "title": "Victims’ commissioner welcomes move not to air Huw Edwards documentary",
+          "translatedTitle": null,
+          "description": "Claire Waxman says Channel 4’s decision took too long and ‘caused further upset and distress to victims and survivors’ Channel 4’s decision to withdraw a documentary about the disgraced broadcaster Huw Edwards has been welcomed by the victims’ commissioner for England and Wales, but she said it was “deeply disappointing” that it took so long. Claire Waxman said the broadcaster’s delay in doing so was “avoidable and has only caused further upset and distress to victims and survivors”. Channel 4 h",
+          "url": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
+          "canonicalUrl": "https://theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-02T10:02:01Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/8c7450b10ef6dffea55a4ffda753cf94d36f0dc4/176_0_1736_1389/master/1736.jpg?width=140&quality=85&auto=format&fit=max&s=f9a4e699df717ca264c411cd0bec27ce",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-02T16:18:18Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "2d3453dbf305443b84d3",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "victims commissioner welcomes move not to air huw edwards documentary"
+        },
+        {
+          "id": "48ea687f093b1ed1aa62ab3c",
+          "title": "Huw Edwards: Guilty review – a total failure of a documentary",
+          "translatedTitle": null,
+          "description": "This look at the disgraced former BBC star, which was pulled from broadcast, is absolutely dismal. Instead of a proper investigation, it points a camera at him and films his mewling Channel 4 followed the former BBC newsreader for a year to make Huw Edwards: Guilty. After a plethora of objections, including from the culture secretary, to platforming the man convicted two years ago of making (defined in the programme as “receiving and clicking on”) indecent images of children, the channel pulled",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/huw-edwards-guilty-documentary-review-channel-four",
+          "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/02/huw-edwards-guilty-documentary-review-channel-four",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-02T06:00:23Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/39bc6562837217dbffdbb40486f879b3776d1bc1/157_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=89246ecd8b52c3c294536132d9764667",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-02T20:18:18Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "2d3453dbf305443b84d3",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "huw edwards guilty review a total failure of a documentary"
+        }
+      ],
+      "rankingScore": 8.18408
     },
     {
       "id": "ca7965adda4a760cb368e8c6",
@@ -328,6 +539,7 @@
       "clusterId": "00948001148d273ac847",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 8.04759,
       "related": [
         {
           "id": "d0b7867d03c42bb6b14e3875",
@@ -359,129 +571,7 @@
           "sourceQuality": 1.0,
           "normalizedTitle": "badenoch accuses burnham of evil educational reforms in heated pmqs clash"
         }
-      ],
-      "rankingScore": 8.57222
-    },
-    {
-      "id": "dd66dbf0ff02abbeefadc77f",
-      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
-      "translatedTitle": null,
-      "description": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cqx2w3nr3jppo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T13:41:56Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d87/live/49fe13c0-ee48-11f1-a094-5fdc692f3e33.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "367919a8f648df5c5a5c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "edaa9c403830a4f95eb4ab95",
-          "title": "Victims’ commissioner welcomes move not to air Huw Edwards documentary",
-          "translatedTitle": null,
-          "description": "Claire Waxman says Channel 4’s decision took too long and ‘caused further upset and distress to victims and survivors’ Channel 4’s decision to withdraw a documentary about the disgraced broadcaster Huw Edwards has been welcomed by the victims’ commissioner for England and Wales, but she said it was “deeply disappointing” that it took so long. Claire Waxman said the broadcaster’s delay in doing so was “avoidable and has only caused further upset and distress to victims and survivors”. Channel 4 h",
-          "url": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
-          "canonicalUrl": "https://theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-02T10:02:01Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/8c7450b10ef6dffea55a4ffda753cf94d36f0dc4/176_0_1736_1389/master/1736.jpg?width=140&quality=85&auto=format&fit=max&s=f9a4e699df717ca264c411cd0bec27ce",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-02T16:18:18Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "367919a8f648df5c5a5c",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "victims commissioner welcomes move not to air huw edwards documentary"
-        },
-        {
-          "id": "48ea687f093b1ed1aa62ab3c",
-          "title": "Huw Edwards: Guilty review – a total failure of a documentary",
-          "translatedTitle": null,
-          "description": "This look at the disgraced former BBC star, which was pulled from broadcast, is absolutely dismal. Instead of a proper investigation, it points a camera at him and films his mewling Channel 4 followed the former BBC newsreader for a year to make Huw Edwards: Guilty. After a plethora of objections, including from the culture secretary, to platforming the man convicted two years ago of making (defined in the programme as “receiving and clicking on”) indecent images of children, the channel pulled",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/huw-edwards-guilty-documentary-review-channel-four",
-          "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/02/huw-edwards-guilty-documentary-review-channel-four",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-02T06:00:23Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/39bc6562837217dbffdbb40486f879b3776d1bc1/157_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=89246ecd8b52c3c294536132d9764667",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-02T16:18:18Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "367919a8f648df5c5a5c",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "huw edwards guilty review a total failure of a documentary"
-        }
-      ],
-      "rankingScore": 8.56311
-    },
-    {
-      "id": "609b70958887088e3068f69f",
-      "title": "Church warden jailed for lecturer’s murder faces retrial after ‘unsafe’ conviction",
-      "translatedTitle": null,
-      "description": "Benjamin Field, 36, was jailed in 2019 after being found guilty of murdering Peter Farquhar in Buckinghamshire A deputy church warden jailed for life over the death of a university lecturer will face a retrial after the supreme court ruled his murder conviction was unsafe. Benjamin Field, 36, was jailed for at least 36 years in 2019 after being found guilty of murdering 69-year-old Peter Farquhar in Maids Moreton, Buckinghamshire. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/02/church-warden-jailed-murder-lecturer-retrial",
-      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/02/church-warden-jailed-murder-lecturer-retrial",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T15:00:59Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/1c55ae8e6468f330c66c67aa0c58594356655d98/345_0_1754_1403/master/1754.jpg?width=140&quality=85&auto=format&fit=max&s=2918f0375eb477a5819a8a54c161a315",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "28aaeb84fca9ebf9f68d",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.38763
+      ]
     },
     {
       "id": "07229c0c59f47a2328f7b4f2",
@@ -510,8 +600,8 @@
       "clusterId": "789eb2052ab5d22962b6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.24268
+      "rankingScore": 7.8458,
+      "related": []
     },
     {
       "id": "a192a2d00261d0eff52c8930",
@@ -540,8 +630,8 @@
       "clusterId": "7a1464ac0deace99fc6d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.21346
+      "rankingScore": 7.82241,
+      "related": []
     },
     {
       "id": "fa754e682fb344e7c00b8383",
@@ -570,7 +660,7 @@
       "clusterId": "a615a920f8907fa4bbca",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.91596,
+      "rankingScore": 7.58416,
       "related": []
     },
     {
@@ -593,15 +683,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
+      "retrievedAt": "2026-12-02T20:18:18Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "86385adad16fd28f2227",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.77099
+      "rankingScore": 7.48599,
+      "related": []
     },
     {
       "id": "7eb50e1195b642026d4c71f1",
@@ -630,7 +720,427 @@
       "clusterId": "64771b2f7df47fce2507",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.19599,
+      "rankingScore": 7.00758,
+      "related": []
+    },
+    {
+      "id": "ef9784a15b1710778d96ca69",
+      "title": "Poundland owners called in for public hearing",
+      "translatedTitle": null,
+      "description": "The owner of collapsed retailer Poundland has been requested to publicly answer questions by an influential committee of MPs.",
+      "url": "https://news.sky.com/story/poundland-owners-gordon-brothers-called-in-for-public-hearing-13619173",
+      "canonicalUrl": "https://news.sky.com/story/poundland-owners-gordon-brothers-called-in-for-public-hearing-13619173",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "imageUrl": "https://e3.365dm.com/26/11/1920x1080/skynews-poundland-high-street_7399760.jpg?20261126025637",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "16f8df244f29a03e67e1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.27832
+    },
+    {
+      "id": "ba4e4c32be37794fd9df86d1",
+      "title": "‘Please, please tell me about a non-alcoholic dry white wine’: The Filter drinks expert answered your questions",
+      "translatedTitle": null,
+      "description": "After more than a decade sampling and rating drinks, The Filter’s Joanne Gould answered your questions about non-alcoholic wines, affordable brandy and supermarket ciders Homingpeacock asks: Autoimmune disease means no alcohol for me. I’ve never drunk much in the way of spirits nor cocktails any sort and never liked sparkling wines. The least bad I’ve found in wines are the McGuigan zero range. I’m sorry to lose some excellent bitter real ales and good red wines; I’ve tried so many and been disa",
+      "url": "https://www.theguardian.com/thefilter/live/2026/dec/01/the-perfect-christmas-whisky-gift-the-best-champagne-dupe-and-no-alcohol-alternatives-ask-the-filter-drinks-expert-anything",
+      "canonicalUrl": "https://theguardian.com/thefilter/live/2026/dec/01/the-perfect-christmas-whisky-gift-the-best-champagne-dupe-and-no-alcohol-alternatives-ask-the-filter-drinks-expert-anything",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T14:47:59Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/0fbbcb21488ee955135f6c401e2fddcef102afc1/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=06ebef1654fab4dcd0941888f28ca1dd",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "438cf184e1976681088f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.26019
+    },
+    {
+      "id": "2da6b800948538128683614f",
+      "title": "A Jamaican swear word has sparked a media storm. Why do Caribbean expletives carry such stigma?",
+      "translatedTitle": null,
+      "description": "After an influencer lip synced to a Patois profanity outside Downing Street, I asked a Caribbean linguist about why we’re so scared of cussing • Don’t get The Long Wave delivered to your inbox? Sign up here Can I open a newsletter with the word bomboclaat? Will the Guardian let me? More importantly, will my mum let me? That word (and other Patois profanities) is the subject of this week’s Long Wave, after a UK media frenzy surrounding the use of the Caribbean expletive. I speak to Joseph Farquha",
+      "url": "https://www.theguardian.com/news/2026/dec/02/jamaican-swear-words-furore-why-caribbean-curse-words-carry-stigma",
+      "canonicalUrl": "https://theguardian.com/news/2026/dec/02/jamaican-swear-words-furore-why-caribbean-curse-words-carry-stigma",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T14:14:12Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/d8428a564e5a7d93d36db31049b5768756b26502/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b29ba481b8ca54d20d6583fd4b9db5a6",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5302a0e524c966436bff",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.2103
+    },
+    {
+      "id": "ad6dd3172ccf59a735946d21",
+      "title": "Jess Cartner-Morley on fashion: don’t let winter kill your style – have fun with hats, scarves and gloves",
+      "translatedTitle": null,
+      "description": "When all your good outfits are buried beneath a big winter coat, your accessories can do a lot of heavy lifting There comes a point, at this time of year, when getting dressed starts to feel less like self-expression and more like loft insulation. Coat done all the way up; hat, scarf and gloves plugging the gap. You assemble a nice outfit in your bedroom and then you bury the colour and flatten the silhouette when you leave the house. Nobody on the 8.12am train has a clue how great your trousers",
+      "url": "https://www.theguardian.com/fashion/2026/dec/02/jess-cartner-morley-fashion-dont-let-winter-kill-style-fun-with-hats-scarves-gloves",
+      "canonicalUrl": "https://theguardian.com/fashion/2026/dec/02/jess-cartner-morley-fashion-dont-let-winter-kill-style-fun-with-hats-scarves-gloves",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T14:00:32Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b0b81781e497d9456d3d082586bd1070c052f348/0_165_6508_5207/master/6508.jpg?width=140&quality=85&auto=format&fit=max&s=711baf4656e3cedf3966a91d54565a0c",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "48ee3310d42397ac2de8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.19055
+    },
+    {
+      "id": "cfe4791f39b35821b61cf26f",
+      "title": "Geminid meteor shower to bring up to 120 multi-coloured meteors per hour to UK skies",
+      "translatedTitle": null,
+      "description": "The Geminids are one of the brightest and most abundant meteor showers of the year.",
+      "url": "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/c8r4gqvg72z3o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T09:43:55Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52c8/live/dc209530-ebef-11f1-99a1-253766e7ad8b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "081ca906fd3530e3d16a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.13263
+    },
+    {
+      "id": "19dfdb6d9ae2955bdbd4b02e",
+      "title": "Darts legend Bobby George auctions amputated toe preserved in vodka for charity",
+      "translatedTitle": null,
+      "description": "The octogenarian had the digit removed in 1999 George auctioning other memorabilia from his career Bobby George is auctioning his amputated toe for charity. The 80-year-old darts player had the digit removed in 1999 due to what the auction lot describes as “a painful genetic deformity” but kept it preserved in vodka behind his home bar. Now George is selling the highly unusual sporting memorabilia in aid of Macmillan Cancer Support. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/02/darts-legend-bobby-george-auctions-amputated-toe-preserved-in-vodka-for-charity",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/02/darts-legend-bobby-george-auctions-amputated-toe-preserved-in-vodka-for-charity",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T13:05:16Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b95f1d3f2e96b365667914400bb9486ad3328a4e/303_0_3823_3058/master/3823.jpg?width=140&quality=85&auto=format&fit=max&s=1ed480810564bd766cd5e67df83b9b5d",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ff39ae2dd25b1802bd54",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.1132
+    },
+    {
+      "id": "805d4aec1ddf85fb7660d563",
+      "title": "Paul McGuinness didn’t just manage U2’s norm-defying global ascent, he invented the modern Irish music biz",
+      "translatedTitle": null,
+      "description": "The man who made U2, in Bono’s words, ‘a corporation of five’, set about bringing them to global domination at a point when Ireland’s industry barely registered Paul McGuinness, whose death was announced on Monday, not only masterminded the global career of U2, he also built the modern Irish music business from scratch. McGuinness was working in film in Dublin in the late 1970s and had recently tried his hand at music management with the improbably monikered folk-rock band Spud, to moderate dome",
+      "url": "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+      "canonicalUrl": "https://theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T13:00:32Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/aa7617d564380f9fd35fd575cb46aa4b0505f13e/167_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=62865375e2255b8b106cbbe538247ba1",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "78c421dc5de32ec6f9f0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.10676
+    },
+    {
+      "id": "4a09c27586f31b4cacd92fbe",
+      "title": "How to turn a whole bunch of carrots into an exciting festive side dish – recipe | Waste not",
+      "translatedTitle": null,
+      "description": "A maple-and-citrus glaze offset by a punchy, carrot-top gremolata make this a decadent zero-waste treat Today’s recipe turns a whole bunch of carrots into a supremely decadent, festive and zero-waste side dish. The carrot tops, together with organic citrus zest and garlic, are used to make a punchy gremolata that cuts through the gooey maple-and citrus-glazed carrots themselves, and it’s all topped with optional caramelised pecans. Give the carrot tops a very thorough wash in cold water and dry",
+      "url": "https://www.theguardian.com/food/2026/dec/02/maple-citrus-glazed-carrots-gremolata-recipe-zero-waste-cooking",
+      "canonicalUrl": "https://theguardian.com/food/2026/dec/02/maple-citrus-glazed-carrots-gremolata-recipe-zero-waste-cooking",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T13:00:31Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/fbae39da3543c91549c455eb8417fed30d2aec0c/228_63_3608_2886/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=f8f4c0ce6e9a278681bdc5f0ab119eed",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "214172235ac9dd786200",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.10674
+    },
+    {
+      "id": "f05475a6b8a78a681ddfaa0a",
+      "title": "‘A new bad boy was born!’ The top 10 Jane Austen screen hunks",
+      "translatedTitle": null,
+      "description": "Ahead of the new Pride and Prejudice, we look at TV and film’s best takes on the writer’s heart-throbs – from heroes who look like they belong in boy bands to those who give whole body shivers while wearing daft hats Every Jane Austen adaptation must be in want of a hunk. And in 2026, a year that’s exploded with Jane Austen content, from reimaginings of Pride and Prejudice and Sense and Sensibility to the surprise ratings winner The Other Bennet Sister, there have been plenty of new recruits. Au",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T12:59:30Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/a5467e49c21cca8384b7b476ec1d7726fa1148f1/978_158_2756_2205/master/2756.jpg?width=140&quality=85&auto=format&fit=max&s=7d3e3889f5414bc62612842f0ab36a38",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7ea777e250ac41ab694e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.10536
+    },
+    {
+      "id": "ef1fa22968a03ac65727e7a7",
+      "title": "Universal credit online platform available again after DWP hack",
+      "translatedTitle": null,
+      "description": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack UK politics live – latest updates A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for millions of the most vulnerable people. The platform for universal credit was brought back online on Wednesday, the Department for Work and Pensions (DWP) said, but other affected services, including pensions and personal inde",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T12:46:52Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b85cbe0e260a977318657ea76ed29baa8af38618/238_0_6630_5304/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=e9d03a98de487d99c5f33cee2c2da6d4",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b830b52445dfedd73ea9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.08831
+    },
+    {
+      "id": "36328600e2f454cf9774ee57",
+      "title": "Ed Balls on embarrassing his kids and what makes a shepherd's pie | Comfort Eating",
+      "translatedTitle": null,
+      "description": "This week on Comfort Eating, Siobhán McSweeney is joined by the broadcaster and former politician, Ed Balls. Ed brings his ultimate comfort food for Siobhán’s pleasure and is adamant that he uses the correct title for it. Note: others may disagree. Brought up in Nottingham, Ed’s family discussed politics around the dinner table. A passion for economics led him into journalism and a job at the Financial Times. He then worked in the Blair and Brown governments, before losing his seat in 2015. In t",
+      "url": "https://www.theguardian.com/lifeandstyle/video/2026/dec/02/ed-balls-on-embarrassing-his-kids-and-what-makes-a-shepherds-pie-comfort-eating",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/video/2026/dec/02/ed-balls-on-embarrassing-his-kids-and-what-makes-a-shepherds-pie-comfort-eating",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T12:35:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f668cce47914684ec57b3b70cc6eec63b21df1dc/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=091a91c53b8627cda9a54bf2c748c4d8",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a01d45c5f7180ff05472",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.07368
+    },
+    {
+      "id": "c00a7c892f23415870e635b8",
+      "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
+      "translatedTitle": null,
+      "description": "For decades we gathered around the TV for TOTP and queued in HMV for the latest number one single on CD, but now we are our own music masters • Don’t get the Close Up delivered to your inbox? Sign up here Spotify Wrapped drops today. On Thursday’s episode of The Close Up, Lanre and I will be discussing how it became such a cultural phenomenon. How did we go from collectively obsessing over Top of the Pops on Friday nights and official music charts, to creating our own, siloed personalised rankin",
+      "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
+      "canonicalUrl": "https://theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T11:47:11Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/1f7fe2851392197c2c43b1dfe8815d0b2abd0c65/67_0_1365_1092/master/1365.jpg?width=140&quality=85&auto=format&fit=max&s=d3e8225dc46567f9d5ae05cdc0c7dc00",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5dfdee042ba26be5c6ce",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 5.01045,
+      "related": []
+    },
+    {
+      "id": "a42671bb7bd8429a552975a2",
+      "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+      "translatedTitle": null,
+      "description": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’ A treaty document released ahead of next year’s global talks on ending plastic pollution has been described as a “disgrace” and something that “reads like a wishlist from the US and Saudis”. The document, written by the new chair of the talks, Julio Cordano, who is ambassador and director of the environment, climate change and oceans at Chile’s foreign ministry, as an informal gu",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T11:26:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4b3541f798e09dc81923055c26e86717a5abe124/0_70_2828_2263/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=f3f9aff2ecfa3b10c56cc30a8f5f9da6",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7967461792e6977f3897",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.98493
+    },
+    {
+      "id": "1cca8a20b439c713c33f9897",
+      "title": "Billions of stars, new planets and hidden black holes revealed in new map of Milky Way",
+      "translatedTitle": null,
+      "description": "The latest release from the European Space Agency's Gaia telescope has transformed astronomers' view of the Milky Way and beyond, revealing dormant black holes, two billion stars and other celestial objects.",
+      "url": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
+      "canonicalUrl": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T11:26:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-european-space-agency_7422203.jpg?20261202092154",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1363e35a00e1c97b0b0d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.98383,
       "related": []
     },
     {
@@ -660,8 +1170,68 @@
       "clusterId": "140f178f0e6dd5ba42b5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.77048
+      "rankingScore": 4.97587,
+      "related": []
+    },
+    {
+      "id": "591b8a11ae3143ff6e1913cf",
+      "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
+      "translatedTitle": null,
+      "description": "England are a team in transition with World Cup on the horizon and injuries are accelerating the process When the confetti was cleared from the Mall after the trophy parade in the wake of England’s battling run to a second consecutive European title in 2025, a new cycle began. There are ebbs and flows to every team, with players needing to be moved out, new players ready to be tested coming in, injuries presenting constant bumps in the road, and the gameplan having to evolve to accommodate those",
+      "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T11:16:15Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/37b0a25176b174dab025d0ee4cf59873d7f3416c/866_69_3815_3052/master/3815.jpg?width=140&quality=85&auto=format&fit=max&s=f502c09950897a5a26f132667917dd57",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5c59d5803d93a04339ee",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.97175,
+      "related": []
+    },
+    {
+      "id": "39b1ec86afd62c3bc725060e",
+      "title": "Willkommen! Backstage at Cabaret with Modern Family’s Sarah Hyland – in pictures",
+      "translatedTitle": null,
+      "description": "The US sitcom star has taken over as Fräulein Sally Bowles in the hit West End revival of Kander and Ebb’s classic. We go behind the scenes at the Kit Kat Club Continue reading...",
+      "url": "https://www.theguardian.com/stage/gallery/2026/dec/02/backstage-at-cabaret-modern-family-sarah-hyland-in-pictures-kit-kat-club-playhouse-theatre",
+      "canonicalUrl": "https://theguardian.com/stage/gallery/2026/dec/02/backstage-at-cabaret-modern-family-sarah-hyland-in-pictures-kit-kat-club-playhouse-theatre",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T11:00:41Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/402b2a2e3b04996fd5d4333f1af4785f6db48672/1053_156_3113_2491/master/3113.jpg?width=140&quality=85&auto=format&fit=max&s=f27ae4e8863b4b130b9d8c44d27814c0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "fa6141385744138d2db1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.9527,
+      "related": []
     },
     {
       "id": "d3df2b5d09531fbdb61793ba",
@@ -690,16 +1260,46 @@
       "clusterId": "aef33b77d70f2b4f3eaf",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.37251
+      "rankingScore": 4.93745,
+      "related": []
     },
     {
-      "id": "c00a7c892f23415870e635b8",
-      "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
+      "id": "f04950d3acb6477cbf8aa3b9",
+      "title": "Two children and police officer shot dead in US - before gunman killed",
       "translatedTitle": null,
-      "description": "For decades we gathered around the TV for TOTP and queued in HMV for the latest number one single on CD, but now we are our own music masters • Don’t get the Close Up delivered to your inbox? Sign up here Spotify Wrapped drops today. On Thursday’s episode of The Close Up, Lanre and I will be discussing how it became such a cultural phenomenon. How did we go from collectively obsessing over Top of the Pops on Friday nights and official music charts, to creating our own, siloed personalised rankin",
-      "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
-      "canonicalUrl": "https://theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
+      "description": "Two children and a police officer have been shot dead in the US - before the gunman was killed, authorities say.",
+      "url": "https://news.sky.com/story/two-children-and-police-officer-shot-dead-in-new-jersey-before-gunman-killed-13619107",
+      "canonicalUrl": "https://news.sky.com/story/two-children-and-police-officer-shot-dead-in-new-jersey-before-gunman-killed-13619107",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T10:47:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-ocean-sheriff-stafford_7422439.jpg?20261202144931",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "285f2a9a55de7fdc52a5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.93617,
+      "related": []
+    },
+    {
+      "id": "49c8eb8d093f62b1198567e8",
+      "title": "359 best Christmas gifts for 2026 – tried, tested and loved by the Filter UK",
+      "translatedTitle": null,
+      "description": "We’ve unboxed, nibbled and played with hundreds of gifts to find the perfect present for everyone Filled with dread about Christmas shopping? Luckily for you, we’ve had a head start and spent the whole year playing, tasting, sipping, sniffing and putting hundreds of items to the test to help you find the best Christmas gifts for everyone on your list. We’ve recruited experts, from three-year-old toy testers to gardening gurus, beauty connoisseurs to our own team here on the Filter, to bring you",
+      "url": "https://www.theguardian.com/thefilter/2026/nov/14/best-christmas-gifts-ideas-filter-uk-2026",
+      "canonicalUrl": "https://theguardian.com/thefilter/2026/nov/14/best-christmas-gifts-ideas-filter-uk-2026",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -708,20 +1308,50 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-02T11:47:11Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/1f7fe2851392197c2c43b1dfe8815d0b2abd0c65/67_0_1365_1092/master/1365.jpg?width=140&quality=85&auto=format&fit=max&s=d3e8225dc46567f9d5ae05cdc0c7dc00",
+      "publishedAt": "2026-12-02T10:26:32Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/825bc28d681751f54f22fc72ede1b0269a80e323/2145_1066_3974_3181/master/3974.jpg?width=140&quality=85&auto=format&fit=max&s=2156c6305e6bc0d7a12dbf9f6ad3cb44",
       "imageAlt": null,
-      "category": "Culture",
+      "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
+      "retrievedAt": "2026-12-02T20:18:18Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5dfdee042ba26be5c6ce",
+      "clusterId": "5dfef3857fa7ad984e12",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.91184,
+      "related": []
+    },
+    {
+      "id": "691bbf7d3c605dc7fd192268",
+      "title": "Teenagers paid for spreading misinformation about the pill online, BBC finds",
+      "translatedTitle": null,
+      "description": "Doctors fear a wave of misleading messaging on social media is contributing to rising teenage pregnancies.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61xv101yvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmd61xv101yvo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T06:03:28Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3894/live/b3baa950-ee38-11f1-99b6-a35a62fa4264.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2d74b5175c5e862be616",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.35128
+      "rankingScore": 4.90689
     },
     {
       "id": "20f03c1110f1e5592a49fa69",
@@ -750,38 +1380,68 @@
       "clusterId": "adc6b096da8b41558dad",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.33859
+      "rankingScore": 4.9027,
+      "related": []
     },
     {
-      "id": "1cca8a20b439c713c33f9897",
-      "title": "Billions of stars, new planets and hidden black holes revealed in new map of Milky Way",
+      "id": "9cc999951173fca7faa43065",
+      "title": "Sali Hughes on beauty: affordable foundations that are as good as luxury buys",
       "translatedTitle": null,
-      "description": "The latest release from the European Space Agency's Gaia telescope has transformed astronomers' view of the Milky Way and beyond, revealing dormant black holes, two billion stars and other celestial objects.",
-      "url": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
-      "canonicalUrl": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
+      "description": "The bar has been raised with some exceptionally good products that punch well above their weight Can a £6.40 foundation be great? At one time, base was the one place I’d always recommend apportioning a sizeable share of your beauty budget. But as we approach 2027, I’m not so sure. A number of popular luxury foundations have been reformulated with varying success, resulting in many women choosing a high-street stopgap rather than risking another £40-odd. The bar has been raised significantly, wit",
+      "url": "https://www.theguardian.com/fashion/2026/dec/02/sali-hughes-on-beauty-affordable-foundations-as-good-as-luxury-buys",
+      "canonicalUrl": "https://theguardian.com/fashion/2026/dec/02/sali-hughes-on-beauty-affordable-foundations-as-good-as-luxury-buys",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-02T11:26:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-european-space-agency_7422203.jpg?20261202092154",
+      "publishedAt": "2026-12-02T10:00:28Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/1abcc87eaca9f810fa8753c13ed06169b4fbb50b/0_0_7410_5929/master/7410.jpg?width=140&quality=85&auto=format&fit=max&s=52f087827b24d5aeac7b842e332504b0",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
+      "retrievedAt": "2026-12-02T20:18:18Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "1363e35a00e1c97b0b0d",
+      "clusterId": "d42e8ac2b2809d4f9d54",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.31804
+      "rankingScore": 4.88151,
+      "related": []
+    },
+    {
+      "id": "8537719dd4f8ce3d222922f6",
+      "title": "Magellan review – Gael Garcia Bernal is the brutal explorer in brilliant and austerely beautiful chronicle of cruelty",
+      "translatedTitle": null,
+      "description": "Lav Diaz’s sinuous study of the legendary explorer isolates the ruthlessness and visionary idealism that drove his world-changing adventures Lav Diaz’s new film is a mysterious, sinuous epic in a series of brilliant and intimidatingly affectless theatrical tableaux, shot from single fixed camera positions, creating disturbingly beautiful images at almost every turn. Human beings and their dramas are captured in the middle distance, as if from a naturalist’s camera trap. So many of these images a",
+      "url": "https://www.theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
+      "canonicalUrl": "https://theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T10:00:27Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/351bfb627ae0c2197939eadf81a054f125230fa6/88_0_2701_2160/master/2701.jpg?width=140&quality=85&auto=format&fit=max&s=c2c33f6bb6ecf3df0a006557ac14c31d",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T20:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7defa5e09c77580ed5b0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.88149,
+      "related": []
     },
     {
       "id": "b4610973b553a02c7010d688",
@@ -810,8 +1470,8 @@
       "clusterId": "72339649aa8727582ee6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.31194
+      "rankingScore": 4.88135,
+      "related": []
     },
     {
       "id": "58de4de840d8c8c376be0fc6",
@@ -840,68 +1500,8 @@
       "clusterId": "104b87bb6cb8b185f978",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.31147
-    },
-    {
-      "id": "591b8a11ae3143ff6e1913cf",
-      "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
-      "translatedTitle": null,
-      "description": "England are a team in transition with World Cup on the horizon and injuries are accelerating the process When the confetti was cleared from the Mall after the Lionesses trophy parade in the wake of their battling run to a second consecutive European title in 2025, a new cycle began. There are ebbs and flows to every team, with players needing to be transitioned out, new players ready to be tested coming in, injuries presenting constant speed bumps, and the gameplan having to evolve to accommodat",
-      "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
-      "canonicalUrl": "https://theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T11:16:15Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/37b0a25176b174dab025d0ee4cf59873d7f3416c/866_69_3815_3052/master/3815.jpg?width=140&quality=85&auto=format&fit=max&s=f502c09950897a5a26f132667917dd57",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5c59d5803d93a04339ee",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.30296
-    },
-    {
-      "id": "39b1ec86afd62c3bc725060e",
-      "title": "Willkommen! Backstage at Cabaret with Modern Family’s Sarah Hyland – in pictures",
-      "translatedTitle": null,
-      "description": "The US sitcom star has taken over as Fräulein Sally Bowles in the hit West End revival of Kander and Ebb’s classic. We go behind the scenes at the Kit Kat Club Continue reading...",
-      "url": "https://www.theguardian.com/stage/gallery/2026/dec/02/backstage-at-cabaret-modern-family-sarah-hyland-in-pictures-kit-kat-club-playhouse-theatre",
-      "canonicalUrl": "https://theguardian.com/stage/gallery/2026/dec/02/backstage-at-cabaret-modern-family-sarah-hyland-in-pictures-kit-kat-club-playhouse-theatre",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T11:00:41Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/402b2a2e3b04996fd5d4333f1af4785f6db48672/1053_156_3113_2491/master/3113.jpg?width=140&quality=85&auto=format&fit=max&s=f27ae4e8863b4b130b9d8c44d27814c0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "fa6141385744138d2db1",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.27916
+      "rankingScore": 4.88098,
+      "related": []
     },
     {
       "id": "bd3d6325e1833dc1dd1ef288",
@@ -930,8 +1530,8 @@
       "clusterId": "82d967bea22853ee7b15",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.27886
+      "rankingScore": 4.86245,
+      "related": []
     },
     {
       "id": "99bae4d343d6dd4c8c41a313",
@@ -960,8 +1560,8 @@
       "clusterId": "3435d4637172faf12460",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.27883
+      "rankingScore": 4.86243,
+      "related": []
     },
     {
       "id": "bbf8cca700c88f7885527539",
@@ -990,8 +1590,8 @@
       "clusterId": "602fd0b646fa0c49f37c",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.27529
+      "rankingScore": 4.852,
+      "related": []
     },
     {
       "id": "196d8be71425b1e1d4baafa7",
@@ -1020,8 +1620,8 @@
       "clusterId": "7160f2515024437ffa0e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.26985
+      "rankingScore": 4.84765,
+      "related": []
     },
     {
       "id": "faa7d8dfb979e5d6c0270a15",
@@ -1050,8 +1650,8 @@
       "clusterId": "79ef51136e2f479c5e0e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.26913
+      "rankingScore": 4.84707,
+      "related": []
     },
     {
       "id": "d23da223302cbb4ad99ed389",
@@ -1080,7 +1680,37 @@
       "clusterId": "535d67e130382afc00bb",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.26518,
+      "rankingScore": 4.8439,
+      "related": []
+    },
+    {
+      "id": "8e04f2e1bf1e9090684b3b0c",
+      "title": "More than 560 alleged gang leaders face mass trial in El Salvador",
+      "translatedTitle": null,
+      "description": "A mass trial of 564 people who are accused of being members of one of Central America's most powerful criminal gangs has started in El Salvador.",
+      "url": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
+      "canonicalUrl": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-02T10:45:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-barrio-18-el-salvador_7422133.jpg?20261202080352",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-02T16:18:18Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5656d28188defa598546",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.84377,
       "related": []
     },
     {
@@ -1110,548 +1740,8 @@
       "clusterId": "e537e5c0514cdd83dbdd",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.26452
-    },
-    {
-      "id": "f04950d3acb6477cbf8aa3b9",
-      "title": "Two children and police officer shot dead in US - before gunman killed",
-      "translatedTitle": null,
-      "description": "Two children and a police officer have been shot dead in the US - before the gunman was killed, authorities say.",
-      "url": "https://news.sky.com/story/two-children-and-police-officer-shot-dead-in-new-jersey-before-gunman-killed-13619107",
-      "canonicalUrl": "https://news.sky.com/story/two-children-and-police-officer-shot-dead-in-new-jersey-before-gunman-killed-13619107",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T10:47:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-ocean-sheriff-stafford_7422439.jpg?20261202144931",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "285f2a9a55de7fdc52a5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.25852
-    },
-    {
-      "id": "8e04f2e1bf1e9090684b3b0c",
-      "title": "More than 560 alleged gang leaders face mass trial in El Salvador",
-      "translatedTitle": null,
-      "description": "A mass trial of 564 people who are accused of being members of one of Central America's most powerful criminal gangs has started in El Salvador.",
-      "url": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
-      "canonicalUrl": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T10:45:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-barrio-18-el-salvador_7422133.jpg?20261202080352",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5656d28188defa598546",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.25553
-    },
-    {
-      "id": "49c8eb8d093f62b1198567e8",
-      "title": "359 best Christmas gifts for 2026 – tried, tested and loved by the Filter UK",
-      "translatedTitle": null,
-      "description": "We’ve unboxed, nibbled and played with hundreds of gifts to find the perfect present for everyone Filled with dread about Christmas shopping? Luckily for you, we’ve had a head start and spent the whole year playing, tasting, sipping, sniffing and putting hundreds of items to the test to help you find the best Christmas gifts for everyone on your list. We’ve recruited experts, from three-year-old toy testers to gardening gurus, beauty connoisseurs to our own team here on the Filter, to bring you",
-      "url": "https://www.theguardian.com/thefilter/2026/nov/14/best-christmas-gifts-ideas-filter-uk-2026",
-      "canonicalUrl": "https://theguardian.com/thefilter/2026/nov/14/best-christmas-gifts-ideas-filter-uk-2026",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T10:26:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/825bc28d681751f54f22fc72ede1b0269a80e323/2145_1066_3974_3181/master/3974.jpg?width=140&quality=85&auto=format&fit=max&s=2156c6305e6bc0d7a12dbf9f6ad3cb44",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5dfef3857fa7ad984e12",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.22814
-    },
-    {
-      "id": "608a8efa9b5e2d45cf41ccd8",
-      "title": "Experts support Leny Yoro’s red card against Liverpool despite successful appeal",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/sport/leny-yoro-red-card-kmi-panel-manchester-united-b3095513.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/sport/leny-yoro-red-card-kmi-panel-manchester-united-b3095513.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T15:06:38Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/28/11/2306363951..?width=1200&auto=webp&trim=133%2C0%2C133%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5f7b0e44f566f470b05a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.20837
-    },
-    {
-      "id": "74aa77e6bb2cb1cc46c88659",
-      "title": "Man charged with contributing to the delinquency of a minor over break-in",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/lavonia-georgia-kids-break-in-b3095487.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/lavonia-georgia-kids-break-in-b3095487.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T15:01:40Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/02/14/1825443448..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e74dd8b73f36fe09b012",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.19893
-    },
-    {
-      "id": "8df1236d32a7a10a33fbbe17",
-      "title": "Tyson Fury names the one thing he must do to beat Anthony Joshua",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/sport/tyson-fury-vs-anthony-joshua-prediction-strategy-b3095496.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/sport/tyson-fury-vs-anthony-joshua-prediction-strategy-b3095496.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:57:26Z",
-      "imageUrl": "https://static.independent.co.uk/2026/10/29/20/70846be47158c78a0d4fa76696143101Y29udGVudHNlYXJjaGFwaSwxNzkzMzkxMjE5-2.84230147.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "6606ce4c75a5e8cc0eb0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.19091
-    },
-    {
-      "id": "ae2841b310afc22d8a069515",
-      "title": "Former Wales manager Chris Coleman appointed Lithuania head coach",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/sport/chris-coleman-appointed-lithuania-head-coach-wales-b3095482.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/sport/chris-coleman-appointed-lithuania-head-coach-wales-b3095482.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:57:07Z",
-      "imageUrl": "https://static.independent.co.uk/2026/02/03/16/22/Chris-Coleman-File-Photo-fapv5kie.jpeg?width=1200&auto=webp&trim=0%2C30%2C0%2C30",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0ae1f68096573ce1439d",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.19032
-    },
-    {
-      "id": "9cc999951173fca7faa43065",
-      "title": "Sali Hughes on beauty: affordable foundations that are as good as luxury buys",
-      "translatedTitle": null,
-      "description": "The bar has been raised with some exceptionally good products that punch well above their weight Can a £6.40 foundation be great? At one time, base was the one place I’d always recommend apportioning a sizeable share of your beauty budget. But as we approach 2027, I’m not so sure. A number of popular luxury foundations have been reformulated with varying success, resulting in many women choosing a high-street stopgap rather than risking another £40-odd. The bar has been raised significantly, wit",
-      "url": "https://www.theguardian.com/fashion/2026/dec/02/sali-hughes-on-beauty-affordable-foundations-as-good-as-luxury-buys",
-      "canonicalUrl": "https://theguardian.com/fashion/2026/dec/02/sali-hughes-on-beauty-affordable-foundations-as-good-as-luxury-buys",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T10:00:28Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/1abcc87eaca9f810fa8753c13ed06169b4fbb50b/0_0_7410_5929/master/7410.jpg?width=140&quality=85&auto=format&fit=max&s=52f087827b24d5aeac7b842e332504b0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d42e8ac2b2809d4f9d54",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.19027
-    },
-    {
-      "id": "8537719dd4f8ce3d222922f6",
-      "title": "Magellan review – Gael Garcia Bernal is the brutal explorer in brilliant and austerely beautiful chronicle of cruelty",
-      "translatedTitle": null,
-      "description": "Lav Diaz’s sinuous study of the legendary explorer isolates the ruthlessness and visionary idealism that drove his world-changing adventures Lav Diaz’s new film is a mysterious, sinuous epic in a series of brilliant and intimidatingly affectless theatrical tableaux, shot from single fixed camera positions, creating disturbingly beautiful images at almost every turn. Human beings and their dramas are captured in the middle distance, as if from a naturalist’s camera trap. So many of these images a",
-      "url": "https://www.theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
-      "canonicalUrl": "https://theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T10:00:27Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/351bfb627ae0c2197939eadf81a054f125230fa6/88_0_2701_2160/master/2701.jpg?width=140&quality=85&auto=format&fit=max&s=c2c33f6bb6ecf3df0a006557ac14c31d",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "7defa5e09c77580ed5b0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.19025
-    },
-    {
-      "id": "67193c79e0ea859f55a09888",
-      "title": "Ofgem says Ruby Energy will pay £1.2m after overcharging new customers",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/ruby-energy-ofgem-fine-bills-b3095499.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/ruby-energy-ofgem-fine-bills-b3095499.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:48:47Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/25/09/66dd892b9efc492dc4508d6b91bc9647Y29udGVudHNlYXJjaGFwaSwxNzk1Njg0ODM4-2.85479593.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4a791ca83471d591671c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.17463
-    },
-    {
-      "id": "a2de8b6488ef98a5af9fa41a",
-      "title": "Why Senegal has asked TikTok to ‘immediately’ remove content",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/senegal-tiktok-migrant-boat-videos-b3095481.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/senegal-tiktok-migrant-boat-videos-b3095481.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:48:06Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/02/14/2306255375..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "cfe61d8e08c31a73b371",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.17335
-    },
-    {
-      "id": "bafdc28e1cce7842508732de",
-      "title": "Trump’s former ICE director sounds alarm on agency: ‘Rip it down’",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/ice-caleb-vitello-trump-problems-b3095497.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/ice-caleb-vitello-trump-problems-b3095497.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:47:29Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/05/12/2298640727..?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "04247a4b9961062d706a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.1722
-    },
-    {
-      "id": "1dc51e17e501ec66a0d17ac8",
-      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
-      "translatedTitle": null,
-      "description": "James Trafford will renew a goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T06:10:11Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/5eea2e30-ecb4-11f1-8c26-c73f200610dd.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "12b0f176a1328cb2f045",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.16258
-    },
-    {
-      "id": "691bbf7d3c605dc7fd192268",
-      "title": "Teenagers paid for spreading misinformation about the pill online, BBC finds",
-      "translatedTitle": null,
-      "description": "Doctors fear a wave of misleading messaging on social media is contributing to rising teenage pregnancies.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61xv101yvo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cmd61xv101yvo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T06:03:28Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3894/live/b3baa950-ee38-11f1-99b6-a35a62fa4264.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2d74b5175c5e862be616",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.15481
-    },
-    {
-      "id": "5c7463e0d2b17287290839e7",
-      "title": "Donald Trump complains that getting rival leaders to hug still did not earn him a Nobel Peace Prize",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/trump-navi-pillay-nobel-prize-b3095478.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/trump-navi-pillay-nobel-prize-b3095478.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:36:49Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/21/31/GettyImages-2279674671.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "651def2ada9aea30f8df",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.15232
-    },
-    {
-      "id": "89e642ce941a3eaa7562997d",
-      "title": "JD Vance tries to imitate Donald Trump – and gets roasted for it",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/jd-vance-donald-trump-dance-b3095473.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/jd-vance-donald-trump-dance-b3095473.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:32:01Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/02/12/2307235154..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "a0a699ab1f43efce0414",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.14344
-    },
-    {
-      "id": "8829892d19170212b627357e",
-      "title": "Mum-of-three murdered in ‘cold-blooded, merciless’ attack by ex",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/stacey-hogg-lee-inglis-murder-b3095465.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/stacey-hogg-lee-inglis-murder-b3095465.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T14:31:47Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/02/13/01M8VDSWKZRE4XVV4MGC6E7QMP.jpg?width=1200&auto=webp&trim=39%2C0%2C692%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "bc5871acde996d4f369d",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.14301
-    },
-    {
-      "id": "5518c2ede39b84040501f3ff",
-      "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
-      "translatedTitle": null,
-      "description": "As BYD is banned from selling a ‘Defender clone’ in the EU, we look at vehicles that seemed to take inspiration from western models Tap the images, on mobile, to reveal the comparison The Chinese carmaker BYD boasts that its new seven-seater model, the Ti 7, is “unapologetically boxy” with a “chunky design” and “contemporary look”. The problem, according to a Dutch court, is that it bears more than a passing resemblance to a Land Rover Defender. BYD has been banned from selling the car in the EU",
-      "url": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
-      "canonicalUrl": "https://theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-02T09:00:26Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/6b37a3f8fbcfd78554f95d40c81356103c4eb5c7/0_0_5877_4707/master/5877.jpg?width=140&quality=85&auto=format&fit=max&s=1b163cb48c6093636be5beaed72325b3",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-02T16:18:18Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1e8ab9a5445ec64aa3f4",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.10645
+      "rankingScore": 4.84338,
+      "related": []
     }
   ]
 }
