@@ -4,10 +4,10 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T16:17:44Z",
-  "lastAttemptAt": "2026-12-05T16:17:44Z",
-  "lastSuccessfulUpdate": "2026-12-05T16:17:44Z",
-  "status": "current",
+  "generatedAt": "2026-12-05T20:17:51Z",
+  "lastAttemptAt": "2026-12-05T20:17:51Z",
+  "lastSuccessfulUpdate": "2026-12-05T20:17:51Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,10 +16,10 @@
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-05T16:17:43Z",
-      "lastSuccessAt": "2026-12-05T16:17:43Z",
-      "articlesRetrieved": 26,
-      "responseTimeMs": 387,
+      "lastAttemptAt": "2026-12-05T20:17:50Z",
+      "lastSuccessAt": "2026-12-05T20:17:51Z",
+      "articlesRetrieved": 25,
+      "responseTimeMs": 309,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-05T16:17:43Z",
-      "lastSuccessAt": "2026-12-05T16:17:43Z",
+      "lastAttemptAt": "2026-12-05T20:17:50Z",
+      "lastSuccessAt": "2026-12-05T20:17:51Z",
       "articlesRetrieved": 143,
-      "responseTimeMs": 262,
+      "responseTimeMs": 173,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-05T16:17:43Z",
-      "lastSuccessAt": "2026-12-05T16:17:44Z",
+      "lastAttemptAt": "2026-12-05T20:17:50Z",
+      "lastSuccessAt": "2026-12-05T20:17:51Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 558,
+      "responseTimeMs": 315,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-05T16:17:43Z",
-      "lastSuccessAt": "2026-12-05T16:17:43Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 418,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-05T20:17:50Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
@@ -78,7 +78,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -136,7 +136,7 @@
           "imageAlt": null,
           "category": "Technology",
           "topics": [],
-          "retrievedAt": "2026-12-05T16:17:43Z",
+          "retrievedAt": "2026-12-05T20:17:51Z",
           "dataSources": [
             "publisher-rss"
           ],
@@ -208,7 +208,129 @@
           "normalizedTitle": "world may face unprecedented danger over exponential technological change mi6 chief warns"
         }
       ],
-      "rankingScore": 11.63793
+      "rankingScore": 11.27357
+    },
+    {
+      "id": "7d1b7185d93269440b9ae92f",
+      "title": "Two men die in Channel crossing after girl's death",
+      "translatedTitle": null,
+      "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6x2eg3k37dvo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T18:59:11Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bfb854df758b917a8eec",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "1c9a3ae8c9d9a95367128635",
+          "title": "Two men die during Channel crossing, taking toll to three in two days",
+          "translatedTitle": null,
+          "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”. Continue reading...",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+          "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-05T19:55:22Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-05T20:17:51Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "bfb854df758b917a8eec",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "two men die during channel crossing taking toll to three in two days"
+        }
+      ],
+      "rankingScore": 8.70538
+    },
+    {
+      "id": "eb7742ecd84a92f5b7798b8e",
+      "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
+      "translatedTitle": null,
+      "description": "Playoff final second leg: England 3-0 Ukraine (7-0 on agg) Russo, Mead and Stanway score as Bronze gets 150th cap Tick the checkbox. England have qualified for 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly-anticipated football party after a routine 3-0 win over Ukraine completed a 7-0 aggregate victory. It was a good job qualification was on the line, though, because otherwise the first 75 minutes of Saturday’s relatively processional outing at Wembley woul",
+      "url": "https://www.theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T19:44:36Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/bed458cc9fe290b4f28126eb8dedcdb04b7e592a/441_0_4747_3798/master/4747.jpg?width=140&quality=85&auto=format&fit=max&s=1be199fc5f38280aac0429772d80deb2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e482469885df52330e0a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "2537d601651d87c13664864f",
+          "title": "England's Lionesses reach Women's World Cup - but Scotland and Wales miss out",
+          "translatedTitle": null,
+          "description": "England's women's football team have reached next summer's World Cup finals in Brazil after beating Ukraine 7-0 on aggregate in their qualifying play-off.",
+          "url": "https://news.sky.com/story/englands-lionesses-reach-womens-world-cup-but-scotland-and-wales-miss-out-13620526",
+          "canonicalUrl": "https://news.sky.com/story/englands-lionesses-reach-womens-world-cup-but-scotland-and-wales-miss-out-13620526",
+          "sourceName": "Sky News",
+          "sourceDomain": "news.sky.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-05T18:09:00Z",
+          "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-england-women-football_7425483.jpg?20261205181325",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-05T20:17:51Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "e482469885df52330e0a",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "england s lionesses reach women s world cup but scotland and wales miss out"
+        }
+      ],
+      "rankingScore": 8.52323
     },
     {
       "id": "54700782cfd9bef46218a9a1",
@@ -230,45 +352,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "5813d02ada8a964f0ac1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.50505
-    },
-    {
-      "id": "4fe7e0de521a20659e97706f",
-      "title": "All (well, some) of the things Trump and his team are still blaming Biden for",
-      "translatedTitle": null,
-      "description": "The president has name dropped his predecessor hundreds of times since returning to office, pointing the finger when things go south, Alex Woodward reports",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blames-biden-nvidia-measles-b3097125.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-blames-biden-nvidia-measles-b3097125.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T15:07:08Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/09/13/2183894003..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "257c1863da30794d27eb",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.31067
+      "rankingScore": 8.07349,
+      "related": []
     },
     {
       "id": "5ee9dcec7bed10e4d455379e",
@@ -290,7 +382,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -329,7 +421,37 @@
           "normalizedTitle": "ai will cause human extinction in the next few years without regulation warns anthropic investor"
         }
       ],
-      "rankingScore": 8.29868
+      "rankingScore": 7.97204
+    },
+    {
+      "id": "4fe7e0de521a20659e97706f",
+      "title": "All (well, some) of the things Trump and his team are still blaming Biden for",
+      "translatedTitle": null,
+      "description": "The president has name dropped his predecessor hundreds of times since returning to office, pointing the finger when things go south, Alex Woodward reports",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blames-biden-nvidia-measles-b3097125.html",
+      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-blames-biden-nvidia-measles-b3097125.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T15:07:08Z",
+      "imageUrl": "https://static.independent.co.uk/2026/11/09/13/2183894003..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "257c1863da30794d27eb",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.89991,
+      "related": []
     },
     {
       "id": "e09f2803c1130b15ebf93b75",
@@ -351,44 +473,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "aced8697f6294b40a63c",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.9798,
-      "related": []
-    },
-    {
-      "id": "ab8d0761a3c6a55d39d555c4",
-      "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-      "translatedTitle": null,
-      "description": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty Firefighters in England are attending nearly 20% more floods than a decade ago, and fire chiefs warn they are not equipped to cope with worsening climate-driven deluges. Official data shows fire crews in England responded to an average of 16,824 flooding incidents a year over the past five years, up from 14,077 between 2011 and 2016. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-      "canonicalUrl": "https://theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T10:00:23Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/19f753deeddd46c3c2c0bfe1e0809a61b994cfdf/748_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=497ee7a6ef451ba0b148f1735274ce9b",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b097d0a56adcd202a666",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 7.89116,
+      "rankingScore": 7.65294,
       "related": []
     },
     {
@@ -411,14 +503,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:44Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "939abbb4ae3b5d4cc07e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.72462,
+      "rankingScore": 7.45859,
       "related": [
         {
           "id": "8587c82c11ae1923de2fa8fe",
@@ -453,97 +545,6 @@
       ]
     },
     {
-      "id": "62fc50f68a17e3472bdb3cc5",
-      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
-      "translatedTitle": null,
-      "description": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T16:13:09Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ceb/live/e75a06e0-f0c0-11f1-9105-71ad8febac3b.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "48e91628f880c1cbfebc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "6c6d6983f078df6faf3c3f3d",
-          "title": "F1 Abu Dhabi GP LIVE: Isack Hadjar takes first-ever pole position at final race of season",
-          "translatedTitle": null,
-          "description": "Follow live F1 updates from the Yas Marina Circuit and the final round of the 2026 campaign",
-          "url": "https://www.independent.co.uk/f1/f1-live-abu-dhabi-grand-prix-stream-qualifying-race-start-time-schedule-results-b3097023.html",
-          "canonicalUrl": "https://independent.co.uk/f1/f1-live-abu-dhabi-grand-prix-stream-qualifying-race-start-time-schedule-results-b3097023.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-05T15:30:20Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/05/15/2026-12-05T152916Z_1771687231_UP1EMC5170R8E_RTRMADP_3_MOTOR-F1-ABUDHABI.JPG?width=1200&auto=webp&crop=3%3A2",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-05T16:17:43Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "48e91628f880c1cbfebc",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "f1 abu dhabi gp live isack hadjar takes first ever pole position at final race of season"
-        },
-        {
-          "id": "58942188e650329e9a1880b3",
-          "title": "F1 grid: Starting positions for Abu Dhabi Grand Prix",
-          "translatedTitle": null,
-          "description": "F1 heads to the Yas Marina Circuit for the traditional season finale as the 2026 season reaches its climax this weekend",
-          "url": "https://www.independent.co.uk/f1/f1-starting-grid-abu-dhabi-2026-hamilton-antonelli-verstappen-b3097020.html",
-          "canonicalUrl": "https://independent.co.uk/f1/f1-starting-grid-abu-dhabi-2026-hamilton-antonelli-verstappen-b3097020.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-05T15:14:50Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/04/12/2302905716..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-05T16:17:43Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "48e91628f880c1cbfebc",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "f1 grid starting positions for abu dhabi grand prix"
-        }
-      ],
-      "rankingScore": 7.50056
-    },
-    {
       "id": "8eb718e7cd7fb74c5bdb745d",
       "title": "This was the day Manchester United’s crisis descended into all-out war",
       "translatedTitle": null,
@@ -570,8 +571,8 @@
       "clusterId": "a1ffdee4140bad804107",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.09672
+      "rankingScore": 6.65885,
+      "related": []
     },
     {
       "id": "d95052855ad3345d4734d3f1",
@@ -600,37 +601,7 @@
       "clusterId": "b3d6552f364b1b24c249",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.00905
-    },
-    {
-      "id": "f872f5ce9776a34f34467032",
-      "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
-      "translatedTitle": null,
-      "description": "Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed.",
-      "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
-      "canonicalUrl": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T07:21:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:44Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0e9211085468f1ae51f7",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.59833,
+      "rankingScore": 6.58866,
       "related": []
     },
     {
@@ -653,14 +624,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:44Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "25b7d568d693e47f0490",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.47192,
+      "rankingScore": 6.1865,
       "related": [
         {
           "id": "98907ea23e175c07aaf026a7",
@@ -725,184 +696,34 @@
       ]
     },
     {
-      "id": "dd2845cfd943153e8d8881ca",
-      "title": "Three board members ‘to exit Channel 4’ in wake of disastrous Huw Edwards documentary",
+      "id": "f872f5ce9776a34f34467032",
+      "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
       "translatedTitle": null,
-      "description": "It comes after a board member resigned on Tuesday just hours before the documentary was due to air",
-      "url": "https://www.independent.co.uk/news/uk/home-news/huw-edwards-channel-4-board-members-b3097257.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/huw-edwards-channel-4-board-members-b3097257.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed.",
+      "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+      "canonicalUrl": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T09:57:54Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/02/00/5ca7ac31584aad73dba00f0b74e50722Y29udGVudHNlYXJjaGFwaSwxNzk2MjUzMDg4-2.77480571.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-05T07:21:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "01f23a2d0d1012568db0",
+      "clusterId": "0e9211085468f1ae51f7",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.44759
-    },
-    {
-      "id": "79d54d2bad7e4510fb8fce10",
-      "title": "Thousands of veterans ignore Ministry of Defence call to prepare for war",
-      "translatedTitle": null,
-      "description": "Just one in five veterans has responded to the request",
-      "url": "https://www.independent.co.uk/news/uk/home-news/uk-military-veterans-strategic-reserve-b3097249.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/uk-military-veterans-strategic-reserve-b3097249.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T09:24:06Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/01/09/2305494223..?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4af25e351794361abea6",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.39991
-    },
-    {
-      "id": "33c8c7d4ddf337299dea98f3",
-      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
-      "translatedTitle": null,
-      "description": "Italian manager knows what it is like to watch Tottenham win the derby but champions have fearsome recent record Roberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan. It was May 2022 and the Italian was in charge at Shakhtar Donetsk, although the Ukrainian league had paused after Russia’s full-scale invasion of the country. De Zerbi was in L",
-      "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T08:00:21Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/c258f97f5092335f8009683dc99f3108ad0b0eb9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d100cc70a8f8d4f7c6572ba9b4c1a44a",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4f98cb72c40ce83af5b8",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.37799,
+      "rankingScore": 6.06156,
       "related": []
-    },
-    {
-      "id": "f363c4bc7321cb7fbb73169a",
-      "title": "Tensions rise as council ruling looms on RFU’s Twickenham concert plan",
-      "translatedTitle": null,
-      "description": "The Rolling Stones, U2 and Rihanna have rocked venue but local residents are digging their heels in as decision nears on plan to lure back the bands With a few minutes remaining of England’s wretched defeat by New Zealand last week, Twickenham let out a collective groan. On the big screen a message warned of an incident at Twickenham railway station. Delays were expected, detours advised. Rain was teeming down, Marcus Smith’s humiliating slip had just summed up England’s day and now this. To be",
-      "url": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
-      "canonicalUrl": "https://theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T08:00:21Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/335ca2eabf80f45cf97117539773e9c99aa65de6/491_63_2421_1937/master/2421.jpg?width=140&quality=85&auto=format&fit=max&s=59e8c2b95fb0f84c1e732b875e537c23",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "947780725ba3f5d710de",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.37799,
-      "related": []
-    },
-    {
-      "id": "f40fd6eb4257164be1e395fd",
-      "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-      "translatedTitle": null,
-      "description": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talent Conservative activists say the party’s now-paused parliamentary selection system is in chaos, with only 18 candidates of 635 currently in place and no sign of how long it will take for Kemi Badenoch to revamp it. Badenoch is understood to be looking at whether Conservative HQ should impose shortlists on local parties following worries that her plan to bring in a new generation",
-      "url": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
-      "canonicalUrl": "https://theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T08:00:21Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/6c6cadd833fc6c19f6ea489eb3213e1f44f3e67e/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cdb4eea5d0716b05d981f0508052c3a2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0812358e2e5e65e34dbc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.37799,
-      "related": []
-    },
-    {
-      "id": "588ab6913ffac5c52c24e233",
-      "title": "Russia demands release of journalist arrested by ICE in Virginia",
-      "translatedTitle": null,
-      "description": "Homeland Security says he should never have been admitted to the U.S.",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/russia-journalist-ice-arrest-virginia-b3097246.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/russia-journalist-ice-arrest-virginia-b3097246.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T08:54:09Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/30/20/40/GettyImages-2257017989.jpg?width=1200&auto=webp&trim=0%2C79%2C0%2C234",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "bebc1172bb607908f09e",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.35889
     },
     {
       "id": "85a2c7e3e2cd532c9e3922c2",
@@ -931,8 +752,8 @@
       "clusterId": "c6ae08aea550cc7d0b9f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.33706
+      "rankingScore": 6.05061,
+      "related": []
     },
     {
       "id": "dacaf1661df02af56f1ea8b2",
@@ -961,8 +782,8 @@
       "clusterId": "d65d403f3be88b6f52e6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.33289
+      "rankingScore": 6.04727,
+      "related": []
     },
     {
       "id": "b33f3706c9654aa9c3f87304",
@@ -984,14 +805,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "b4d8b77355a51b2ba85b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.30299,
+      "rankingScore": 6.04127,
       "related": []
     },
     {
@@ -1014,75 +835,45 @@
       "imageAlt": null,
       "category": "Culture",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "7e55edc3b265900b96da",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.30297,
+      "rankingScore": 6.04125,
       "related": []
     },
     {
-      "id": "9ca1b35d0cc4f0202a35dbee",
-      "title": "It’s Florida, Man review – stupid fun with celebrities pulling idiotic stunts",
+      "id": "15cc4c726e8199a1b4d31b85",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
       "translatedTitle": null,
-      "description": "In this comedy, TV stars recreate real-life dumb escapades of Floridians. It’s completely mindless – but Bob Odenkirk disguised in stick-on facial hair is a great moment What makes Florida Florida? From these shores, the Sunshine State has long been synonymous with two things: amusement parks and middle-class retirees. More recently, however, it has become associated with a seedy presidential residence and a whole new style of face. But forget those stereotypes for a second. It’s Florida, Man is",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max",
-      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck879lwz3xl9o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T08:00:21Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/341bba5107bcfdfa0117888e96c627f9241154d9/10_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=2f46120e4178f81b9ecbd66c037ebaec",
+      "publishedAt": "2026-12-05T01:32:28Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T12:17:48Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "48355702c9d75ad9593b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.28799,
-      "related": []
-    },
-    {
-      "id": "7005537a720bee8c1b0696dd",
-      "title": "Russia warns of retaliation over journalist’s arrest in US",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/russian-journalist-arrested-fbi-ice-b3097290.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/russian-journalist-arrested-fbi-ice-b3097290.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T12:32:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/10/27/16/32/GettyImages-2230637835.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "52027b99ed5a1feccc98",
+      "clusterId": "af845ce8dfdba4881d9e",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.28494
+      "rankingScore": 6.036
     },
     {
       "id": "5f304a4efbb1886aadcd29b5",
@@ -1104,13 +895,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "16b6cbf7d57e241e882d",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.03444,
       "related": [
         {
           "id": "4eb31a084b1b614dea1855df",
@@ -1142,8 +934,97 @@
           "sourceQuality": 1.0,
           "normalizedTitle": "funny cheeky educated king charles reminds me of my dad says idris elba"
         }
+      ]
+    },
+    {
+      "id": "33c8c7d4ddf337299dea98f3",
+      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+      "translatedTitle": null,
+      "description": "Italian manager knows what it is like to watch Tottenham win the derby but champions have fearsome recent record Roberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan. It was May 2022 and the Italian was in charge at Shakhtar Donetsk, although the Ukrainian league had paused after Russia’s full-scale invasion of the country. De Zerbi was in L",
+      "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
       ],
-      "rankingScore": 6.28201
+      "language": "en",
+      "publishedAt": "2026-12-05T08:00:21Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c258f97f5092335f8009683dc99f3108ad0b0eb9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d100cc70a8f8d4f7c6572ba9b4c1a44a",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4f98cb72c40ce83af5b8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.01132,
+      "related": []
+    },
+    {
+      "id": "f363c4bc7321cb7fbb73169a",
+      "title": "Tensions rise as council ruling looms on RFU’s Twickenham concert plan",
+      "translatedTitle": null,
+      "description": "The Rolling Stones, U2 and Rihanna have rocked venue but local residents are digging their heels in as decision nears on plan to lure back the bands With a few minutes remaining of England’s wretched defeat by New Zealand last week, Twickenham let out a collective groan. On the big screen a message warned of an incident at Twickenham railway station. Delays were expected, detours advised. Rain was teeming down, Marcus Smith’s humiliating slip had just summed up England’s day and now this. To be",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T08:00:21Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/335ca2eabf80f45cf97117539773e9c99aa65de6/491_63_2421_1937/master/2421.jpg?width=140&quality=85&auto=format&fit=max&s=59e8c2b95fb0f84c1e732b875e537c23",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "947780725ba3f5d710de",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.01132,
+      "related": []
+    },
+    {
+      "id": "9ca1b35d0cc4f0202a35dbee",
+      "title": "It’s Florida, Man review – stupid fun with celebrities pulling idiotic stunts",
+      "translatedTitle": null,
+      "description": "In this comedy, TV stars recreate real-life dumb escapades of Floridians. It’s completely mindless – but Bob Odenkirk disguised in stick-on facial hair is a great moment What makes Florida Florida? From these shores, the Sunshine State has long been synonymous with two things: amusement parks and middle-class retirees. More recently, however, it has become associated with a seedy presidential residence and a whole new style of face. But forget those stereotypes for a second. It’s Florida, Man is",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T08:00:21Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/341bba5107bcfdfa0117888e96c627f9241154d9/10_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=2f46120e4178f81b9ecbd66c037ebaec",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T12:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "48355702c9d75ad9593b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.01132,
+      "related": []
     },
     {
       "id": "f18d469619c65ef27ec5afc5",
@@ -1165,14 +1046,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "b76a7aa8d8fae9568519",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.23203,
+      "rankingScore": 5.98446,
       "related": []
     },
     {
@@ -1195,14 +1076,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "842c40a996ee84924b80",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.23199,
+      "rankingScore": 5.98443,
       "related": []
     },
     {
@@ -1225,23 +1106,23 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "d4859e3778322396ee3b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.23197,
+      "rankingScore": 5.98441,
       "related": []
     },
     {
-      "id": "15cc4c726e8199a1b4d31b85",
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "id": "aba32467cd6e3f16e5d4e448",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "translatedTitle": null,
-      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/ck879lwz3xl9o?at_campaign=rss&at_medium=RSS",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck868y92xjy6o?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -1250,81 +1131,20 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T01:32:28Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+      "publishedAt": "2026-12-05T19:04:15Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "af845ce8dfdba4881d9e",
+      "clusterId": "596c12cf14436fb74fd1",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.22919
-    },
-    {
-      "id": "df87bba886bb99444782e2ff",
-      "title": "At least two Australians among miners taken hostage in Pakistan",
-      "translatedTitle": null,
-      "description": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. More than ⁠950 people, including foreigners, have ⁠been ⁠secured by ​security forces, after militants attacked a camp at Barrick Mining’s Reko Diq copper",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-      "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T04:46:18Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/d93892b250d6bad60c0e66caf226d3307c95018a/495_1880_2210_1768/master/2210.jpg?width=140&quality=85&auto=format&fit=max&s=a49a1ed77125f5def47a8d1429864766",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "8eaa8ddbff5d66aecd2a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "db5a8b22fc8a6f88f462eead",
-          "title": "Two Australians among foreign nationals taken hostage in deadly attack on Pakistan gold mine",
-          "translatedTitle": null,
-          "description": "The mining project is a major part of Pakistan’s plans to develop its mineral resources",
-          "url": "https://www.independent.co.uk/asia/south-asia/pakistan-gold-mine-attack-reko-diq-australian-hostages-b3097259.html",
-          "canonicalUrl": "https://independent.co.uk/asia/south-asia/pakistan-gold-mine-attack-reko-diq-australian-hostages-b3097259.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-05T10:32:15Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/05/10/2299084306..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-05T16:17:43Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "8eaa8ddbff5d66aecd2a",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "two australians among foreign nationals taken hostage in deadly attack on pakistan gold mine"
-        }
-      ],
-      "rankingScore": 6.19973
+      "rankingScore": 5.965
     },
     {
       "id": "feeda1f57f3a8076df0186e9",
@@ -1346,23 +1166,23 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "21d7e56cdfcf3adc510e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.19793,
+      "rankingScore": 5.95715,
       "related": []
     },
     {
-      "id": "02cb8eb4763b131c6350466e",
-      "title": "Man Utd v Coventry to kick off at 16:35 after fans blockade training ground",
+      "id": "c09d9ee1fba6459e00ee0748",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
       "translatedTitle": null,
-      "description": "Manchester United's game against Coventry City on Saturday is to take place on Saturday, despite a protest from fans blocking players from leaving the Old Trafford club's Carrington training ground.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_campaign=rss&at_medium=RSS",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cklyezl0e366o?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -1371,8 +1191,38 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T16:11:28Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg",
+      "publishedAt": "2026-12-05T18:55:01Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a8af30e3847349e44565",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.9475
+    },
+    {
+      "id": "7005537a720bee8c1b0696dd",
+      "title": "Russia warns of retaliation over journalist’s arrest in US",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.independent.co.uk/bulletin/news/russian-journalist-arrested-fbi-ice-b3097290.html",
+      "canonicalUrl": "https://independent.co.uk/bulletin/news/russian-journalist-arrested-fbi-ice-b3097290.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T12:32:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/10/27/16/32/GettyImages-2230637835.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
@@ -1380,19 +1230,49 @@
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "f16b177c12027337309c",
+      "clusterId": "52027b99ed5a1feccc98",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 5.92915,
+      "related": []
+    },
+    {
+      "id": "652dbea0e22717a09b9e2d34",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "translatedTitle": null,
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm782xw1dw56o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T18:08:07Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d8412a8bd6b9b3cd6dd0",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.09714
+      "rankingScore": 5.86092
     },
     {
-      "id": "8d7a54c66d432d7ee204b72e",
-      "title": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
+      "id": "fe05bc5f0a8dc80964a2f4d2",
+      "title": "Brentford v Manchester City: Premier League – live",
       "translatedTitle": null,
-      "description": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reports A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust. An investigation by Newcastle upon Tyne hospitals NHS foundation trust found that Karen Booth made serious clinical errors, performed operations beyond her level of skill and experience, and failed to seek help when needed, the BBC reported. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
-      "canonicalUrl": "https://theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
+      "description": "⚽ Premier League updates from the 8pm GMT kick-off⚽ Live scores | Tables | Top scorers | And email Scott Manchester City get the ball rolling. Dias goes long down the right but can’t find Ndiaye. Lewis-Potter gets Brentford’s first touch of the ball. Both sets of fans giving it plenty. The teams are out! Brentford in their red and white stripes, Manchester City in second-choice black with yellow trim. A fine Saturday-night atmosphere, the sort of which Whigfield would doubtless approve. Dee dee",
+      "url": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "canonicalUrl": "https://theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1401,20 +1281,110 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T15:37:33Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/f6206cab21c24db3bb359cd05e3b6115fd90be7d/0_183_1233_986/master/1233.png?width=140&quality=85&auto=format&fit=max&s=76ed6a41952d50f68da804b2846405ee",
+      "publishedAt": "2026-12-05T20:08:05Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/d1ea2a98ad3dcaf67361b33169f0353a232e5e1e/290_90_2729_2184/master/2729.jpg?width=140&quality=85&auto=format&fit=max&s=15452e3c1bdb263a31e17af83048be9e",
       "imageAlt": null,
-      "category": "Domestic",
+      "category": "Sports",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "fabf98aae8ab90d583f2",
+      "clusterId": "f1fef20c67a782a513aa",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.02953
+      "rankingScore": 5.82012
+    },
+    {
+      "id": "c318089661e19a55f8ff5840",
+      "title": "Strictly Come Dancing musicals week – live",
+      "translatedTitle": null,
+      "description": "Jazzhands at the ready for the last themed episode of the series. But which of our six couples will get rave reviews and make it through to the semi-final? Take your dress circle seats, turn off your phones and careful with those noisy sweet wrappers. We’re about to be beamed live to the Elstree Studios ballroom… Bargain basement gameshow The Famous Finish Line just wrapping up on BBC One. No Strictly alumni in the neon-lit mobility scooters this week, sadly. Continue reading...",
+      "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/05/strictly-come-dancing-musicals-week-live",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/live/2026/dec/05/strictly-come-dancing-musicals-week-live",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T20:05:33Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/228962216ab8f9f97ad7e03214bee0f6648c75f9/395_0_3953_3162/master/3953.jpg?width=140&quality=85&auto=format&fit=max&s=1975e44a20b3968e1d5687e7f4f36072",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "020c20e0aac83bcee321",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.81501
+    },
+    {
+      "id": "a1c2a9e4125e4f55dbba3afe",
+      "title": "Brighton’s dip continues as De Cuyper can’t break Nottingham Forest deadlock",
+      "translatedTitle": null,
+      "description": "Brighton’s Premier League dip continued with astalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried up for Fabian Hürzeler’s side. The City Ground stalemate was their fourth match without a win or goal and any optimistic hopes of a title challenge took another hit. Maxim De Cuyper hit the post and missed an open goal as the Seagulls missed out on the chance to go second. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/05/nottingham-forest-brighton-premier-league-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/nottingham-forest-brighton-premier-league-match-report",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T19:51:50Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c7493c771bd0069dbbf1325e443c3f6e3557c6e4/385_0_2282_1826/master/2282.jpg?width=140&quality=85&auto=format&fit=max&s=c92e2b54f5241019134c0ddb57986c73",
+      "imageAlt": null,
+      "category": "Sports",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bf20c8ee481f40315dba",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.78756
+    },
+    {
+      "id": "40f09ba373c1f5a6667d3879",
+      "title": "Scottish Premiership: Celtic take over at the top after demolition of St Johnstone",
+      "translatedTitle": null,
+      "description": "Hearts put five past St Mirren to maintain challenge Dundee United and Dundee win at the death Celtic stormed back to the top of the Premiership with a 5-1 thrashing of St Johnstone at Celtic Park. Celtic struggled to break down a dogged defence until the 53rd minute when the visitors’ Matty Foulds scored an own goal and Camilo Durán netted a penalty Foulds conceded five minutes later. Enes Alic reduced the deficit in the 67th minute with a terrific strike, but the Celtic centre-back Liam Scales",
+      "url": "https://www.theguardian.com/football/2026/dec/05/scottish-premiership-celtic-hearts",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/scottish-premiership-celtic-hearts",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T19:51:30Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/361bf22d07376a1ef8d04ae0fe89b727b1cc60b3/720_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=0665465357dcf42328b11fa6ebe70506",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "60491444238794209c38",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.7869
     },
     {
       "id": "8aa0ccb3b8057208acff9117",
@@ -1443,8 +1413,38 @@
       "clusterId": "3c3b3864a9b166c00be9",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.98095,
+      "rankingScore": 5.76549,
       "related": []
+    },
+    {
+      "id": "c217b864d071aebefdf6b10d",
+      "title": "Trump renames California forest after film star John Wayne",
+      "translatedTitle": null,
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c67423j09vwzo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T16:59:38Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c75930a444e06453767f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.74105
     },
     {
       "id": "1fcc05580324e11e8810bd74",
@@ -1473,16 +1473,16 @@
       "clusterId": "b0cfb4f799fb67775b5e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.89859,
+      "rankingScore": 5.69954,
       "related": []
     },
     {
-      "id": "0e171db8c9bc2bf7689be9b8",
-      "title": "Manchester United v Coventry goes ahead after protest delay; Aston Villa v Crystal Palace: football - live",
+      "id": "278a27a74ad252c0d939fca1",
+      "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
       "translatedTitle": null,
-      "description": "⚽ Goals and updates from Saturday’s 3pm GMT kick-offs⚽ Manchester United players blocked at training ground⚽ Live scores | Latest tables | Top scorers | And mail Taha Not many Leeds fans could have imagined they would be challenging for Europe while Manchester United’s supporters are stopping their team getting to the ground when the Yorkshire side were at the lowest ebb in League One, but here we are. Leeds are unbeaten in 10 at home and could be in fifth at full-time, so there are few reasons",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-      "canonicalUrl": "https://theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "description": "“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters against the ownership blockaded the team bus from departing. The players arrived here for the delayed 4.35pm kick-off to chants against the Glazer family and Sir Jim Ratcliffe and began last in the Premier League with Crystal Palace leading at Aston Villa. Yet by the close they were up to 18th after a display that showed t",
+      "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1491,88 +1491,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T16:04:39Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/63b33c1196bcd3d8c879f1bd252dc0e2586c6fd0/363_0_2250_1800/master/2250.jpg?width=140&quality=85&auto=format&fit=max&s=68732e2dac632a9ab618da299e77c3b5",
-      "imageAlt": null,
-      "category": "Sports",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e2035e614b7e83e4597f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.81338
-    },
-    {
-      "id": "e97aba4e7d8d5e91ae9fe424",
-      "title": "Girl who died crossing Channel was 11 and Turkish",
-      "translatedTitle": null,
-      "description": "The young girl is thought to have been travelling with her mother and sibling.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c6x2eg3k37dvo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T13:37:00Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
+      "publishedAt": "2026-12-05T18:45:25Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9d213501fca6d4fbe12982069dfb8878411a5e4c/310_0_2930_2344/master/2930.jpg?width=140&quality=85&auto=format&fit=max&s=63ee926422ef0824f20844bad5e1db82",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "f060ade58c9c02f1f2bc",
+      "clusterId": "001d92e4ce99b9330d7d",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.80567
+      "rankingScore": 5.65947
     },
     {
-      "id": "c96c11af49f598688211db26",
-      "title": "After the Burnham bounce, is this week the government's first wobble?",
+      "id": "8d7a54c66d432d7ee204b72e",
+      "title": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
       "translatedTitle": null,
-      "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/ckjwj1ew53x0o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T13:30:12Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ecb761359cccdfc70144",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.79377
-    },
-    {
-      "id": "14f96780e9477005a6bec158",
-      "title": "Horse racing: Il Etait Temps imperious in Tingle Creek but Cristal D’Estruval suffers fatal injury – updates",
-      "translatedTitle": null,
-      "description": "Grand Sefton Chase headlines Aintree action too Greg Wood’s Saturday preview | Follow us on TikTok 1. MONTREGARD (Richie McLernon) 5-2 fav; 2. Ain’t That A Shame, 3. Off The Jury. 11 ran. Five to jump now, Cruz Control pulled up, Beauport still leads, and Bill Baxter is a faller at the 18th … Continue reading...",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/05/horse-racing-tingle-creek-bumper-sandown-card-live",
-      "canonicalUrl": "https://theguardian.com/sport/live/2026/dec/05/horse-racing-tingle-creek-bumper-sandown-card-live",
+      "description": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reports A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust. An investigation by Newcastle upon Tyne hospitals NHS foundation trust found that Karen Booth made serious clinical errors, performed operations beyond her level of skill and experience, and failed to seek help when needed, the BBC reported. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
+      "canonicalUrl": "https://theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1581,88 +1521,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T15:47:12Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/29c16713ad8b891c76510ac4f0348b7e8faed2d2/436_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=adca03eaf6d5b2a03c175a7ceea03940",
+      "publishedAt": "2026-12-05T15:37:33Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f6206cab21c24db3bb359cd05e3b6115fd90be7d/0_183_1233_986/master/1233.png?width=140&quality=85&auto=format&fit=max&s=76ed6a41952d50f68da804b2846405ee",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "7db3abeb7ce8f4afa999",
+      "clusterId": "fabf98aae8ab90d583f2",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.77855
+      "rankingScore": 5.60704,
+      "related": []
     },
     {
-      "id": "816c4d82d48f9fb3e5c00bc0",
-      "title": "Mayor blasts lack of information after ICE shooting near San Antonio strip mall: ‘This has to stop’",
+      "id": "448a5d6d38914484b1adc000",
+      "title": "Judd Trump digs in at UK Championship to prevent landmark all-Chinese final",
       "translatedTitle": null,
-      "description": "A lot of questions remained hours after an ICE agent shot a man near a strip mall in San Antonio on Friday.",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/san-antonio-ice-shooting-texas-mayor-b3097335.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/san-antonio-ice-shooting-texas-mayor-b3097335.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T16:16:09Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/05/16/14/AP26338836936428.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5a29872a65056ae6dba7",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.74665
-    },
-    {
-      "id": "15890a699325bc0d1fc7ae4e",
-      "title": "‘Brexit didn’t happen for us – we have only been betrayed’: Scottish fishermen struggling to keep their communities alive",
-      "translatedTitle": null,
-      "description": "Red tape, restrictive quotas, bureaucracy and a lack of jobs for the younger generation have left thousands of Scots feeling disillusioned",
-      "url": "https://www.independent.co.uk/news/uk/home-news/brexit-fishermen-scotland-red-tape-eu-andy-burnham-b3092891.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/brexit-fishermen-scotland-red-tape-eu-andy-burnham-b3092891.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T16:13:21Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/30/11/55/Jim-in-Scrabster-with-Hake.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ba6e25861ab71eb25707",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.74096
-    },
-    {
-      "id": "45eec7a635479c4fdee2f7f1",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "translatedTitle": null,
-      "description": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "canonicalUrl": "https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "description": "Briton holds off Chang to claim hard-fought victory Zhang Anda and Wu Yize meet in second semi-final Judd Trump shrugged off the tenacious challenge of China’s Chang Bingyu to book his place in his third consecutive UK Championship final with a 6-4 win in York. Trump came on strong when it mattered against his 24-year-old opponent, who had whitewashed Mark Williams in the previous round and appeared unfazed by the big occasion. Trump’s win means there will not be a first all-Chinese final at a t",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/judd-trump-uk-snooker-championship-final-chang-bingyu",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/05/judd-trump-uk-snooker-championship-final-chang-bingyu",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1671,88 +1551,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T15:20:27Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=508a37ae6f2271f6e93fa7e2585ff614",
-      "imageAlt": null,
-      "category": "Technology",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5c761ae6dcdc392971c6",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.72623
-    },
-    {
-      "id": "71d735b2919f8bd52462645c",
-      "title": "Man United latest: New kick-off time set as players finally arrive at Old Trafford after fan protest",
-      "translatedTitle": null,
-      "description": "Manchester United’s players have now arrived at Old Trafford for the delayed Premier League match after supporters twice blocked the team bus from leaving Carrington",
-      "url": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T16:04:32Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/05/15/01M93E4WJE9QTK5HV8W7PTF27M.jpg?width=1200&auto=webp&trim=175%2C0%2C175%2C0",
-      "imageAlt": null,
-      "category": "Sports",
-      "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1d9759ba6d74b879a1e2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.72315
-    },
-    {
-      "id": "3d531b6a82c93fba4928b87f",
-      "title": "British public are ‘ready for a conversation’ about closer EU ties, says Louise Haigh",
-      "translatedTitle": null,
-      "description": "Cabinet minister says lack of backlash to Andy Burnham’s plans shows UK is ‘ahead of the curve’",
-      "url": "https://www.independent.co.uk/news/uk/politics/louise-haigh-eu-brexit-europe-burnham-b3097273.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/politics/louise-haigh-eu-brexit-europe-burnham-b3097273.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-05T16:00:04Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/23/12/2306463505..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-05T18:03:28Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/12d0f4c21563368f7ffdc2e1eba6ace12375d7ae/579_611_4236_3389/master/4236.jpg?width=140&quality=85&auto=format&fit=max&s=bf2cde661f3f0c6cc35dce9e4e34530e",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "eb32d25d76edf24c1eb5",
+      "clusterId": "fe76dc86f01add419eaa",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.71418
+      "rankingScore": 5.58254
     },
     {
-      "id": "5fb862afe41f95ea07926b2b",
-      "title": "Championship roundup: Lankshear salvages point for Middlesbrough; Swansea thump Bristol City",
+      "id": "4f7360db5da0832cf25d6011",
+      "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
       "translatedTitle": null,
-      "description": "Middlesborough draw 1-1 with bottom club Derby Bristol City 2-4 Swansea; Bolton 3-1 Blackburn Will Lankshear struck with three minutes remaining to earn Middlesbrough a point against strugglers Derby at the Riverside to stay top of the table before the 3pm games. Middlesbrough, who started the day as one of four teams level on 35 points at the top, looked like losing to the bottom club as they toiled for more than 80 minutes to try to claw back the deficit that was created when Rhian Brewster fi",
-      "url": "https://www.theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
-      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
+      "description": "A performance of real conviction and verve against a flagging Liverpool offers a turning point for a manager finally arriving at his most potent XI It’s remarkable the difference three days can make. In the fourth minute of added time against Crystal Palace on Wednesday, Xabi Alonso was facing a fourth straight defeat and rumours were swirling that his job was under threat. Barely 65 hours later, his side were striding to a second successive win and are back on the fringes of the Champions Leagu",
+      "url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1761,20 +1581,170 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-05T15:13:18Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/c6cda70ff42dc9f0f35516e6aa4cf61824a113cf/321_0_3217_2574/master/3217.jpg?width=140&quality=85&auto=format&fit=max&s=61a11b3da211af172934b6bf3361b3df",
+      "publishedAt": "2026-12-05T17:59:26Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/77a1cc0a6a077f6b193ff6b5b1a2db686943ac64/876_0_4414_3532/master/4414.jpg?width=140&quality=85&auto=format&fit=max&s=d4542c4fba9b3e73fa2ed833e9560699",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-05T16:17:43Z",
+      "retrievedAt": "2026-12-05T20:17:51Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "cfa8c53d2a3e7f073d62",
+      "clusterId": "d5248e4e472ef1e57eac",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.71247
+      "rankingScore": 5.57529
+    },
+    {
+      "id": "c547ad9025862581ff2bab8c",
+      "title": "Leicester edge thriller after Searle and Van der Flier give Harlequins too much to do",
+      "translatedTitle": null,
+      "description": "Harlequins 28-32 Leicester Searle’s five kicks help leaders go five points clear Leicester march on at the top of the table. A bonus-point win at Harlequins may sound fairly routine for the Tigers, but they made it as hard for themselves as they could, having to overturn an early deficit to hit the front a few minutes into the second half. Quins were not done, but their enthusiastic start was only fitfully replicated as the game wore on and the lungs drew more heavily. They come away with two bo",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/harlequins-leicester-prem-rugby-union-match-report",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/05/harlequins-leicester-prem-rugby-union-match-report",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T17:51:14Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9aa5e3e8a8a123b8c3675cb3e945c700592c5ae8/1218_541_2895_2316/master/2895.jpg?width=140&quality=85&auto=format&fit=max&s=c93432dbe72b41721861e3ec4a8e135c",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "43c6be1bdb320d91727a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.56066
+    },
+    {
+      "id": "9de89529739d8bf2984165d2",
+      "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
+      "translatedTitle": null,
+      "description": "For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After squandering three points in stoppage time at Chelsea on Wednesday, here they threw away a 3-0 half-time lead, Aston Villa snatching a point with almost the last kick of the game. In midweek, they led with 93 minutes and 48 seconds showing on the Stamford Bridge clocks, and here with 94 minutes and 56 seconds gone. It was another sickening finale for Thomas Frank, for whom a first point since taking",
+      "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T17:38:28Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3548b881923b45705e9be1c9bab1b67262269c19/321_91_2955_2366/master/2955.jpg?width=140&quality=85&auto=format&fit=max&s=bf39dbd31f9474f0d2dd6451a0373945",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "eebf46db0b484ce83a55",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.53809
+    },
+    {
+      "id": "dc008ffbe647e608d794ecd2",
+      "title": "New York City chef dies after being beaten by youths in subway station",
+      "translatedTitle": null,
+      "description": "Three children aged 12 to 17 charged with attempted murder over attack on Jacky Jie Cai Liang in Brooklyn A 42-year-old Brooklyn chef has died after New York City authorities say he was beaten by teenagers inside a subway station in the Sunset Park neighborhood. Jacky Jie Cai Liang, a Chinese immigrant, died on Friday, according to a statement from the Brooklyn district attorney, Eric Gonzalez. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T17:09:04Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/92bb2356bf2b557ce1400dc9b7c2fa8e1ae153a7/54_0_1854_1484/master/1854.jpg?width=140&quality=85&auto=format&fit=max&s=3571b23f57b068205b711da3daa502be",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b44d93bdec67b6d11e76",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.48711
+    },
+    {
+      "id": "de18e9d3dadfdadb5c748b44",
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "translatedTitle": null,
+      "description": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned. Sources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI)",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T17:00:31Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/26df08831dbf2cde8f2402d7ba058ef6033a2fdc/426_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=1f7bdb0698ee2435121ba9d1a343cd95",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f9d6591df834eed45ecb",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.47255
+    },
+    {
+      "id": "d240f56059fb8512279b19d4",
+      "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+      "translatedTitle": null,
+      "description": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian Thompson Luigi Mangione, the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge to sentence him to no ⁠more than 25 years in ⁠prison in a court filing ​on Saturday. In a letter to the US district judge Margaret Garnett attached to his lawyers’ sentencing memorandum, the 28-year-old apologized to Thompson’s family and s",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-05T16:39:24Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/48249f17e0e02623a995fa79bd4253f06071374a/387_0_3868_3094/master/3868.jpg?width=140&quality=85&auto=format&fit=max&s=a108305bce9b9eea040814331e49db9c",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-05T20:17:51Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7bd364b614ca99fa3bfe",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.43706
     }
   ]
 }
