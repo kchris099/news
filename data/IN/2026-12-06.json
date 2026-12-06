@@ -4,10 +4,10 @@
   "countryName": "India",
   "timeZone": "Asia/Kolkata",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T08:18:02Z",
-  "lastAttemptAt": "2026-12-06T08:18:02Z",
-  "lastSuccessfulUpdate": "2026-12-06T08:18:02Z",
-  "status": "current",
+  "generatedAt": "2026-12-06T12:18:08Z",
+  "lastAttemptAt": "2026-12-06T12:18:08Z",
+  "lastSuccessfulUpdate": "2026-12-06T12:18:08Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,32 +16,32 @@
       "sourceId": "the-hindu-national",
       "sourceName": "The Hindu",
       "status": "success",
-      "lastAttemptAt": "2026-12-06T08:18:00Z",
-      "lastSuccessAt": "2026-12-06T08:18:01Z",
+      "lastAttemptAt": "2026-12-06T12:18:07Z",
+      "lastSuccessAt": "2026-12-06T12:18:07Z",
       "articlesRetrieved": 60,
-      "responseTimeMs": 1036,
+      "responseTimeMs": 849,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "indian-express",
       "sourceName": "The Indian Express",
-      "status": "success",
-      "lastAttemptAt": "2026-12-06T08:18:00Z",
-      "lastSuccessAt": "2026-12-06T08:18:02Z",
-      "articlesRetrieved": 200,
-      "responseTimeMs": 1062,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-06T12:18:07Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '403 Forbidden' for url 'https://indianexpress.com/section/india/feed/' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "sourceId": "hindustan-times-india",
       "sourceName": "Hindustan Times",
       "status": "success",
-      "lastAttemptAt": "2026-12-06T08:18:00Z",
-      "lastSuccessAt": "2026-12-06T08:18:02Z",
+      "lastAttemptAt": "2026-12-06T12:18:07Z",
+      "lastSuccessAt": "2026-12-06T12:18:07Z",
       "articlesRetrieved": 100,
-      "responseTimeMs": 1161,
+      "responseTimeMs": 817,
       "errorType": null,
       "errorMessage": null
     },
@@ -49,10 +49,10 @@
       "sourceId": "ndtv-top",
       "sourceName": "NDTV",
       "status": "success",
-      "lastAttemptAt": "2026-12-06T08:18:00Z",
-      "lastSuccessAt": "2026-12-06T08:18:02Z",
+      "lastAttemptAt": "2026-12-06T12:18:07Z",
+      "lastSuccessAt": "2026-12-06T12:18:08Z",
       "articlesRetrieved": 20,
-      "responseTimeMs": 1387,
+      "responseTimeMs": 926,
       "errorType": null,
       "errorMessage": null
     }
@@ -78,13 +78,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
+      "retrievedAt": "2026-12-06T12:18:07Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "01d5cb09e27af06b10f5",
+      "clusterId": "cca78bb371c583661dc4",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 11.38264,
       "related": [
         {
           "id": "f5233b44f27c28b264523e64",
@@ -110,11 +111,42 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "01d5cb09e27af06b10f5",
+          "clusterId": "cca78bb371c583661dc4",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.05,
           "normalizedTitle": "ahead of maharashtra assembly session sharad pawar s ncp sp kept out of mva press meet"
+        },
+        {
+          "id": "a40b32ade5f8cc84fb1d97ac",
+          "title": "‘Consider me part of your group’: Rohit Pawar to MVA as NCP(SP) left out of key meeting",
+          "translatedTitle": null,
+          "description": "Pawar's remarks came after the Maha Vikas Aghadi did not invite the NCP(SP) in a key huddle ahead of the winter session of the Maharashtra legislative assembly.",
+          "url": "https://www.hindustantimes.com/india-news/consider-me-part-of-your-group-rohit-pawar-throws-weight-behind-india-bloc-as-ncp-sp-split-widens-101796538431422.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/consider-me-part-of-your-group-rohit-pawar-throws-weight-behind-india-bloc-as-ncp-sp-split-widens-101796538431422.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T06:45:46Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/rohit_pawar_1796539432047_eW7D_1796539432164_6ZPo_28ecf254-6e7a-4141-91d0-118477a47781_Iel1.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "cca78bb371c583661dc4",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "consider me part of your group rohit pawar to mva as ncp sp left out of key meeting",
+          "rankingScore": 8.26977
         },
         {
           "id": "769644e46c536a0385cfbacf",
@@ -140,14 +172,13 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "01d5cb09e27af06b10f5",
+          "clusterId": "cca78bb371c583661dc4",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
           "normalizedTitle": "after rohit pawar s jibe sharad pawar s ncp invited to opposition meet"
         }
-      ],
-      "rankingScore": 10.39663
+      ]
     },
     {
       "id": "98514ca71f6f5d74852d2537",
@@ -164,22 +195,53 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T06:48:07Z",
+      "publishedAt": "2026-12-06T10:47:57Z",
       "imageUrl": "https://th-i.thgim.com/public/incoming/2lvbsp/article71783245.ece/alternates/LANDSCAPE_1200/11908_16_5_2025_19_24_55_2_DSC_4701.JPG",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
+      "retrievedAt": "2026-12-06T12:18:07Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "b8bef310dd3b27191b06",
+      "clusterId": "e7bd2a2cef942c01d123",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 9.99362,
       "related": [
         {
-          "id": "97c842e66b30789293875ab1",
-          "title": "CM Fadnavis meets Sharad Pawar, Supriya Sule days after delimitation support in House",
+          "id": "2e86a75f0a59746344540b40",
+          "title": "Maharashtra CM Devendra Fadnavis, BJP leader Nishikant Dubey visit Sharad Pawar at Mumbai hospital",
+          "translatedTitle": null,
+          "description": "Maharashtra chief minister Devendra Fadnavis and BJP leader Nishikant Dubey met Sharad Pawar at Breach Candy Hospital in Mumbai.",
+          "url": "https://www.hindustantimes.com/india-news/maharashtra-cm-devendra-fadnavis-bjp-leader-nishikant-dubey-visit-sharad-pawar-at-mumbai-hospital-video-101796550599689.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/maharashtra-cm-devendra-fadnavis-bjp-leader-nishikant-dubey-visit-sharad-pawar-at-mumbai-hospital-video-101796550599689.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T09:50:44Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/sharadpawar_1796550729246_fceW_1796550729396_mdOE_3b1c3d88-c86f-41e0-b2fe-5bc4d84be87e_JGsw.jpg",
+          "imageAlt": null,
+          "category": "Science & Health",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "e7bd2a2cef942c01d123",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "maharashtra cm devendra fadnavis bjp leader nishikant dubey visit sharad pawar at mumbai hospital"
+        },
+        {
+          "id": "d86b92b2910808eb4f2967aa",
+          "title": "CM Fadnavis meets Sharad Pawar, Supriya Sule days after NCP(SP)'s delimitation support in House",
           "translatedTitle": null,
           "description": "The NCP(SP)'s support for the Centre had caused a rift with its allies in the Maha Vikas Aghadi (MVA) – the Congress and Shiv Sena (UBT).",
           "url": "https://www.hindustantimes.com/india-news/maharashtra-delimitation-supriya-sule-devendra-fadnavis-sharad-pawar-ncpsp-cabinet-mahayuti-101796542456374.html",
@@ -197,15 +259,15 @@
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-06T08:18:02Z",
+          "retrievedAt": "2026-12-06T12:18:07Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "b8bef310dd3b27191b06",
+          "clusterId": "e7bd2a2cef942c01d123",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
-          "normalizedTitle": "cm fadnavis meets sharad pawar supriya sule days after delimitation support in house"
+          "normalizedTitle": "cm fadnavis meets sharad pawar supriya sule days after ncp sp s delimitation support in house"
         },
         {
           "id": "68352adf132d2dd15fa4f5ef",
@@ -231,22 +293,113 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "b8bef310dd3b27191b06",
+          "clusterId": "e7bd2a2cef942c01d123",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
           "normalizedTitle": "devendra fadnavis meets sharad pawar at hospital supriya sule also present"
         }
-      ],
-      "rankingScore": 9.99417
+      ]
     },
     {
-      "id": "e87e1ef36c3398b4d8e969c6",
-      "title": "PM Modi to visit Thirupparakundram today",
+      "id": "5ad49bc19ef2aa5bccea46ac",
+      "title": "Congress Sweeps Ladakh Council Polls, BJP Wins Fewer Seats Than Independents",
       "translatedTitle": null,
-      "description": "The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
-      "url": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece",
-      "canonicalUrl": "https://thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece",
+      "description": "In Leh district, Congress is leading in four seats, compared to one for the BJP.",
+      "url": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762",
+      "canonicalUrl": "https://ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762",
+      "sourceName": "NDTV",
+      "sourceDomain": "ndtv.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:45:11Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/vd2cfn71z_ladakh-polling_625x300_04_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:08Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1019182dfd167d59ca64",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "63ecfa0177bc0bf2f9f58328",
+          "title": "Results for Ladakh polls today; Congress leads in seven seats, BJP in three",
+          "translatedTitle": null,
+          "description": null,
+          "url": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760/",
+          "canonicalUrl": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760",
+          "sourceName": "The Indian Express",
+          "sourceDomain": "indianexpress.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T07:01:31Z",
+          "imageUrl": "https://images.indianexpress.com/2026/12/ladakh-polls.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T08:18:01Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "1019182dfd167d59ca64",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 6.63944,
+          "normalizedTitle": "results for ladakh polls today congress leads in seven seats bjp in three",
+          "sourceQuality": 1.0
+        },
+        {
+          "id": "01dbc202e2ae87b3fd24be7e",
+          "title": "Ladakh election results LIVE: Congress wins 50 of 97 seats in hill council polls; Independents bag more than BJP's 20",
+          "translatedTitle": null,
+          "description": "Ladakh election results LIVE: The Congress has also recorded a strong performance in Leh, winning 21 of the 23 LAHDC seats. It has also won 19 of the 21 wards in the Leh Municipal Council, with the BJP securing the remaining two.",
+          "url": "https://www.hindustantimes.com/india-news/ladakh-hill-council-election-results-live-lahdc-updates-bjp-vote-counting-8-hill-councils-sonam-wangchuk-101796531401907.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/ladakh-hill-council-election-results-live-lahdc-updates-bjp-vote-counting-8-hill-councils-sonam-wangchuk-101796531401907.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T04:53:13Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/ANI-20261204544-0_1796553854782_LyYO_1796553868341_y6Vy_82733b8a-9009-470c-bbe6-fea963f94f37_Z6Om.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "1019182dfd167d59ca64",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "ladakh election results live congress wins 50 of 97 seats in hill council polls independents bag more than bjp s 20"
+        }
+      ],
+      "rankingScore": 9.71844
+    },
+    {
+      "id": "c2af46f8fb98d8ac04ae3589",
+      "title": "PM in Madurai LIVE: PM Modi's convoy arrives at Subramaniaswamy temple",
+      "translatedTitle": null,
+      "description": "Prime Minister offered prayers at the deepathoon as the chopper had made sorties around Thirupparankundram hillock",
+      "url": "https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -255,22 +408,52 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T06:31:52Z",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/4ivjcx/article71783229.ece/alternates/LANDSCAPE_1200/MaduraiPMModi.jpg",
+      "publishedAt": "2026-12-06T11:56:08Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/m8pyoc/article71783678.ece/alternates/LANDSCAPE_1200/thiru.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
+      "retrievedAt": "2026-12-06T12:18:07Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "58ddaf78d1e6a4ee8611",
+      "clusterId": "bce8cde08c8da554bd31",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
         {
+          "id": "2e4b8a913abedab2587c52ac",
+          "title": "PM Modi Madurai visit LIVE: PM Modi showers petals from helicopter over Deepathoon at Thiruparankundram Hill",
+          "translatedTitle": null,
+          "description": "PM Modi Madurai visit LIVE: PM Modi arrives in Madurai to offer prayers at Thirupparankundram temple and address a public rally. The hill shrine was at the centre of a major legal dispute over the lighting of the Karthigai Deepam lamp atop a stone pillar.",
+          "url": "https://www.hindustantimes.com/india-news/pm-modi-madurai-visit-thiruparankundram-temple-live-updates-lord-murugan-lamp-lighting-row-tvk-bjp-tamil-nadu-101796547538625.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/pm-modi-madurai-visit-thiruparankundram-temple-live-updates-lord-murugan-lamp-lighting-row-tvk-bjp-tamil-nadu-101796547538625.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T09:45:15Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/khkuhkkh_1796554953612_isPL_1796554971942_RPjp_fec66c13-e81e-41fb-a6c7-f4211ada11c8_pKjf.png",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "bce8cde08c8da554bd31",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "pm modi madurai visit live pm modi showers petals from helicopter over deepathoon at thiruparankundram hill"
+        },
+        {
           "id": "3c5c971e1c8eb186b164061f",
-          "title": "PM Modi to visit Madurai temple today: security heightened, Congress, CPI(M) question timing",
+          "title": "PM Modi to visit Madurai temple today: Security heightened, Congress, CPI(M) question timing",
           "translatedTitle": null,
           "description": "PM Modi's visit carries significance, as its comes weeks after the dispute over lighting the ceremonial lamp on the Deepathoon stone pillar.",
           "url": "https://www.hindustantimes.com/india-news/pm-modi-to-visit-madurai-temple-today-6-000-police-deployed-congress-cpi-m-question-timing-101796530634417.html",
@@ -288,11 +471,11 @@
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-06T08:18:02Z",
+          "retrievedAt": "2026-12-06T12:18:07Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "58ddaf78d1e6a4ee8611",
+          "clusterId": "bce8cde08c8da554bd31",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
@@ -322,7 +505,7 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "58ddaf78d1e6a4ee8611",
+          "clusterId": "bce8cde08c8da554bd31",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "rankingScore": 5.53609,
@@ -330,37 +513,99 @@
           "sourceQuality": 1.0
         }
       ],
-      "rankingScore": 8.61394
+      "rankingScore": 8.77549
     },
     {
-      "id": "b03817069d30ef4b21721a9c",
-      "title": "'Consider me part of your group': Rohit Pawar to Congress, UBT Sena as NCP(SP) split widens",
+      "id": "2acb0742bd79ab09937ca84e",
+      "title": "SpiceJet Crisis: Rs 1,843 Crore Loss, Grounded Planes, And A Fight To Survive",
       "translatedTitle": null,
-      "description": "Pawar's remarks came after the Maha Vikas Aghadi did not invite the NCP(SP) in a key huddle ahead of the winter session of the Maharashtra legislative assembly.",
-      "url": "https://www.hindustantimes.com/india-news/consider-me-part-of-your-group-rohit-pawar-throws-weight-behind-india-bloc-as-ncp-sp-split-widens-101796538431422.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/consider-me-part-of-your-group-rohit-pawar-throws-weight-behind-india-bloc-as-ncp-sp-split-widens-101796538431422.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
+      "description": "SpiceJet has faced financial difficulties before. The airline came close to shutting down in 2014.",
+      "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-1-843-crore-loss-grounded-planes-and-a-fight-to-survive-12424662",
+      "canonicalUrl": "https://ndtv.com/business-news/spicejet-crisis-rs-1-843-crore-loss-grounded-planes-and-a-fight-to-survive-12424662",
+      "sourceName": "NDTV",
+      "sourceDomain": "ndtv.com",
       "sourceCountry": "IN",
       "editionCountry": "IN",
       "coverageCountries": [
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T06:45:46Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/rohit_pawar_1796539432047_eW7D_1796539432164_6ZPo_28ecf254-6e7a-4141-91d0-118477a47781_Iel1.jpg",
+      "publishedAt": "2026-12-06T08:31:35Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-11/d8ihoups_spicejet_625x300_03_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
+      "retrievedAt": "2026-12-06T12:18:08Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "116383aab94589e76753",
+      "clusterId": "8a7f482cc501ab06bcbc",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.26977
+      "related": [
+        {
+          "id": "88094ebe3a8cdae9be9d603c",
+          "title": "SpiceJet posts ₹1,843 cr FY26 loss; auditor flags funding uncertainty",
+          "translatedTitle": null,
+          "description": "As of March 31, 2026, SpiceJet had a negative net worth of ₹675 crore, while its current liabilities exceeded its current assets by ₹5,007 crore",
+          "url": "https://www.hindustantimes.com/india-news/spicejet-posts-rs-1-843-cr-fy26-loss-auditor-flags-funding-uncertainty-101796543559704.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/spicejet-posts-rs-1-843-cr-fy26-loss-auditor-flags-funding-uncertainty-101796543559704.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T07:52:39Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/SpiceJet--on-Friday--also-sought-the-Directorate-G_1796543552356_NhLt.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8a7f482cc501ab06bcbc",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "spicejet posts 1 843 cr fy26 loss auditor flags funding uncertainty"
+        },
+        {
+          "id": "2f148ccb10dd14aec9f1f538",
+          "title": "India news Live Updates, 6 December 2026: SpiceJet posts Rs 705 crore net loss in March quarter amid financial crisis",
+          "translatedTitle": null,
+          "description": null,
+          "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-6-december-2026-vandalur-zoo-tiger-delimitation-bill-pm-modi-madurai-visit-tamil-nadu-weather-delhi-mumbai-10993551/",
+          "canonicalUrl": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-6-december-2026-vandalur-zoo-tiger-delimitation-bill-pm-modi-madurai-visit-tamil-nadu-weather-delhi-mumbai-10993551",
+          "sourceName": "The Indian Express",
+          "sourceDomain": "indianexpress.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T03:04:16Z",
+          "imageUrl": "https://images.indianexpress.com/2026/12/Photo-2026-12-05T125448.511-1.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T08:18:01Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8a7f482cc501ab06bcbc",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 4.88525,
+          "normalizedTitle": "india news live updates 6 december 2026 spicejet posts rs 705 crore net loss in march quarter amid financial crisis",
+          "sourceQuality": 1.0
+        }
+      ],
+      "rankingScore": 8.13358
     },
     {
       "id": "bf42aab04377a5097baec880",
@@ -389,8 +634,8 @@
       "clusterId": "49d895f35c7df7828f0e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.12832
+      "rankingScore": 7.75386,
+      "related": []
     },
     {
       "id": "970ec50f1e95575920b5790a",
@@ -412,23 +657,415 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
+      "retrievedAt": "2026-12-06T12:18:07Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "d02840b7802aa82cff72",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.86698,
+      "rankingScore": 7.54462,
       "related": []
     },
     {
-      "id": "7ee224f311760348250de2ec",
-      "title": "Karnataka BJP MLA booked for alleged sexual assault, asked to appear for questioning: Police",
+      "id": "0ed2ec1077f3b8b02daab375",
+      "title": "Babri mosque emotion: West Bengal may see Muslim Chief Minister or Deputy CM: Humayun Kabir",
       "translatedTitle": null,
-      "description": "The legislator denied the allegations in a video statement, accused Congress leaders of targeting him. He said he would co-operate with police and file a defamation case.",
-      "url": "https://www.hindustantimes.com/india-news/karnataka-bjp-mla-booked-for-alleged-sexual-assault-asked-to-appear-for-questioning-police-101796540678923.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/karnataka-bjp-mla-booked-for-alleged-sexual-assault-asked-to-appear-for-questioning-police-101796540678923.html",
+      "description": "Humayun Kabir said that his outfit would contest 182 seats in alliance with AIMIM and could emerge as a decisive player in government formation if the verdict produces a fractured mandate",
+      "url": "https://www.thehindu.com/elections/west-bengal-assembly/babri-mosque-emotion-west-bengal-may-see-muslim-chief-minister-or-deputy-cm-humayun-kabir/article70764505.ece",
+      "canonicalUrl": "https://thehindu.com/elections/west-bengal-assembly/babri-mosque-emotion-west-bengal-may-see-muslim-chief-minister-or-deputy-cm-humayun-kabir/article70764505.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T11:57:11Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/8qv5xn/article70764525.ece/alternates/LANDSCAPE_1200/PTI02_11_2026_000256B.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ef8f6ebf939f3bb13893",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "c18fe6fcf68e7e42ec1047bd",
+          "title": "Babri Replica In Bengal To Be Renamed After Objection Over Name: Humayun Kabir",
+          "translatedTitle": null,
+          "description": "The foundation stone for the proposed mosque was laid on December 6 last year.",
+          "url": "https://www.ndtv.com/india-news/babri-replica-in-bengal-to-be-renamed-after-objection-over-name-humayun-kabir-12424145",
+          "canonicalUrl": "https://ndtv.com/india-news/babri-replica-in-bengal-to-be-renamed-after-objection-over-name-humayun-kabir-12424145",
+          "sourceName": "NDTV",
+          "sourceDomain": "ndtv.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T08:17:29Z",
+          "imageUrl": "https://c.ndtvimg.com/2026-09/d80dus3g_humayun-kabir_625x300_27_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:08Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "ef8f6ebf939f3bb13893",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "babri replica in bengal to be renamed after objection over name humayun kabir"
+        }
+      ],
+      "rankingScore": 7.37759
+    },
+    {
+      "id": "586a1ce8df8d0e3f5a8d9dea",
+      "title": "Anti-corruption inquiry against Gyanesh Kumar: Crime Branch to record statement of complainant",
+      "translatedTitle": null,
+      "description": "CB probe will run parallel to the ongoing inquiry by Vigilance and Anti-Corruption Bureau into the 20-year-old corruption allegations against the Chief Election Commissioner when he was the State’s Public Works Department Secretary",
+      "url": "https://www.thehindu.com/news/national/kerala/anti-corruption-inquiry-against-gyanesh-kumar-crime-branch-to-record-statement-of-complainant/article71783442.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/kerala/anti-corruption-inquiry-against-gyanesh-kumar-crime-branch-to-record-statement-of-complainant/article71783442.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T11:29:00Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/mi84dc/article71783594.ece/alternates/LANDSCAPE_1200/Keralam-reporteG38GSP594.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ba746b8e72098edd576c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.27201
+    },
+    {
+      "id": "e5cc0d27a54b9dff2aa771cf",
+      "title": "From his parents’ bicycle rides to Everest Base Camp: Sai Prasad’s journey of endurance and inclusion",
+      "translatedTitle": null,
+      "description": "National Award recipient credits his family, teachers, friends and employers for his achievements; hopes the recognition will promote the inclusion of persons with disabilities",
+      "url": "https://www.thehindu.com/news/national/telangana/from-his-parents-bicycle-rides-to-everest-base-camp-sai-prasads-journey-of-endurance-and-inclusion/article71783496.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/telangana/from-his-parents-bicycle-rides-to-everest-base-camp-sai-prasads-journey-of-endurance-and-inclusion/article71783496.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T11:13:22Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ucvoot/article71783489.ece/alternates/LANDSCAPE_1200/Sai%20Prasad1.jpeg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a0db237382663d227fd7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.24181
+    },
+    {
+      "id": "a066237fdcb607b97ed318f7",
+      "title": "Sharad Pawar's health improving, to be discharged on Saturday morning: Sule",
+      "translatedTitle": null,
+      "description": "Maharashtra Deputy Chief Minister Eknath Shinde visited Mr. Pawar in the hospital",
+      "url": "https://www.thehindu.com/news/national/maharashtra/sharad-pawars-health-improving-to-be-discharged-on-saturday-morning-sule/article71674478.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/maharashtra/sharad-pawars-health-improving-to-be-discharged-on-saturday-morning-sule/article71674478.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:48:00Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/p6oawc/article71674490.ece/alternates/LANDSCAPE_1200/PTI06_10_2026_000180A.jpg",
+      "imageAlt": null,
+      "category": "Science & Health",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3e21d84a61e7833b26ea",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.19371
+    },
+    {
+      "id": "5e43958a06dfdc671f3a238d",
+      "title": "Sharad Pawar’s health stable and improving, says his aide",
+      "translatedTitle": null,
+      "description": "Sharad Pawar was admitted to the hospital on November 26 after suffering from dehydration, his third hospitalisation last month",
+      "url": "https://www.thehindu.com/news/national/maharashtra/sharad-pawars-health-stable-and-improving-says-his-aide/article71780473.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/maharashtra/sharad-pawars-health-stable-and-improving-says-his-aide/article71780473.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:47:21Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ybggnt/article71780498.ece/alternates/LANDSCAPE_1200/TH01-Vinaya-SneGJJGSGO1M.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Science & Health",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9f2a45f54a0d18a52d33",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.19249
+    },
+    {
+      "id": "f9ea88b0aa23ef3eb939e59d",
+      "title": "UPPL nominates candidates for all three BTC by-elections in Assam",
+      "translatedTitle": null,
+      "description": "The BPF on December 4 announced its candidates for two of the three constituencies — Rowta and Kajalgaon. The BJP, of which the BPF is an ally in the State Assembly, will contest from the third constituency, Darrangajuli",
+      "url": "https://www.thehindu.com/news/national/assam/uppl-nominates-candidates-for-all-three-btc-by-elections-in-assam/article71783492.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/assam/uppl-nominates-candidates-for-all-three-btc-by-elections-in-assam/article71783492.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:42:12Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/g9g8rv/article71783507.ece/alternates/LANDSCAPE_1200/Assam-candidateGKRFOQADI.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "535c2f7e20d5a26ae496",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.18287
+    },
+    {
+      "id": "63971cde24eb74556392e318",
+      "title": "Arab Asian Biotechnology Congress (AABC 2026) at UoH from December 10 to 12",
+      "translatedTitle": null,
+      "description": "The three-day programme will begin with a visit to Genome Valley and biotechnology industries by delegates from Egypt",
+      "url": "https://www.thehindu.com/news/national/telangana/arab-asian-biotechnology-congress-aabc-2026-at-uoh-from-december-10-to-12/article71783315.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/telangana/arab-asian-biotechnology-congress-aabc-2026-at-uoh-from-december-10-to-12/article71783315.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:35:01Z",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5eb791f14703e1915ead",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.16953
+    },
+    {
+      "id": "08613fe28497ceddf9609fc2",
+      "title": "School student killed after being run over by truck in Tiruvottiyur",
+      "translatedTitle": null,
+      "description": "A senior City traffic police officer said the victim, Kishore, was a Class 12 student at a private school in the locality and resided in Alwar Thirunagar, Nerkundram",
+      "url": "https://www.thehindu.com/news/cities/chennai/school-student-killed-after-being-run-over-by-truck-in-tiruvottiyur/article71783463.ece",
+      "canonicalUrl": "https://thehindu.com/news/cities/chennai/school-student-killed-after-being-run-over-by-truck-in-tiruvottiyur/article71783463.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:11:07Z",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4c2cd72c314aab35348a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.12577
+    },
+    {
+      "id": "dd7df7b7468ee91855a88690",
+      "title": "Keralam Assembly: Opposition stages walkout over price rise",
+      "translatedTitle": null,
+      "description": "LDF alleges Keralam has experienced ‘an unprecedented' price rise in the first six months of Congress-led UDF rule. Minister for Food and Civil Supplies Anoop Jacob counters that prices are ‘well under control' compared to other States",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-assembly-opposition-stages-walkout-over-price-rise/article71768272.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/kerala/keralam-assembly-opposition-stages-walkout-over-price-rise/article71768272.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T09:56:58Z",
+      "imageUrl": "https://th-i.thgim.com/public/news/national/kerala/t0f1dd/article71768347.ece/alternates/LANDSCAPE_1200/assembly.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b9094b912b705a64646d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.10031
+    },
+    {
+      "id": "c5f89a47a7ba68a0997aa898",
+      "title": "Escaped tiger spotted within Vandalur zoo’s rehabilitation centre premises: Forest Minister",
+      "translatedTitle": null,
+      "description": "The Tamil Nadu Forest Department, along with the police and wildlife experts, launched a massive search operation in and around the Vandalur area",
+      "url": "https://www.thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece",
+      "canonicalUrl": "https://thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T08:54:27Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/7miub4/article71783098.ece/alternates/LANDSCAPE_1200/Tigers3.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e0bb5ec9326ddf03f869",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "ef7b7e60ac1639c43fc21bc0",
+          "title": "‘Will capture escaped tiger today’: Forest officials intensify search at Vandalur Zoo",
+          "translatedTitle": null,
+          "description": "The search and monitoring operation continued through late Saturday night into Sunday.",
+          "url": "https://www.hindustantimes.com/india-news/will-capture-escaped-tiger-today-forest-officials-intensify-search-at-vandalur-zoo-101796548586226.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/will-capture-escaped-tiger-today-forest-officials-intensify-search-at-vandalur-zoo-101796548586226.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T09:25:31Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/tiger_1796548843292_AvX7_1796548843418_gdTo_c5ee177b-aa33-439a-8864-24d9df456f08_HQnF.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "e0bb5ec9326ddf03f869",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "will capture escaped tiger today forest officials intensify search at vandalur zoo"
+        }
+      ],
+      "rankingScore": 7.04174
+    },
+    {
+      "id": "f723c979d3c5b83aaaaa5f80",
+      "title": "Counting underway in Ladakh for eight hill councils: Congress tops in Drass, leads in Leh",
+      "translatedTitle": null,
+      "description": "Officials said counting has concluded in Drass district, where the Congress won four of the seven seats, while the National Conference secured the remaining three",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-autonomous-hill-development-councils-counting-of-votes/article71783214.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/ladakh/ladakh-autonomous-hill-development-councils-counting-of-votes/article71783214.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T08:22:58Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/4lq157/article71783221.ece/alternates/LANDSCAPE_1200/TH04-Peerzada-IG2NGSUP8L.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ade4a6a55cac927ab37a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.9394
+    },
+    {
+      "id": "ae7516d6b98b145fd231f9bb",
+      "title": "President Murmu, LS Speaker, Rahul Gandhi among others pay tributes to Ambedkar",
+      "translatedTitle": null,
+      "description": "President Murmu, VP Radhakrishnan, Speaker Birla and Rahul Gandhi paid tribute to Ambedkar at Parliament on Mahaparinirvan Diwas.",
+      "url": "https://www.hindustantimes.com/india-news/president-murmu-ls-speaker-rahul-gandhi-among-others-pay-tributes-to-ambedkar-101796554302699.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/president-murmu-ls-speaker-rahul-gandhi-among-others-pay-tributes-to-ambedkar-101796554302699.html",
       "sourceName": "Hindustan Times",
       "sourceDomain": "hindustantimes.com",
       "sourceCountry": "IN",
@@ -437,28 +1074,119 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T07:04:38Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/The-doctor-further-alleged-that-the-MLA-tried-to-p_1796540671538_45Lg.jpg",
+      "publishedAt": "2026-12-06T10:51:42Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/President-Droupadi-Murmu-pays-floral-tribute-to-Dr_1796554294920_T6Yn.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
+      "retrievedAt": "2026-12-06T12:18:07Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "4744f4900460029dcaea",
+      "clusterId": "f8d086cb971ec4d344f9",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.95537
+      "rankingScore": 6.93066
     },
     {
-      "id": "84753038f8e978d7ae0da921",
-      "title": "Who Was Nidal Hasan, Ex-US Major Executed By Firing Squad For Killing 13 Troops",
+      "id": "8d90d5413f88f66b37cbd168",
+      "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
       "translatedTitle": null,
-      "description": "The US Senate had published a report after the attack calling it the \"worst terrorist attack\" since 9/11.",
-      "url": "https://www.ndtv.com/world-news/who-was-nidal-hasan-ex-us-major-executed-by-firing-squad-for-killing-13-troops-fort-hood-12424387",
-      "canonicalUrl": "https://ndtv.com/world-news/who-was-nidal-hasan-ex-us-major-executed-by-firing-squad-for-killing-13-troops-fort-hood-12424387",
+      "description": "The slides describe India's favourite ‘genre’ as growth, highlight a 7.9% GDP expansion, and list the India-EU trade agreement.",
+      "url": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+      "sourceName": "Hindustan Times",
+      "sourceDomain": "hindustantimes.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T10:22:29Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/MixCollage-06-Dec-2026-03-52-PM-9545_1796553015147_GPfc_1796553031317_PuKd_5841ba80-d1ff-42b5-b6e6-7b09571aa8d5_BUfS.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "84a6afc92d563c2f4f9a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "b33dc8e1bff215333ba3ecba",
+          "title": "Women In Power, Chips: PM Modi's Spotify Wrapped-Style Recap Of 2026 Achievements",
+          "translatedTitle": null,
+          "description": "The carousel also highlights India's progress in space technology.",
+          "url": "https://www.ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462",
+          "canonicalUrl": "https://ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462",
+          "sourceName": "NDTV",
+          "sourceDomain": "ndtv.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T08:28:00Z",
+          "imageUrl": "https://c.ndtvimg.com/2026-12/i3a5zid17_modi-spotify_625x300_06_December_26.jpeg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:08Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "84a6afc92d563c2f4f9a",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "women in power chips pm modi s spotify wrapped style recap of 2026 achievements"
+        }
+      ],
+      "rankingScore": 6.92646
+    },
+    {
+      "id": "0c62b346023bfc6b71f704da",
+      "title": "Centre must provide affordable working capital to small businesses: Congress",
+      "translatedTitle": null,
+      "description": "Kumari Selja said the government also had a responsibility to improve the supply of essential commodities and provide relief to small businesses facing high borrowing costs",
+      "url": "https://www.thehindu.com/news/national/centre-must-provide-affordable-working-capital-to-small-businesses-congress/article71783322.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/centre-must-provide-affordable-working-capital-to-small-businesses-congress/article71783322.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T07:47:03Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/m55d3i/article71783335.ece/alternates/LANDSCAPE_1200/3col_with_2col_GKRFCTUSR.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c3b5a15dfec75e8d0f85",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.88153
+    },
+    {
+      "id": "33036f37c8572396fba316a0",
+      "title": "Cracks Widen In Maharashtra Opposition, Sharad Pawar's Party Skips Key Meet",
+      "translatedTitle": null,
+      "description": "No MLA from NCP(SP) came to attend the opposition meeting today",
+      "url": "https://www.ndtv.com/india-news/no-mla-from-sharad-pawars-ncp-sp-at-opposition-meet-ahead-of-assembly-session-12424835",
+      "canonicalUrl": "https://ndtv.com/india-news/no-mla-from-sharad-pawars-ncp-sp-at-opposition-meet-ahead-of-assembly-session-12424835",
       "sourceName": "NDTV",
       "sourceDomain": "ndtv.com",
       "sourceCountry": "IN",
@@ -467,28 +1195,58 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T07:03:17Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/nrg0fvf34_nidal-hasan-afp_625x300_06_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-06T09:58:54Z",
+      "imageUrl": "https://c.ndtvimg.com/2019-10/vn3025gg_rohitpawarsharadpawarfacebook_625x300_15_October_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
+      "retrievedAt": "2026-12-06T12:18:08Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "7ddcb347355820fcdfe4",
+      "clusterId": "d0ec723c86e789b2f2af",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.9528
+      "rankingScore": 6.83377
     },
     {
-      "id": "6ec403cb82abe3c087f30537",
-      "title": "Iconic 1971 War Painting Showing Pak Troops Surrender Returns To Army Chief's Office",
+      "id": "38f2bf0a65d7d3a16e1a30f3",
+      "title": "Much of conflict now taking place in gray zone beyond threshold of open war: Air Chief Marshal",
       "translatedTitle": null,
-      "description": "The 1971 iconic painting of Pakistani troops' surrender returns to Army Chiefs office after two years.",
-      "url": "https://www.ndtv.com/india-news/iconic-1971-pak-troops-surrender-painting-returns-to-army-chiefs-office-12422865",
-      "canonicalUrl": "https://ndtv.com/india-news/iconic-1971-pak-troops-surrender-painting-returns-to-army-chiefs-office-12422865",
+      "description": "Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces",
+      "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T07:08:11Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/dctazc/article71783278.ece/alternates/LANDSCAPE_1200/20261130565L.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2596f5ff996d02d8fcf1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.82103
+    },
+    {
+      "id": "b47996ae4db608affc01ccd1",
+      "title": "DMK Expels Former Minister Mano Thangaraj Over Delimitation Bill Criticism",
+      "translatedTitle": null,
+      "description": "The action comes amid his continued criticism of the DMK leadership over its stand on delimitation.",
+      "url": "https://www.ndtv.com/tamil-nadu-news/dmk-expels-former-minister-mano-thangaraj-over-delimitation-bill-criticism-12424813",
+      "canonicalUrl": "https://ndtv.com/tamil-nadu-news/dmk-expels-former-minister-mano-thangaraj-over-delimitation-bill-criticism-12424813",
       "sourceName": "NDTV",
       "sourceDomain": "ndtv.com",
       "sourceCountry": "IN",
@@ -497,50 +1255,261 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T06:42:25Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/9yijfh58c_1971-pak-troops-surrender-painting_625x300_06_December_26.jpeg",
+      "publishedAt": "2026-12-06T09:17:03Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/qhjys78u0_mano-thangaraj_625x300_06_December_26.jpeg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
+      "retrievedAt": "2026-12-06T12:18:08Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "83d03a932b455589ad61",
+      "clusterId": "8e9d39bd3990fd73e010",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.91352,
-      "related": []
+      "related": [
+        {
+          "id": "d125075663528c99ee3f6624",
+          "title": "DMK expels ex-minister Mano Thangaraj following criticism of party leadership",
+          "translatedTitle": null,
+          "description": "DMK expels ex-minister Mano Thangaraj following criticism of party leadership",
+          "url": "https://www.hindustantimes.com/india-news/dmk-expels-ex-minister-mano-thangaraj-following-criticism-of-party-leadership-101796535451111.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/dmk-expels-ex-minister-mano-thangaraj-following-criticism-of-party-leadership-101796535451111.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-06T05:37:30Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2025/06/30/1600x900/logo/ht-generic_india1_1751287243850_1751287256749.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-06T12:18:07Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8e9d39bd3990fd73e010",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "dmk expels ex minister mano thangaraj following criticism of party leadership"
+        }
+      ],
+      "rankingScore": 6.81027
     },
     {
-      "id": "63ecfa0177bc0bf2f9f58328",
-      "title": "Results for Ladakh polls today; Congress leads in seven seats, BJP in three",
+      "id": "7963f23841860fbde21d57df",
+      "title": "The changing scents of a warming world",
       "translatedTitle": null,
-      "description": null,
-      "url": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760/",
-      "canonicalUrl": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760",
-      "sourceName": "The Indian Express",
-      "sourceDomain": "indianexpress.com",
+      "description": "Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+      "canonicalUrl": "https://thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
       "editionCountry": "IN",
       "coverageCountries": [
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T07:01:31Z",
-      "imageUrl": "https://images.indianexpress.com/2026/12/ladakh-polls.jpg",
+      "publishedAt": "2026-12-06T06:58:36Z",
+      "imageUrl": "https://th-i.thgim.com/public/sci-tech/science/25h7ch/article71741951.ece/alternates/LANDSCAPE_1200/1xInsect__flower_-_1.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
+      "retrievedAt": "2026-12-06T12:18:07Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "2cd8c22d008c09a0384d",
+      "clusterId": "7f256473db57bf3fb2a2",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.63944
+      "rankingScore": 6.80644
+    },
+    {
+      "id": "ca2b109edc4dfaa4e7a1e35a",
+      "title": "PM Modi’s vision rooted in Ambedkar’s ideas: Nitin Nabin",
+      "translatedTitle": null,
+      "description": "The BJP national president paid floral tributes to B.R. Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision",
+      "url": "https://www.thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T06:41:39Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/wb0kd9/article71783203.ece/alternates/LANDSCAPE_1200/20261205430L.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "dd1c75033954adcfe77e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.78096
+    },
+    {
+      "id": "bfdfa2a7f41153343eccf986",
+      "title": "Superintendent of Police praises Home Guards for role in election duty and police operations",
+      "translatedTitle": null,
+      "description": "The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/superintendent-of-police-praises-home-guards-for-role-in-election-duty-and-police-operations/article71783185.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/andhra-pradesh/superintendent-of-police-praises-home-guards-for-role-in-election-duty-and-police-operations/article71783185.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T06:32:50Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/nod4ta/article71783228.ece/alternates/LANDSCAPE_1200/10215_24_10_2026_18_59_32_1_USM_1259.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1a8ca0520dccb72b1c9f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.76786
+    },
+    {
+      "id": "0fc528147283d9cbca41bb38",
+      "title": "'Mauka Ditta, Dhokha Mileya': Congress Releases Punjab AAP 'Chargesheet'",
+      "translatedTitle": null,
+      "description": "Things are heating up in Punjab ahead of the assembly election",
+      "url": "https://www.ndtv.com/india-news/mauka-ditta-dhokha-mileya-congress-releases-punjab-aap-chargesheet-ahead-of-assembly-election-2027-12424770",
+      "canonicalUrl": "https://ndtv.com/india-news/mauka-ditta-dhokha-mileya-congress-releases-punjab-aap-chargesheet-ahead-of-assembly-election-2027-12424770",
+      "sourceName": "NDTV",
+      "sourceDomain": "ndtv.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T09:02:19Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/dmk5sz8r0_punjab_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:08Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "26959bfde9d73bd9dab5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.73506
+    },
+    {
+      "id": "007b34f55c71f5743ec1ba40",
+      "title": "NCP-SP skips opposition presser ahead of winter session, says it received no invite",
+      "translatedTitle": null,
+      "description": "The NCP-SP claims to be a part of the Maha Vikas Aghadi in the state along with the Congress and Shiv Sena (Uddhav Balasaheb Thackeray)",
+      "url": "https://www.hindustantimes.com/india-news/wont-share-dais-with-them-waddetiwar-on-ncp-sp-presence-at-opposition-presser-101796546980888.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/wont-share-dais-with-them-waddetiwar-on-ncp-sp-presence-at-opposition-presser-101796546980888.html",
+      "sourceName": "Hindustan Times",
+      "sourceDomain": "hindustantimes.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T08:49:40Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Many-NCP-SP-leaders-have-yet-to-reach-Nagpur--The-_1796551594327_VYnw.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1864ef6f6bc9b93ca1e5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.71369
+    },
+    {
+      "id": "c462d4aaa73a555478e04d8d",
+      "title": "INDIA bloc excludes RJD, NCP(SP) from Winter Session planning after delimitation vote",
+      "translatedTitle": null,
+      "description": "The INDIA leaders, according to a senior Congress leader, are clear that there is little scope of doing business with the RJD and NCP(SP).",
+      "url": "https://www.hindustantimes.com/india-news/india-bloc-excludes-rjd-ncp-sp-from-winter-session-of-parliament-planning-after-delimitation-vote-101796545624153.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/india-bloc-excludes-rjd-ncp-sp-from-winter-session-of-parliament-planning-after-delimitation-vote-101796545624153.html",
+      "sourceName": "Hindustan Times",
+      "sourceDomain": "hindustantimes.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T08:31:56Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/india_bloc_1796546095208_W3RQ_1796546095345_1X9K_ab4059b5-fefb-487a-a3ca-dc6f52460842_MBAq.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:07Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2e7ba6df1b03dc8ffcb1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.68416
+    },
+    {
+      "id": "e8adc962637bf9d1844a7f1b",
+      "title": "Israel Says It Killed Head Of Hamas' Military Wing In Airstrike",
+      "translatedTitle": null,
+      "description": "The airstrike hit an apartment building in Gaza City.",
+      "url": "https://www.ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507",
+      "canonicalUrl": "https://ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507",
+      "sourceName": "NDTV",
+      "sourceDomain": "ndtv.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-06T08:24:44Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/ndcyxxdaj_israel-gaza-afp_625x300_06_December_26.jpeg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-06T12:18:08Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "66645a6341e3102bc3b7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.6723
     },
     {
       "id": "c897a6af28def0e754cb8575",
@@ -569,7 +1538,7 @@
       "clusterId": "5cf76c63a01b32bcd5c3",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.93924,
+      "rankingScore": 5.58026,
       "related": []
     },
     {
@@ -599,367 +1568,7 @@
       "clusterId": "e94fb78ec5cc49dc7b27",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.38507
-    },
-    {
-      "id": "4fa5b440af78b4541689483f",
-      "title": "Trump's \"Strange Love Affair\" With Asim Munir May End With Presidency: Fareed Zakaria",
-      "translatedTitle": null,
-      "description": "Fareed Zakaria said India could get an opportunity to renegotiate trade agreement with US in 2029",
-      "url": "https://www.ndtv.com/world-news/trumps-strange-love-affair-with-pakistans-asim-munir-may-end-with-presidency-fareed-zakaria-12423951",
-      "canonicalUrl": "https://ndtv.com/world-news/trumps-strange-love-affair-with-pakistans-asim-munir-may-end-with-presidency-fareed-zakaria-12423951",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T05:00:29Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/go6b8eua2_fareed-zakaria_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0c98d8a197de0aa09ac9",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.38217
-    },
-    {
-      "id": "7739f5fb9a6bdbc1e3120053",
-      "title": "News In Frames: A bitter season for walnut growers",
-      "translatedTitle": null,
-      "description": "For generations, Kashmir’s walnut industry has sustained families across the Valley, but this livelihood is now under strain due to climate change, competition from imports, and weak infrastructure; farmers have called for urgent government intervention to sustain the trade",
-      "url": "https://www.thehindu.com/photos/news-in-frames-a-bitter-season-for-walnut-growers/article71782995.ece",
-      "canonicalUrl": "https://thehindu.com/photos/news-in-frames-a-bitter-season-for-walnut-growers/article71782995.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:55:44Z",
-      "imageUrl": "https://th-i.thgim.com/public/business/markets/a5jjhe/article71782986.ece/alternates/LANDSCAPE_1200/InFrames1.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "bf82c4c698423dc4d4d2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.36409,
-      "related": []
-    },
-    {
-      "id": "151b75b8a654bc340cfe867d",
-      "title": "Injured Tiger Who Escaped From Cage Spotted Inside Chennai Zoo, Rescue Ops On",
-      "translatedTitle": null,
-      "description": "The tiger reportedly escaped after opening the latch of its cage, which officials said had a defect.",
-      "url": "https://www.ndtv.com/tamil-nadu-news/injured-tiger-who-escaped-from-cage-spotted-within-rescue-centre-near-chennai-12423724",
-      "canonicalUrl": "https://ndtv.com/tamil-nadu-news/injured-tiger-who-escaped-from-cage-spotted-within-rescue-centre-near-chennai-12423724",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T04:42:15Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/pnz8zeu0c_arignar-anna-zoological-park-pti_625x300_06_December_26.jpeg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b215723fa5810b7f57a7",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.3515,
-      "related": []
-    },
-    {
-      "id": "ae502e892580068860c1872f",
-      "title": "HT Morning Brief Dec 6: Pakistan mine attack kills 8, man-eater tiger traced inside Chennai rescue centre and more",
-      "translatedTitle": null,
-      "description": "Keep up with the latest developments in politics, national and global news, sports, and entertainment.",
-      "url": "https://www.hindustantimes.com/india-news/ht-morning-brief-dec-6-pakistan-mine-attack-kills-8-man-eater-tiger-traced-inside-chennai-rescue-centre-and-more-101796528951595.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/ht-morning-brief-dec-6-pakistan-mine-attack-kills-8-man-eater-tiger-traced-inside-chennai-rescue-centre-and-more-101796528951595.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T04:37:11Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/briefdc6_1796531705134_f61X_1796531714693_e8dw_6f2c045d-640d-4855-9166-49a1eb68700e_GLrD.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "29e0d0c15cdf68a5dafd",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.34306
-    },
-    {
-      "id": "4f3dfc8e589e71f56e8e7fc5",
-      "title": "Rare MV Dhurandhar Painting Stolen From Maharashtra Museum Recovered After 4 Years",
-      "translatedTitle": null,
-      "description": "A rare MV Dhurandhar watercolour stolen from Sangli museum four years ago is recovered.",
-      "url": "https://www.ndtv.com/india-news/rare-mv-dhurandhar-painting-stolen-from-maharashtra-museum-recovered-after-4-years-12423048",
-      "canonicalUrl": "https://ndtv.com/india-news/rare-mv-dhurandhar-painting-stolen-from-maharashtra-museum-recovered-after-4-years-12423048",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T04:33:54Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/34uko0r2f_sangli-museum_625x300_06_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Culture",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2804b2e833d1f33d885b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.33762
-    },
-    {
-      "id": "c97dd6c3d5ee0f25a8c04f99",
-      "title": "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
-      "translatedTitle": null,
-      "description": "The overall Qater Quality Index scores (higher is worse) for the Ganga rose from 44.3 to 228.1, for the Yamuna from 46.9 to 130.5, and for the Sangam from 67.2 to 108.5, study says",
-      "url": "https://www.thehindu.com/news/national/mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-prayagraj/article71780488.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-prayagraj/article71780488.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:18:52Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/dcz1xr/article71780683.ece/alternates/LANDSCAPE_1200/000_DJI_0404%20copy.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "75b69e49ff90a78f75e7",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.31227,
-      "related": []
-    },
-    {
-      "id": "5ea0a7aa3e1fb2dd5106190e",
-      "title": "Jamiat seeks apology from Amit Shah for remark against Muslims",
-      "translatedTitle": null,
-      "description": "It appeals to the RS Chairman to expunge remarks from the proceedings of the House",
-      "url": "https://www.thehindu.com/news/national/jamiat-seeks-apology-from-amit-shah-for-remark-against-muslims/article71781596.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/jamiat-seeks-apology-from-amit-shah-for-remark-against-muslims/article71781596.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:16:53Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/nyj4kf/article71781925.ece/alternates/LANDSCAPE_1200/TH03-Vijaita-NoGF3GSQBBR.3.jpg.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "10c6f2ba7fb70ccf17ad",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.30953,
-      "related": []
-    },
-    {
-      "id": "0845af0baeb52d7ddc7806ca",
-      "title": "50% quota for women: Empowerment only on paper, husbands call the shots in Bihar's panchayats",
-      "translatedTitle": null,
-      "description": "The experience highlights a challenge for the new 33% legislative quota: ensuring elected women can make decisions and exercise authority independently.",
-      "url": "https://www.hindustantimes.com/india-news/50-quota-for-women-empowerment-only-on-paper-husbands-call-the-shots-in-bihars-panchayats-101796529885221.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/50-quota-for-women-empowerment-only-on-paper-husbands-call-the-shots-in-bihars-panchayats-101796529885221.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T04:16:40Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/ANI-20260521551-0_1779592786329_1779592805440_2778c6ad-1cee-465a-8688-4d42f6734e64_1796530139672_pOFe_ac2fdfb1-50c3-41f7-83c6-b69e210a6fb5_uGSb.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "fdb0b7b1cfaec511df45",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.30932
-    },
-    {
-      "id": "d01b53d356f9d52b5c6e3e60",
-      "title": "Case Against Bengaluru BJP MLA For Harassing, Threatening Woman Doctor",
-      "translatedTitle": null,
-      "description": "A woman doctor accuses BJP MLA Ramamurthy C K of harassment and threats in Bengaluru.",
-      "url": "https://www.ndtv.com/bangalore-news/case-against-bengaluru-bjp-mla-ramamurthy-ck-for-harassing-threatening-woman-doctor-12423163",
-      "canonicalUrl": "https://ndtv.com/bangalore-news/case-against-bengaluru-bjp-mla-ramamurthy-ck-for-harassing-threatening-woman-doctor-12423163",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T03:59:17Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/itvfu3f97_ramamurthy-c-k_625x300_06_December_26.jpeg",
-      "imageAlt": null,
-      "category": "Science & Health",
-      "topics": [],
-      "retrievedAt": "2026-12-06T04:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "cd701d4285288f41df05",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.28123,
-      "related": []
-    },
-    {
-      "id": "d19e464e8cf947e1ca371982",
-      "title": "Keralam unveils standardised guidelines for management of Type 1 diabetes in children and adolescents",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-unveils-standardised-guidelines-for-management-of-type-1-diabetes-in-children-and-adolescents/article71780983.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/kerala/keralam-unveils-standardised-guidelines-for-management-of-type-1-diabetes-in-children-and-adolescents/article71780983.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T05:15:33Z",
-      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d648e796acd085845573",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.27791
-    },
-    {
-      "id": "52ffaa61feef816e7dea4fd4",
-      "title": "Man-eater tiger that escaped zoo near Chennai spotted inside rescue centre campus: Forest minister",
-      "translatedTitle": null,
-      "description": "Minister for forests R V Ranjith Kumar said he conducted an early morning field inspection around the Vandalur Zoo Rescue Centre.",
-      "url": "https://www.hindustantimes.com/india-news/tiger-missing-tamil-nadu-chennai-arignar-anna-zoological-park-wildlife-animal-rescue-and-rehabilitation-centre-101796528853656.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/tiger-missing-tamil-nadu-chennai-arignar-anna-zoological-park-wildlife-animal-rescue-and-rehabilitation-centre-101796528853656.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T03:51:14Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/tiger_1796528923492_c4GW_1796528923610_Fu1k_00b1ba33-271c-4003-b5da-af3365ebc597_8kGh.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0d3225cd4ef2f401d225",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.26838,
-      "related": []
-    },
-    {
-      "id": "ee6ea8c4599f62df3efc49aa",
-      "title": "Another AAP MLA Faces Villagers' Anger in Punjab, Speeds Away From Crowd",
-      "translatedTitle": null,
-      "description": "Residents confront Punjab AAP MLA Kulwant Singh Pandori",
-      "url": "https://www.ndtv.com/india-news/another-aap-mla-kulwant-singh-pandori-faces-villagers-anger-in-punjab-speeds-away-from-crowd-12423804",
-      "canonicalUrl": "https://ndtv.com/india-news/another-aap-mla-kulwant-singh-pandori-faces-villagers-anger-in-punjab-speeds-away-from-crowd-12423804",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T03:03:19Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/dveocyiw1_aap-punjab_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T04:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1652208441f6ccbfe650",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.1938,
+      "rankingScore": 4.86743,
       "related": []
     },
     {
@@ -989,218 +1598,38 @@
       "clusterId": "5134cd9b16a311c3a71e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.17322
-    },
-    {
-      "id": "decb0f305f0f14fd13a03e91",
-      "title": "Odisha hooch tragedy toll hits 37; CM orders judicial probe",
-      "translatedTitle": null,
-      "description": "As many as 96 people were undergoing treatment at hospitals following the suspected consumption of toxic country liquor in the Simulia area.",
-      "url": "https://www.hindustantimes.com/india-news/odisha-hooch-tragedy-toll-hits-37-cm-orders-judicial-probe-101796523929667.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/odisha-hooch-tragedy-toll-hits-37-cm-orders-judicial-probe-101796523929667.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T02:47:26Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/ANI-20261205559-0_1796524162603_WL5P_1796524180674_4Ogm_11ac7f4f-1274-4aa2-ae39-807eb9c71a9b_l0WI.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ecb23e011654d4fedfdf",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.16981,
+      "rankingScore": 4.69782,
       "related": []
     },
     {
-      "id": "c7da517b63589aa985f62238",
-      "title": "Woman In Viral Bengaluru Video Sent To Jail, Cop's Suspension Revoked",
+      "id": "d19e464e8cf947e1ca371982",
+      "title": "Keralam unveils standardised guidelines for management of Type 1 diabetes in children and adolescents",
       "translatedTitle": null,
-      "description": "Sonu Shetty had allegedly obstructed cops from discharging their duties",
-      "url": "https://www.ndtv.com/bangalore-news/woman-in-viral-bengaluru-video-sent-to-jail-cops-suspension-revoked-12423200",
-      "canonicalUrl": "https://ndtv.com/bangalore-news/woman-in-viral-bengaluru-video-sent-to-jail-cops-suspension-revoked-12423200",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
+      "description": null,
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-unveils-standardised-guidelines-for-management-of-type-1-diabetes-in-children-and-adolescents/article71780983.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/kerala/keralam-unveils-standardised-guidelines-for-management-of-type-1-diabetes-in-children-and-adolescents/article71780983.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
       "editionCountry": "IN",
       "coverageCountries": [
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-06T02:35:30Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/k4lmfea4s_woman-in-viral-bengaluru-video_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-06T05:15:33Z",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-06T04:18:01Z",
+      "retrievedAt": "2026-12-06T08:18:01Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "38deb37e6146397822fe",
+      "clusterId": "d648e796acd085845573",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.15201,
+      "rankingScore": 4.63752,
       "related": []
-    },
-    {
-      "id": "bc5ff771bd5f8b7a22f79fa3",
-      "title": "13 Rifles, But Only 4 With Bullets: US Military's 1st Execution In 65 Years",
-      "translatedTitle": null,
-      "description": "The firing squad members, who volunteered for the job, wore Army dress uniforms.",
-      "url": "https://www.ndtv.com/world-news/nidal-hasan-fort-hood-shooting-us-military-1st-execution-1961-13-rifles-only-4-with-bullets-12423499",
-      "canonicalUrl": "https://ndtv.com/world-news/nidal-hasan-fort-hood-shooting-us-military-1st-execution-1961-13-rifles-only-4-with-bullets-12423499",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T02:15:34Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/bqnpjc1mm_fort-hood-shooting_625x300_06_December_26.jpeg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T04:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "274346b0752adfee7100",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.12271,
-      "related": []
-    },
-    {
-      "id": "41620af87bf6d6ce2c0e9286",
-      "title": "Abdullah lays foundation stone for ₹9k-crore township in J&K",
-      "translatedTitle": null,
-      "description": "Jammu and Kashmir chief minister Omar Abdullah on Saturday laid the foundation stone for a satellite township estimated to be worth ₹9,455 crore and spanning 439 acres in Srinagar’s Rakh-e-Gund Aksha area",
-      "url": "https://www.hindustantimes.com/india-news/abdullah-lays-foundation-stone-for-9k-crore-township-in-jk-101796498968878.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/abdullah-lays-foundation-stone-for-9k-crore-township-in-jk-101796498968878.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T02:14:40Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/Omar-Abdullah_1796498960592_cbqK.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2b9447fdc3376b067bf1",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.1214,
-      "related": []
-    },
-    {
-      "id": "ed419f8d3e445620b1a359ff",
-      "title": "Expelling 3 RJD MPs, including Misha Bharti, over cross-voting on delimitation ‘risky’: Party leader",
-      "translatedTitle": null,
-      "description": "A senior RJD leader said expelling the MPs is a “risky proposition\"",
-      "url": "https://www.hindustantimes.com/india-news/rjd-yet-to-decide-action-against-3-mps-who-cross-voted-on-delimitation-bills-101796520034661.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/rjd-yet-to-decide-action-against-3-mps-who-cross-voted-on-delimitation-bills-101796520034661.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:26:56Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/LALU_1796520316658_3KWl_1796520316870_qDSp_06685828-e5b6-4e24-9830-b24614557202_VlTn.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "20f4dbc7a7a4f39f6934",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.05346,
-      "related": []
-    },
-    {
-      "id": "d3166e8ba1adc763d5d1b708",
-      "title": "After women's reservation bill, Centre eyes 20-25% hike in gender budget",
-      "translatedTitle": null,
-      "description": "The Women and Child Development Ministry has asked departments to review schemes and report relevant allocations.",
-      "url": "https://www.hindustantimes.com/india-news/centre-eyes-20-25-hike-in-gender-budget-for-202728-101796519082936.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/centre-eyes-20-25-hike-in-gender-budget-for-202728-101796519082936.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:26:32Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/PTI12-04-2026-000047A-0_1796483853525_PgNz_1796483_1796520267203_wYhG_1796520267403_B23c_8103075d-7234-410b-a857-5d7c17bfaf0a_ukzp.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f4f246cfb241ee182634",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.0529,
-      "related": []
-    },
-    {
-      "id": "398f0ff1bfb37c1528c124a0",
-      "title": "Bihar, Manipur among 4 NDA-led states to hold special sessions for expansion bill tomorrow",
-      "translatedTitle": null,
-      "description": "They join Assam and Andhra Pradesh among the first states to act, as legislatures across the country schedule votes on the bill.",
-      "url": "https://www.hindustantimes.com/india-news/bihar-manipur-among-4-nda-led-states-to-hold-special-sessions-for-expansion-bill-tomorrow-101796519524901.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/bihar-manipur-among-4-nda-led-states-to-hold-special-sessions-for-expansion-bill-tomorrow-101796519524901.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:18:48Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/Centre-likely-to-convene-Parliament-s-winter-sessi_1796519902318_wEMb_1796519902467_joDQ_d28e24f7-5621-4a23-b294-ac1973ac168d_rn5K.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "855bfd43005401f537d1",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.04218
     },
     {
       "id": "7a8a037207ff5e4566533f8d",
@@ -1229,68 +1658,8 @@
       "clusterId": "7b092d1acd05cad5105b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.03838
-    },
-    {
-      "id": "b1faf4232f9d0f66de243096",
-      "title": "Indian economy on a sustained growth path, says finance minister Nirmala Sitharaman",
-      "translatedTitle": null,
-      "description": "Finance Minister Nirmala Sitharaman said India’s economy remained robust, supported by public investment and supply-side measures.",
-      "url": "https://www.hindustantimes.com/india-news/indian-economy-on-a-sustained-growth-path-says-finance-minister-nirmala-sitharaman-101796518928913.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/indian-economy-on-a-sustained-growth-path-says-finance-minister-nirmala-sitharaman-101796518928913.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:12:24Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/PTI12-04-2026-000047A-0_1796519251731_xpvi_1796519279584_bhEx_eab14c2f-80c0-4179-b6c2-75e8893ef2b6_uLCg.jpg",
-      "imageAlt": null,
-      "category": "Business",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2099489d8c704497a935",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.03336
-    },
-    {
-      "id": "4b5b6f1f2a8286fae36979b4",
-      "title": "Just Like That| Will an expanded Parliament revive the endangered art of debate?",
-      "translatedTitle": null,
-      "description": "As the Lok Sabha prepares to expand from 543 to 850 seats, can India revive meaningful parliamentary debate, accountability and the art of listening?",
-      "url": "https://www.hindustantimes.com/india-news/just-like-that-will-an-expanded-parliament-revive-the-endangered-art-of-debate-101796503035909.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/just-like-that-will-an-expanded-parliament-revive-the-endangered-art-of-debate-101796503035909.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T01:00:44Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/PTI12-03-2026-000246B-0_1796364921389_t4Gh_1796503276883_2zL8_7c6f7554-fe20-4423-8f0e-531d74b3a685_kZhV.jpg",
-      "imageAlt": null,
-      "category": "Culture",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:02Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4ec6eb41445d6ab8f523",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.01743
+      "rankingScore": 4.52549,
+      "related": []
     },
     {
       "id": "d600b81d10db3cda6319315e",
@@ -1319,8 +1688,8 @@
       "clusterId": "7389d60c567aa30aebc5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.90279
+      "rankingScore": 4.41693,
+      "related": []
     },
     {
       "id": "f07046cbd9f917d6649217db",
@@ -1349,8 +1718,8 @@
       "clusterId": "9d4454d3b1ba2f03e1ef",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.89741
+      "rankingScore": 4.41262,
+      "related": []
     },
     {
       "id": "439d72ac5aebd7f36123d9c0",
@@ -1379,8 +1748,8 @@
       "clusterId": "b02405c0c396eeb9b883",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.89553
+      "rankingScore": 4.41112,
+      "related": []
     },
     {
       "id": "7db6063ba9f75f8f4feef2e8",
@@ -1409,8 +1778,8 @@
       "clusterId": "b922c1f27b3d83aae1ee",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.89492
+      "rankingScore": 4.41062,
+      "related": []
     },
     {
       "id": "27d7bbd498a15f833809fd96",
@@ -1439,8 +1808,8 @@
       "clusterId": "5ca380517b0ff75e2b6d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.89411
+      "rankingScore": 4.40997,
+      "related": []
     },
     {
       "id": "94495b82782b1170420d2570",
@@ -1469,38 +1838,8 @@
       "clusterId": "69e01eca82afb3ce6e21",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88969
-    },
-    {
-      "id": "2f148ccb10dd14aec9f1f538",
-      "title": "India news Live Updates, 6 December 2026: SpiceJet posts Rs 705 crore net loss in March quarter amid financial crisis",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-6-december-2026-vandalur-zoo-tiger-delimitation-bill-pm-modi-madurai-visit-tamil-nadu-weather-delhi-mumbai-10993551/",
-      "canonicalUrl": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-6-december-2026-vandalur-zoo-tiger-delimitation-bill-pm-modi-madurai-visit-tamil-nadu-weather-delhi-mumbai-10993551",
-      "sourceName": "The Indian Express",
-      "sourceDomain": "indianexpress.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-06T03:04:16Z",
-      "imageUrl": "https://images.indianexpress.com/2026/12/Photo-2026-12-05T125448.511-1.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-06T08:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "00f242e715b8eff0717f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88525
+      "rankingScore": 4.40644,
+      "related": []
     },
     {
       "id": "149b313ebe9bb114e4accd8c",
@@ -1529,8 +1868,8 @@
       "clusterId": "947c352d681d1fa2d1ab",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.87185
+      "rankingScore": 4.39215,
+      "related": []
     },
     {
       "id": "fded74f0380f5be5f1890789",
@@ -1559,8 +1898,8 @@
       "clusterId": "09129cf2bc86f4305c07",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.8682
+      "rankingScore": 4.38923,
+      "related": []
     },
     {
       "id": "e4d85b8208aa750d7ae9b004",
@@ -1589,8 +1928,8 @@
       "clusterId": "c61a330aa5eb198ed96a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.86069
+      "rankingScore": 4.38322,
+      "related": []
     }
   ]
 }
