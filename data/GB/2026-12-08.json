@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T00:17:53Z",
-  "lastAttemptAt": "2026-12-08T00:17:53Z",
-  "lastSuccessfulUpdate": "2026-12-08T00:17:53Z",
-  "status": "partial",
+  "generatedAt": "2026-12-08T04:17:55Z",
+  "lastAttemptAt": "2026-12-08T04:17:55Z",
+  "lastSuccessfulUpdate": "2026-12-08T04:17:55Z",
+  "status": "current",
   "samplePreview": false,
-  "articleCount": 3,
-  "publisherCount": 1,
+  "articleCount": 38,
+  "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-08T00:17:52Z",
-      "lastSuccessAt": "2026-12-08T00:17:52Z",
+      "lastAttemptAt": "2026-12-08T04:17:54Z",
+      "lastSuccessAt": "2026-12-08T04:17:54Z",
       "articlesRetrieved": 36,
-      "responseTimeMs": 307,
+      "responseTimeMs": 599,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-08T00:17:52Z",
-      "lastSuccessAt": "2026-12-08T00:17:52Z",
+      "lastAttemptAt": "2026-12-08T04:17:54Z",
+      "lastSuccessAt": "2026-12-08T04:17:54Z",
       "articlesRetrieved": 139,
-      "responseTimeMs": 395,
+      "responseTimeMs": 433,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-08T00:17:52Z",
-      "lastSuccessAt": "2026-12-08T00:17:52Z",
+      "lastAttemptAt": "2026-12-08T04:17:54Z",
+      "lastSuccessAt": "2026-12-08T04:17:54Z",
       "articlesRetrieved": 7,
-      "responseTimeMs": 318,
+      "responseTimeMs": 398,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "failed",
-      "lastAttemptAt": "2026-12-08T00:17:52Z",
-      "lastSuccessAt": null,
-      "articlesRetrieved": 0,
-      "responseTimeMs": null,
-      "errorType": "RuntimeError",
-      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "status": "success",
+      "lastAttemptAt": "2026-12-08T04:17:54Z",
+      "lastSuccessAt": "2026-12-08T04:17:54Z",
+      "articlesRetrieved": 100,
+      "responseTimeMs": 661,
+      "errorType": null,
+      "errorMessage": null
     }
   ],
   "articles": [
@@ -78,15 +78,105 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-08T00:17:52Z",
+      "retrievedAt": "2026-12-08T04:17:54Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "2b12c4170c1aba44ba1d",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 8.42541,
+      "related": []
+    },
+    {
+      "id": "6dda2a6ee275702422de83ea",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "translatedTitle": null,
+      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmn503dlkgezo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T03:23:34Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f5ac8a76eed8436a2208",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 8.85735
+      "rankingScore": 7.35201
+    },
+    {
+      "id": "52812d5455087d5885ca0c29",
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "translatedTitle": null,
+      "description": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6eq41p88n0eo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T01:30:12Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4a1b9fb4ff79af411a97",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.14354
+    },
+    {
+      "id": "6a1896f2d1259c3804cd378d",
+      "title": "Girl awarded George Cross for heroism during Southport attack",
+      "translatedTitle": null,
+      "description": "The girl will become only the second child to be awarded the UK's highest peacetime bravery award.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:56:17Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35a8/live/f2499ae0-bb3b-11f0-a086-55f9ff82c252.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3aece6bcbe5ec6b15942",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.08531
     },
     {
       "id": "45ed47e6310cc341fe3cbbb9",
@@ -108,15 +198,105 @@
       "imageAlt": null,
       "category": "Science & Health",
       "topics": [],
-      "retrievedAt": "2026-12-08T00:17:52Z",
+      "retrievedAt": "2026-12-08T04:17:54Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "c11b1e7a7a2c493993b8",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 7.07541,
+      "related": []
+    },
+    {
+      "id": "47b4492e0f481b94c183aa72",
+      "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+      "translatedTitle": null,
+      "description": "Many front pages focus on the incoming social media ban for under-16s.",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cv0l3e50e252o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:48:39Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba94/live/43c6bf60-f29a-11f1-93ef-ef4808a55b09.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2ed9f940f7a4a9ab724d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.50735
+      "rankingScore": 7.07246
+    },
+    {
+      "id": "b6a185c270326dffbb003c74",
+      "title": "A far-right party could govern a German state for the first time since the Nazi era",
+      "translatedTitle": null,
+      "description": "A far-right government could lead a German state for the first time since World War II if regional lawmakers vote for the Alternative for Germany’s candidate",
+      "url": "https://www.independent.co.uk/news/friedrich-merz-nazi-thuringia-union-social-democrats-b3098476.html",
+      "canonicalUrl": "https://independent.co.uk/news/friedrich-merz-nazi-thuringia-union-social-democrats-b3098476.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T04:00:06Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/04/Germany_Far_Right_7194_.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b6459adb6823f3c64fff",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.06399
+    },
+    {
+      "id": "ccb57d9d56ce4d70653699d2",
+      "title": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks",
+      "translatedTitle": null,
+      "description": "Zelensky is in UK for two-day visit ahead of Crimea summit at which dozens of parliamentarians are expected to show solidarity with Kyiv",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html",
+      "canonicalUrl": "https://independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T02:49:26Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/07/15/01M98HCXCFRRFMTK1PT28ZD84A.jpg?width=1200&auto=webp&trim=0%2C2%2C0%2C2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a939648f7ee58fcdea0c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.92692
     },
     {
       "id": "3996c732c1d03528dbeafcfb",
@@ -138,15 +318,885 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-08T00:17:52Z",
+      "retrievedAt": "2026-12-08T04:17:54Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "617ba086f3b5b64768a5",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.72541,
+      "related": []
+    },
+    {
+      "id": "948a7f77c9e44cedc5725fd5",
+      "title": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
+      "translatedTitle": null,
+      "description": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
+      "url": "https://www.independent.co.uk/news/innout-california-b3098449.html",
+      "canonicalUrl": "https://independent.co.uk/news/innout-california-b3098449.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:44:48Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/00/In_N_Out_Discrimination_Lawsuit_1_272.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "62d0ea23c1d80c821d98",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.15735
+      "rankingScore": 6.70601
+    },
+    {
+      "id": "d6461100c6efc4234cf3fad1",
+      "title": "UN condemns attacks on hospitals during conflicts and demands a halt. US and Russia abstain",
+      "translatedTitle": null,
+      "description": "The U.N. Security Council has adopted a resolution strongly condemning attacks on medical facilities and staff during conflicts and demanding a halt",
+      "url": "https://www.independent.co.uk/news/denmark-ukraine-russia-gaza-sudan-b3098448.html",
+      "canonicalUrl": "https://independent.co.uk/news/denmark-ukraine-russia-gaza-sudan-b3098448.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:32:18Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/00/UN_Attacks_on_Healthcare_96887.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2b87c34827ab5690412d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.68522
+    },
+    {
+      "id": "e3994313763f2fa2f00115ce",
+      "title": "Detention of 2 Nigerian journalists raises concerns of worsening press freedom ahead of election",
+      "translatedTitle": null,
+      "description": "Two Nigerian journalists are being held in prison over investigative reports alleging misuse of education funds involving a senior presidential official",
+      "url": "https://www.independent.co.uk/news/detention-abuja-committee-to-protect-journalists-b3098447.html",
+      "canonicalUrl": "https://independent.co.uk/news/detention-abuja-committee-to-protect-journalists-b3098447.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:11:09Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/00/Nigeria_Press_Freedom_66218.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9362505910f6b7db36ec",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.6506
+    },
+    {
+      "id": "259dd766fe03e0d83fc323cc",
+      "title": "‘My new friend invited me to Christmas dinner, then put a gun to my head and took over my home’",
+      "translatedTitle": null,
+      "description": "People aged over 55 are increasingly becoming victims of cuckooing and exploited by criminal gangs, the anti-slavery commissioner has warned",
+      "url": "https://www.independent.co.uk/news/uk/crime/cuckooing-anti-slavery-report-government-b3097991.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/crime/cuckooing-anti-slavery-report-government-b3097991.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/07/17/03/iStock-2203068998-41f9f029.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cc08a50543d6d39a2c4a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.63423
+    },
+    {
+      "id": "9113951c991ef6665484becf",
+      "title": "Families face £300 higher bills if government does not act faster on gas heating, experts warn",
+      "translatedTitle": null,
+      "description": "The government has been told it ‘risks sleepwalking into a high-cost nightmare for households’ if it does not act faster",
+      "url": "https://www.independent.co.uk/news/uk/politics/heating-bills-gas-electric-renewable-b3097931.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/politics/heating-bills-gas-electric-renewable-b3097931.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/07/11/1241973808..?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "20cb39e154e11527d2c3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.63423
+    },
+    {
+      "id": "2938a4fe36b6133f78df1164",
+      "title": "Australia police arrest accountant accused of spying for China",
+      "translatedTitle": null,
+      "description": "He is accused of hiring a private investigator to compile information about a Hong Kong activist.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6qx5ln2prvno?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T02:43:26Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b51/live/cbf17b10-f2bc-11f1-aa81-9b4e0421d89b.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "015b4bff48c1cc572c4a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.9257
+    },
+    {
+      "id": "beca708d0ce97b92e3632a1c",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "translatedTitle": null,
+      "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/videos/cx24e80149deo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T02:05:35Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0af00ce581fb7a826102",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.85628
+    },
+    {
+      "id": "d6a4a40181b04180b6dc92d4",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "translatedTitle": null,
+      "description": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a fo",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T04:06:58Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/e901e030b553d33888fd9cca85d0af8ca50611e5/6_0_2012_1609/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=7da79721a0c77486d1e0a5c7e54aaaf6",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7bf24aad9d0146f55469",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.81779
+    },
+    {
+      "id": "ddb3e23864a00f74f408faee",
+      "title": "Feeling gloomy? Parts of the UK have gone a week without sunshine",
+      "translatedTitle": null,
+      "description": "The start of December has left many parts of the UK with very little recorded sunshine, if any at all.",
+      "url": "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/c61wr4lg83d5o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T01:32:27Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5d0/live/7d214be0-f222-11f1-99b6-a35a62fa4264.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7493a014d0a5f6a5e6b0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.79747
+    },
+    {
+      "id": "cdcd09755df3ef0fc9a3deb5",
+      "title": "Has Burnham's pledge to end homelessness by Christmas hit a rough patch?",
+      "translatedTitle": null,
+      "description": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T01:23:26Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fec/live/599306b0-f271-11f1-bd79-bb64d71299ee.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "fcbaf617532e60a24e47",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.78178
+    },
+    {
+      "id": "5cea58aa0f1c81c9e0e16eca",
+      "title": "Selena Gomez on her hot British summer of 2026",
+      "translatedTitle": null,
+      "description": "The US actress and fellow stars Steve Martin and Martin Short on filming Only Murders in the Building during a London heatwave.",
+      "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm174v8q74dqo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T01:05:23Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dda7/live/f7930430-f287-11f1-8165-b54a730d8d42.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "09f23ec33ee26d9705f5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.75076
+    },
+    {
+      "id": "4f47f45943c88fbaf764c5a7",
+      "title": "Japan’s Takaichi defends almost £9,000 in makeup and hairstyle expenses",
+      "translatedTitle": null,
+      "description": "Prime minister said she hired experts after lawmakers questioned her taste in clothes and makeup",
+      "url": "https://www.independent.co.uk/asia/japan/sanae-takaichi-japanese-pm-makeup-hair-b3098474.html",
+      "canonicalUrl": "https://independent.co.uk/asia/japan/sanae-takaichi-japanese-pm-makeup-hair-b3098474.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T04:03:50Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/07/04/2305282013..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "490db221a4d86284831f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.72148
+    },
+    {
+      "id": "e6dffc40320408dfb8efb823",
+      "title": "MH370: Malaysia resumes search for missing plane 12 years after it vanished",
+      "translatedTitle": null,
+      "description": "Families say they remain ‘hopeful’ that the renewed search effort will bring them closer to answers",
+      "url": "https://www.independent.co.uk/asia/southeast-asia/mh370-flight-malaysia-airlines-search-resumes-update-b3098471.html",
+      "canonicalUrl": "https://independent.co.uk/asia/southeast-asia/mh370-flight-malaysia-airlines-search-resumes-update-b3098471.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T03:53:25Z",
+      "imageUrl": "https://static.independent.co.uk/2025/12/03/10/23/FILES-MALAYSIA-AVIATION-MH370-keh29dyd.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1eb73ced323381e85654",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.70064
+    },
+    {
+      "id": "34bca3d74585fc928c269018",
+      "title": "Allow scientists to experiment on more advanced embryos, says major report",
+      "translatedTitle": null,
+      "description": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck987mpr504do?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:28:25Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/010d/live/ff6e5030-f249-11f1-9dd6-fbf6818d6ef3.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4c4b148d04f081144761",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68882
+    },
+    {
+      "id": "4139afa62da24ab3bf29e739",
+      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "translatedTitle": null,
+      "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cj5y177legd0o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:18:36Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f62/live/d7c70cb0-f25e-11f1-a094-5fdc692f3e33.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a8d2a8af4640d76321d6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.67272
+    },
+    {
+      "id": "4c1f8eed5daeda2e9f49a47d",
+      "title": "China’s trade surplus edges closer to last year’s record as November exports soar",
+      "translatedTitle": null,
+      "description": "China’s trade surplus edged closer to last year’s record high as November exports soared 30.2% from a year earlier",
+      "url": "https://www.independent.co.uk/news/china-hong-kong-european-union-goldman-sachs-bnp-paribas-b3098468.html",
+      "canonicalUrl": "https://independent.co.uk/news/china-hong-kong-european-union-goldman-sachs-bnp-paribas-b3098468.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T03:34:12Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/03/China_Trade_36537.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3341d1ad8cf371853ad6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.66271
+    },
+    {
+      "id": "cb79018621cac05a8921039d",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "translatedTitle": null,
+      "description": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwp837n1v3yvo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:00:20Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6853e5ab25c45f117ae8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.64316
+    },
+    {
+      "id": "4b887a7f9d02b84a126cd7fc",
+      "title": "Super Bowl 2027: Mariah Carey to sing national anthem, John Legend and Lainey Wilson to join pregame",
+      "translatedTitle": null,
+      "description": "Mariah Carey is set to perform the national anthem at the Super Bowl, 25 years after her last appearance",
+      "url": "https://www.independent.co.uk/news/mariah-carey-grammy-john-legend-idina-menzel-los-angeles-b3098464.html",
+      "canonicalUrl": "https://independent.co.uk/news/mariah-carey-grammy-john-legend-idina-menzel-los-angeles-b3098464.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T02:59:24Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/03/Super_Bowl_Pregame_Performers_2993_.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "48c9c2e005ed369a4e16",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.59572
+    },
+    {
+      "id": "c370fd5943eee2d5dd6c4d77",
+      "title": "I’m a Celebrity 2026 live: Wayne Rooney wins ITV show in tear-jerker final",
+      "translatedTitle": null,
+      "description": "Ant and Dec have crowned a new King of the Jungle",
+      "url": "https://www.independent.co.uk/arts-entertainment/tv/news/im-a-celebrity-2026-eliminated-who-latest-news-b3098221.html",
+      "canonicalUrl": "https://independent.co.uk/arts-entertainment/tv/news/im-a-celebrity-2026-eliminated-who-latest-news-b3098221.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T02:36:21Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/07/22/57/Screenshot-2026-12-07-at-22-40-38.png?width=1200&auto=webp&trim=0%2C100%2C0%2C231",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e6a77772e3c1f03cccb5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.55252
+    },
+    {
+      "id": "b117d5b672d231b05459846a",
+      "title": "Murderer escapes prison after swapping clothes with daughter",
+      "translatedTitle": null,
+      "description": "A convicted murderer has been placed on Europe's most-wanted list after she escaped from a prison in Belgium by swapping clothes with her teenage daughter.",
+      "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+      "canonicalUrl": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:42:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-belgium-jessica-lancini_7427487.jpg?20261208022319",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7a1a4933db1e89f6b87c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.44133
+    },
+    {
+      "id": "9baa703cc9a62c2fa0850461",
+      "title": "Utah prosecutors say they won’t retry a man who spent decades on death row for murder",
+      "translatedTitle": null,
+      "description": "A 71-year-old man who spent decades on death row for a 1985 killing will likely not be retried",
+      "url": "https://www.independent.co.uk/news/utah-salt-lake-city-chicago-b3098453.html",
+      "canonicalUrl": "https://independent.co.uk/news/utah-salt-lake-city-chicago-b3098453.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T01:15:43Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/01/Death_Row_Retrial_Utah_71353.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c801673126f6ff9427ee",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.40845
+    },
+    {
+      "id": "bd338da4031523064f72e3a8",
+      "title": "State health officials should make the call on measles deaths, US disease-tracking group says",
+      "translatedTitle": null,
+      "description": "An organization of U.S. disease trackers is weighing in on the controversy over what counts as a measles death",
+      "url": "https://www.independent.co.uk/news/new-york-centers-for-disease-control-and-prevention-two-hamilton-atlanta-b3098450.html",
+      "canonicalUrl": "https://independent.co.uk/news/new-york-centers-for-disease-control-and-prevention-two-hamilton-atlanta-b3098450.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:50:43Z",
+      "imageUrl": "https://static.independent.co.uk/2026/11/24/20/CDC_Director_28_62.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Science & Health",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ec6194d66230b680744d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.36593
+    },
+    {
+      "id": "f26d5e76f5313b60a0323e70",
+      "title": "Justice Secretary urged to address ‘serious situation’ at UK’s most violent prison",
+      "translatedTitle": null,
+      "description": "The findings at HMP Manchester are so concerning that chief inspector Charlie Taylor has written to Alex Norris urging him to intervene",
+      "url": "https://www.independent.co.uk/news/uk/politics/strangeways-hmp-manchester-violence-justice-secretary-b3098290.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/politics/strangeways-hmp-manchester-violence-justice-secretary-b3098290.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:58Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/07/18/496399312..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f67a8a3d1651e0ddf878",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28578
+    },
+    {
+      "id": "79dc6058672ad1f830791f75",
+      "title": "Why eight in ten Brits say BBC household levy would be ‘unfair’",
+      "translatedTitle": null,
+      "description": "The broadcaster is under mounting pressure to make savings of £500 million by 2028",
+      "url": "https://www.independent.co.uk/news/uk/home-news/bbc-household-levy-terrestrial-tv-broadband-b3098252.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/bbc-household-levy-terrestrial-tv-broadband-b3098252.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:58Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/06/12/2307717602..?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "939417c3d4b4fe8b781d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28578
+    },
+    {
+      "id": "a05daa0a7f4de495d6a18501",
+      "title": "One in four UK families pushed into debt over cost of parental leave, survey finds",
+      "translatedTitle": null,
+      "description": "A new survey has revealed the financial strain on parents with newborn babies",
+      "url": "https://www.independent.co.uk/news/uk/home-news/maternity-leave-debt-uk-families-unicef-b3098225.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/maternity-leave-debt-uk-families-unicef-b3098225.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:48Z",
+      "imageUrl": "https://static.independent.co.uk/2026/07/17/09/16171831-6f3e20ba-13ed-4f76-9fdf-8e6a80cf7839.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "fb4a9491376673300f3a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28551
+    },
+    {
+      "id": "fb4756678b2b9a0103d81c17",
+      "title": "UK sees surge in pay-as-you-go healthcare as patients skip NHS waiting lists",
+      "translatedTitle": null,
+      "description": "A new report has also revealed that overall private hospital admissions have fallen across the UK",
+      "url": "https://www.independent.co.uk/news/uk/home-news/uk-healthcare-pay-as-you-go-nhs-waiting-lists-b3098183.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/uk-healthcare-pay-as-you-go-nhs-waiting-lists-b3098183.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:34Z",
+      "imageUrl": "https://static.independent.co.uk/2026/04/29/17/2204896653.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "dc49e036b9733f3c0376",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28514
+    },
+    {
+      "id": "8df00147179c7b1ab03bc77f",
+      "title": "Nandy reveals fears about son’s online experience as social media ban set out",
+      "translatedTitle": null,
+      "description": "Some 200 platforms could be in scope of the social media ban, the Government has revealed.",
+      "url": "https://www.independent.co.uk/news/uk/politics/lisa-nandy-government-parliament-reddit-b3098442.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/politics/lisa-nandy-government-parliament-reddit-b3098442.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:30Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/00/1e51dfb4a6dd8910c575d56de0c9dba1Y29udGVudHNlYXJjaGFwaSwxNzk2NzcyOTI4-2.86468010.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "109e2c5fd050d635ae6d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28503
+    },
+    {
+      "id": "da723d4f6c27c366d5541fb9",
+      "title": "Teenage boys spending equivalent of full-time job playing video games, study shows",
+      "translatedTitle": null,
+      "description": "Exclusive: The average 15- to 17-year-old boy spends approximately 37 hours a week playing video games",
+      "url": "https://www.independent.co.uk/news/uk/home-news/teenage-boys-gaming-study-gambling-ygam-b3098180.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/teenage-boys-gaming-study-gambling-ygam-b3098180.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/11/18/16/18162340-071a86d3-8b71-470d-bf43-6d269977a596.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "53c890271fdcb106351d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28423
+    },
+    {
+      "id": "87fab9c56693f5b2d0aafdbb",
+      "title": "Black Friday fails to provide boost for retailers as cost of living dominates",
+      "translatedTitle": null,
+      "description": "Total UK retail sales increased by just 0.6% year on year last month, according to the British Retail Consortium (BRC) and KPMG.",
+      "url": "https://www.independent.co.uk/news/business/british-retail-consortium-kpmg-helen-dickinson-b3098443.html",
+      "canonicalUrl": "https://independent.co.uk/news/business/british-retail-consortium-kpmg-helen-dickinson-b3098443.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-08T00:01:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/08/00/5234805fd327aeec760443b77ba7a5dbY29udGVudHNlYXJjaGFwaSwxNzk2NzI0ODYy-2.21613712.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-08T04:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b790f5fe1d3ac78b3dfd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28423
     }
   ]
 }
