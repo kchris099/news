@@ -4,22 +4,22 @@
   "countryName": "Japan",
   "timeZone": "Asia/Tokyo",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-09T20:18:16Z",
-  "lastAttemptAt": "2026-12-09T20:18:16Z",
-  "lastSuccessfulUpdate": "2026-12-09T20:18:16Z",
-  "status": "current",
+  "generatedAt": "2026-12-10T00:18:19Z",
+  "lastAttemptAt": "2026-12-10T00:18:19Z",
+  "lastSuccessfulUpdate": "2026-12-10T00:18:19Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 11,
+  "articleCount": 36,
   "publisherCount": 3,
   "sourceHealth": [
     {
       "sourceId": "nhk-main",
       "sourceName": "NHK",
       "status": "success",
-      "lastAttemptAt": "2026-12-09T20:18:08Z",
-      "lastSuccessAt": "2026-12-09T20:18:08Z",
+      "lastAttemptAt": "2026-12-10T00:18:10Z",
+      "lastSuccessAt": "2026-12-10T00:18:10Z",
       "articlesRetrieved": 7,
-      "responseTimeMs": 420,
+      "responseTimeMs": 171,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,32 +27,32 @@
       "sourceId": "japan-times",
       "sourceName": "The Japan Times",
       "status": "success",
-      "lastAttemptAt": "2026-12-09T20:18:08Z",
-      "lastSuccessAt": "2026-12-09T20:18:08Z",
+      "lastAttemptAt": "2026-12-10T00:18:10Z",
+      "lastSuccessAt": "2026-12-10T00:18:10Z",
       "articlesRetrieved": 30,
-      "responseTimeMs": 301,
+      "responseTimeMs": 381,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "asahi-top",
       "sourceName": "The Asahi Shimbun",
-      "status": "success",
-      "lastAttemptAt": "2026-12-09T20:18:08Z",
-      "lastSuccessAt": "2026-12-09T20:18:09Z",
-      "articlesRetrieved": 40,
-      "responseTimeMs": 434,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-10T00:18:10Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '403 Forbidden' for url 'https://www.asahi.com/rss/asahi/newsheadlines.rdf' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "sourceId": "jiji-top",
       "sourceName": "Jiji Press",
       "status": "success",
-      "lastAttemptAt": "2026-12-09T20:18:08Z",
-      "lastSuccessAt": "2026-12-09T20:18:09Z",
+      "lastAttemptAt": "2026-12-10T00:18:10Z",
+      "lastSuccessAt": "2026-12-10T00:18:11Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 929,
+      "responseTimeMs": 1189,
       "errorType": null,
       "errorMessage": null
     },
@@ -60,10 +60,10 @@
       "sourceId": "mainichi-top",
       "sourceName": "Mainichi Shimbun",
       "status": "success",
-      "lastAttemptAt": "2026-12-09T20:18:08Z",
-      "lastSuccessAt": "2026-12-09T20:18:09Z",
+      "lastAttemptAt": "2026-12-10T00:18:10Z",
+      "lastSuccessAt": "2026-12-10T00:18:10Z",
       "articlesRetrieved": 20,
-      "responseTimeMs": 741,
+      "responseTimeMs": 624,
       "errorType": null,
       "errorMessage": null
     },
@@ -71,15 +71,45 @@
       "sourceId": "nikkei-asia-top",
       "sourceName": "Nikkei Asia",
       "status": "success",
-      "lastAttemptAt": "2026-12-09T20:18:08Z",
-      "lastSuccessAt": "2026-12-09T20:18:09Z",
+      "lastAttemptAt": "2026-12-10T00:18:10Z",
+      "lastSuccessAt": "2026-12-10T00:18:10Z",
       "articlesRetrieved": 50,
-      "responseTimeMs": 614,
+      "responseTimeMs": 427,
       "errorType": null,
       "errorMessage": null
     }
   ],
   "articles": [
+    {
+      "id": "22ea44734c1e3d529d9dc8ec",
+      "title": "米エヌビディアはフアンＣＥＯの年間基本給を１ドル（約１６０円）に引き下げると明らかにした",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026121000391&g=flash&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=flash&k=2026121000391&m=rss",
+      "sourceName": "Jiji Press",
+      "sourceDomain": "jiji.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T23:01:00Z",
+      "imageUrl": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ef5fab75ec0762b9b785",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.81799
+    },
     {
       "id": "929867e2ff7855ad079dcd66",
       "title": "米ＦＲＢ、２会合ぶり利上げ 来年は２回上げ想定―インフレ抑制に全力",
@@ -95,28 +125,88 @@
         "JP"
       ],
       "language": "ja",
-      "publishedAt": "2026-12-09T20:04:00Z",
+      "publishedAt": "2026-12-09T22:45:00Z",
       "imageUrl": "https://www.jiji.com/img/jijicom_og_image.png",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-09T20:18:09Z",
+      "retrievedAt": "2026-12-10T00:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "30b00747735fac135708",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.9411
+      "rankingScore": 5.43787,
+      "related": []
     },
     {
-      "id": "4fcd07789817e09df15002fe",
-      "title": "ＦＲＢの利上げ決定は全会一致だった",
+      "id": "479ec40d582ef981b844b0ff",
+      "title": "秋田県、クマの基礎データを蓄積 27年春に研究センター発足へ",
       "translatedTitle": null,
       "description": null,
-      "url": "https://www.jiji.com/jc/article?k=2026121000180&g=flash&m=rss",
-      "canonicalUrl": "https://jiji.com/jc/article?g=flash&k=2026121000180&m=rss",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/090000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/090000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-10T00:15:08Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m310165000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7a07f239c724dfef230e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.4335
+    },
+    {
+      "id": "cf88aa62bd20f7b0dfdff913",
+      "title": "日本の表彰台独占なるか 本田武史さんが語るGPファイナル女子",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/050/068000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/050/068000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-10T00:08:52Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m050231000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f7a33d2f25fcb49064fb",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.42081
+    },
+    {
+      "id": "405809d13f9d7c6de463289b",
+      "title": "四半期報告書を提出 内部統制不備で遅れ―米エヌビディア",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026121000338&g=int&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=int&k=2026121000338&m=rss",
       "sourceName": "Jiji Press",
       "sourceDomain": "jiji.com",
       "sourceCountry": "JP",
@@ -125,20 +215,350 @@
         "JP"
       ],
       "language": "ja",
-      "publishedAt": "2026-12-09T19:15:00Z",
-      "imageUrl": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
+      "publishedAt": "2026-12-09T22:35:00Z",
+      "imageUrl": "https://www.jiji.com/img/jijicom_og_image.png",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-09T20:18:09Z",
+      "retrievedAt": "2026-12-10T00:18:11Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5845b32f437ff10208c6",
+      "clusterId": "f3485683f4ebdedba9c0",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.4948
+      "rankingScore": 5.41927
+    },
+    {
+      "id": "ddcbfc8b05d61d7dfb2273c5",
+      "title": "迷走プルトニウム:完成近い国内MOX燃料工場に独自難題 仏の不良品問題は克服？",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261206/k00/00m/040/115000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261206/k00/00m/040/115000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-10T00:00:12Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/06/20261206k0000m040091000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "28d57b42ecda5bce597e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.40338
+    },
+    {
+      "id": "43c543e388c6b5b5239edd26",
+      "title": "日本の水星探査機「みお」が欧州機と分離 来春から本格観測へ",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/040/313000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/040/313000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T23:38:38Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m040310000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "44c35ea9ea6c91d1996b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.36061
+    },
+    {
+      "id": "17e50d4460f3e624bb89163f",
+      "title": "ＡｆＤ、国政奪取へ「ドミノ」狙う 反極右の防火壁崩す―ドイツ",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026120900798&g=int&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=int&k=2026120900798&m=rss",
+      "sourceName": "Jiji Press",
+      "sourceDomain": "jiji.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:54:00Z",
+      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261209at31S_o.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b3c017692a8b17cfb14a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.3448
+    },
+    {
+      "id": "a17ce11d071a9d8a92746d68",
+      "title": "「より良い年に」 破魔矢の準備作業が大詰め 三重・猿田彦神社",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/069000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/069000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T23:15:10Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m310062000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "21e65d2f17fb7a457695",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.31503
+    },
+    {
+      "id": "f4d55a1a5a57d92c706483e8",
+      "title": "記者の目:メディアは何を見落としたのか 「予想外」だったノーベル賞",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261207/k00/00m/040/202000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261207/k00/00m/040/202000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T23:00:17Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/07/20261207k0000m040182000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bc421868261c897eb536",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28663
+    },
+    {
+      "id": "5ffe4f14740f370e15f9a69b",
+      "title": "キャンパる:「今年は優勝の好機」 箱根駅伝に自信示す順大・長門俊介監督",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/050/082000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/050/082000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T23:00:10Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m050086000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f346bf72a74d6d5e2971",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28641
+    },
+    {
+      "id": "5de98a863f2d20024c180594",
+      "title": "テスラ、北九州に初の店舗 山口・下関は閉店、営業拠点を集約",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/150000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/150000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T22:45:12Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m310161000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d48a22dc235b642306bf",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.25825
+    },
+    {
+      "id": "5823eb6f443619be1461abcf",
+      "title": "理解不能にあらず 斎藤幸平さんがよみがえらせるヘーゲルの思考",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/200/196000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261208/k00/00m/200/196000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T22:30:10Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/08/20261208k0000m200197000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5b28359f44c19856aa62",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.23035
+    },
+    {
+      "id": "f2bd1e30685fa80c48bcde79",
+      "title": "老人施設協議会「過去最高の介護報酬上げを」 物価高で経営難",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/100/092000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261208/k00/00m/100/092000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T22:15:12Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m100089000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cebed6789916451a1b3e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.20295
+    },
+    {
+      "id": "5d47cf3756ac33df185be091",
+      "title": "介護保険の2割拡大 健保連「支払い能力ある人にはお願いを」",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/100/095000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261208/k00/00m/100/095000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T22:15:11Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m100083000p/0c10.jpg?1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d0fa4b36d8d3747776a9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.20292
+    },
+    {
+      "id": "543feaeafa1b42b6be1b14cc",
+      "title": "特定外来カミキリ、サクラに被害拡大 憩いの場で伐採も 和歌山",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/051000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/051000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T22:15:10Z",
+      "imageUrl": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209ddlk30040344000p/0c10.jpg?2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a8e89e1a591c0fa9e139",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.20289
     },
     {
       "id": "c05d3b9b4ed3a035d1cd29da",
@@ -160,15 +580,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-09T20:18:09Z",
+      "retrievedAt": "2026-12-10T00:18:10Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "873cd7bf6decffd6dee6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.43359
+      "rankingScore": 4.99642,
+      "related": []
     },
     {
       "id": "c381f65dfcecb6b9270bf611",
@@ -197,8 +617,8 @@
       "clusterId": "f253297e26f6efa81365",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40351
+      "rankingScore": 4.88233,
+      "related": []
     },
     {
       "id": "082f24a29418cf846e2375b1",
@@ -227,8 +647,38 @@
       "clusterId": "82501e5d5625d1e4c682",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40307
+      "rankingScore": 4.88198,
+      "related": []
+    },
+    {
+      "id": "4fcd07789817e09df15002fe",
+      "title": "ＦＲＢの利上げ決定は全会一致だった",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026121000180&g=flash&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=flash&k=2026121000180&m=rss",
+      "sourceName": "Jiji Press",
+      "sourceDomain": "jiji.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T19:15:00Z",
+      "imageUrl": "https://www.jiji.com/img/jijicom_og_image-flash.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-09T20:18:09Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5845b32f437ff10208c6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.8113,
+      "related": []
     },
     {
       "id": "8734c6da70c3632782804612",
@@ -257,8 +707,8 @@
       "clusterId": "31cb2759ddacb85bd6e8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.3138
+      "rankingScore": 4.8105,
+      "related": []
     },
     {
       "id": "f2a1084179176a77b3c97f57",
@@ -287,8 +737,68 @@
       "clusterId": "cd0022c9a3ad40382629",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 4.80184,
+      "related": []
+    },
+    {
+      "id": "904457493d338c9525c029c9",
+      "title": "ＳＮＳ安全確保へ企業責任強化 子供禁止１年、効果薄く―豪",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026120900803&g=int&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=int&k=2026120900803&m=rss",
+      "sourceName": "Jiji Press",
+      "sourceDomain": "jiji.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:53:00Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4e4fe7a2e613689a89e8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.30298
+      "rankingScore": 4.79302
+    },
+    {
+      "id": "c4b5bf4433dff7aadb514bec",
+      "title": "ＩＣＣ対話、日本が参加意向 米制裁撤回を模索",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026120901133&g=pol&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=pol&k=2026120901133&m=rss",
+      "sourceName": "Jiji Press",
+      "sourceDomain": "jiji.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:51:00Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9118f23bebb6dccc7573",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.78946
     },
     {
       "id": "6fa6c662064f025e24a77ad6",
@@ -317,8 +827,278 @@
       "clusterId": "8232cbe7b2692b4d2649",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.2767,
+      "rankingScore": 4.78079,
       "related": []
+    },
+    {
+      "id": "63866ac3c552794e4b9ce1c0",
+      "title": "麻生幾さん「リスク回避にならない」 外国人県職員採用取りやめ",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/040/083000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261208/k00/00m/040/083000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T22:00:17Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "94afb15bfbdd7af37e02",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.62603
+    },
+    {
+      "id": "3169dedcb129a8a169aff7b5",
+      "title": "広島・尾道の山あいにある柿園 工房兼カフェで食べる絶品干し柿",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/120000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/120000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:45:11Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6a8c6b62907a66388c17",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.59915
+    },
+    {
+      "id": "e84130321fcf04762ce81728",
+      "title": "【独自】死亡３尉、「訓練」は連日連夜か 山中で４日間、暴行も―自衛隊私的訓練",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.jiji.com/jc/article?k=2026121000210&g=soc&m=rss",
+      "canonicalUrl": "https://jiji.com/jc/article?g=soc&k=2026121000210&m=rss",
+      "sourceName": "Jiji Press",
+      "sourceDomain": "jiji.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T19:48:00Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:11Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "48c774bb02696de33e98",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.58284
+    },
+    {
+      "id": "76eaba0e4a2ba8d753d2da26",
+      "title": "テラ・クライシス:「あの時日本はワクチン使用を決断できたか」ウイルス学者の訴え",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261207/k00/00m/100/130000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261207/k00/00m/100/130000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:30:23Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3bf0656ca4938bce64e9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.57317
+    },
+    {
+      "id": "c92706d62f68b268391cf61c",
+      "title": "ロシアで拘束の日本人記者、妻と娘にかけた言葉 裁判所は勾留を延長",
+      "translatedTitle": null,
+      "description": null,
+      "url": "http://www.asahi.com/articles/ASVD923KQVD9UHBI02BM.html?ref=rss",
+      "canonicalUrl": "http://asahi.com/articles/ASVD923KQVD9UHBI02BM.html",
+      "sourceName": "The Asahi Shimbun",
+      "sourceDomain": "asahi.com",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T16:12:22Z",
+      "imageUrl": "https://imgopt.asahi.com/ogp/AS20261209001371_comm.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-09T20:18:09Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d3cd4dae2e76fa787708",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.55283,
+      "related": []
+    },
+    {
+      "id": "5e817aa8ababb15fd8580db0",
+      "title": "使い捨てを一生ものに“転生” 再生プラの茶道具、コンペで入賞",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/025000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/025000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:15:08Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "15a7646103ebce91a75a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.54676
+    },
+    {
+      "id": "ac7f68963026ebea717a3a19",
+      "title": "AI新世紀:「事務職から建設現場に」 突然の配置転換、問われる新たな価値",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/020/242000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261208/k00/00m/020/242000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:00:18Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e68c770df0bf21114e19",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.52143
+    },
+    {
+      "id": "4e85d64edb4363fa9151db21",
+      "title": "ソウル最後の売春街へ捜査が本格化 解体目指し47人を書類送検",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/030/327000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/030/327000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T21:00:13Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8485b5dc5e9c714b99f4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.52129
+    },
+    {
+      "id": "4e41202f28ccbcbf8aaeea51",
+      "title": "真珠湾攻撃から85年 町民らが平和祈り黙とう 愛媛・伊方",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/118000c",
+      "canonicalUrl": "https://mainichi.jp/articles/20261209/k00/00m/310/118000c",
+      "sourceName": "Mainichi Shimbun",
+      "sourceDomain": "mainichi.jp",
+      "sourceCountry": "JP",
+      "editionCountry": "JP",
+      "coverageCountries": [
+        "JP"
+      ],
+      "language": "ja",
+      "publishedAt": "2026-12-09T20:45:09Z",
+      "imageUrl": null,
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-10T00:18:10Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2f0428249c8c3e719c40",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.49592
     },
     {
       "id": "6a1bcb01551a2cedb388b199",
@@ -347,7 +1127,7 @@
       "clusterId": "9e025254ee9f245e33e3",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.09682,
+      "rankingScore": 4.49264,
       "related": []
     },
     {
@@ -377,37 +1157,7 @@
       "clusterId": "6effc694d3133c9ec477",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.09062,
-      "related": []
-    },
-    {
-      "id": "c92706d62f68b268391cf61c",
-      "title": "ロシアで拘束の日本人記者、妻と娘にかけた言葉 裁判所は勾留を延長",
-      "translatedTitle": null,
-      "description": null,
-      "url": "http://www.asahi.com/articles/ASVD923KQVD9UHBI02BM.html?ref=rss",
-      "canonicalUrl": "http://asahi.com/articles/ASVD923KQVD9UHBI02BM.html",
-      "sourceName": "The Asahi Shimbun",
-      "sourceDomain": "asahi.com",
-      "sourceCountry": "JP",
-      "editionCountry": "JP",
-      "coverageCountries": [
-        "JP"
-      ],
-      "language": "ja",
-      "publishedAt": "2026-12-09T16:12:22Z",
-      "imageUrl": "https://imgopt.asahi.com/ogp/AS20261209001371_comm.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-09T20:18:09Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d3cd4dae2e76fa787708",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.992,
+      "rankingScore": 4.48767,
       "related": []
     }
   ]
