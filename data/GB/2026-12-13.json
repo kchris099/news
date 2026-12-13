@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T00:18:00Z",
-  "lastAttemptAt": "2026-12-13T00:18:00Z",
-  "lastSuccessfulUpdate": "2026-12-13T00:18:00Z",
-  "status": "current",
+  "generatedAt": "2026-12-13T04:18:04Z",
+  "lastAttemptAt": "2026-12-13T04:18:04Z",
+  "lastSuccessfulUpdate": "2026-12-13T04:18:04Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 9,
-  "publisherCount": 3,
+  "articleCount": 25,
+  "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-13T00:18:00Z",
-      "lastSuccessAt": "2026-12-13T00:18:00Z",
-      "articlesRetrieved": 32,
-      "responseTimeMs": 382,
+      "lastAttemptAt": "2026-12-13T04:18:03Z",
+      "lastSuccessAt": "2026-12-13T04:18:03Z",
+      "articlesRetrieved": 33,
+      "responseTimeMs": 521,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-13T00:18:00Z",
-      "lastSuccessAt": "2026-12-13T00:18:00Z",
+      "lastAttemptAt": "2026-12-13T04:18:03Z",
+      "lastSuccessAt": "2026-12-13T04:18:03Z",
       "articlesRetrieved": 139,
-      "responseTimeMs": 513,
+      "responseTimeMs": 325,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,26 +38,267 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-13T00:18:00Z",
-      "lastSuccessAt": "2026-12-13T00:18:00Z",
-      "articlesRetrieved": 0,
-      "responseTimeMs": 618,
+      "lastAttemptAt": "2026-12-13T04:18:03Z",
+      "lastSuccessAt": "2026-12-13T04:18:03Z",
+      "articlesRetrieved": 10,
+      "responseTimeMs": 512,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-13T00:18:00Z",
-      "lastSuccessAt": "2026-12-13T00:18:00Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 457,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-13T04:18:03Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
+    {
+      "id": "a8b8cc6ccbe15a3ac2faf6c5",
+      "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "translatedTitle": null,
+      "description": "Trump, ahead of the summit in Miami, expresses confidence Putin will stop escalating the war. What we know on day 1,754 US president Donald Trump said on Saturday that Russia’s Vladimir Putin would join next week’s G20 summit via video conference. “President Putin will be working, will be going through Zoom,” Trump told reporters after arriving in West Palm Beach in Florida. Foreign minister Sergei Lavrov will be representing Russia at the summit in Doral, Florida, while Ukraine has not been inv",
+      "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T03:20:49Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/706d805311663dfb755bfd16227f8dd0b81407e9/239_0_4592_3675/master/4592.jpg?width=140&quality=85&auto=format&fit=max&s=52a74c97ec671994e2388002f75ea198",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e8ff8ae0dd1f7c5f29d0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.77641
+    },
+    {
+      "id": "a55a49d5221b36fc7ed0976a",
+      "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+      "translatedTitle": null,
+      "description": "US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity to advance”, warning that widening economic inequality would create socialism in the US, as part of his latest swerve towards populist messaging. “Either industry leaders, like all of you, will allow your countrymen to share in the prosperity",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T01:07:39Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f3d038243ef1229d2824cce722f903303a4721f9/328_0_3250_2600/master/3250.jpg?width=140&quality=85&auto=format&fit=max&s=cf0980f9a16dde925908a48e34667730",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d2e12992cf00671e33d8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.53438
+    },
+    {
+      "id": "185d96bb12cd80fc1b1b71af",
+      "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+      "translatedTitle": null,
+      "description": "Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.",
+      "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+      "canonicalUrl": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:13:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-gaza-israel_7431798.jpg?20261213022710",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d80bf536d139ba61e9b0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.29943
+    },
+    {
+      "id": "6858bfbd96a70576895a64c5",
+      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+      "translatedTitle": null,
+      "description": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida. The prime minister touched down in Miami on Sunday for a meeting of the world’s 20 biggest economies, hosted by Donald Trump. Cont",
+      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T03:46:04Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=140&quality=85&auto=format&fit=max&s=fe7452e71949f63a20827cd3f742142f",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f3a252b089e3c6ec44c9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.47576
+    },
+    {
+      "id": "920f4a9770dac61922f1340f",
+      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+      "translatedTitle": null,
+      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6vg2xje8mz2o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:09:38Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d6586259056ff8865f71",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "0b718b0105999485087da26c",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "translatedTitle": null,
+          "description": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lig",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "canonicalUrl": "https://theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-13T01:18:17Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-13T04:18:03Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "d6586259056ff8865f71",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "huge blast at serbian explosives factory kills at least 11 people"
+        }
+      ],
+      "rankingScore": 7.26333
+    },
+    {
+      "id": "d451c4a29308042f65844b02",
+      "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+      "translatedTitle": null,
+      "description": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqde1jzkkw5wo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T01:08:30Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3e0/live/8b07a970-f614-11f1-9520-2f0ea40690d1.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "64d586fbc7c51a19f8ca",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.10583
+    },
+    {
+      "id": "a3e902219185a3fe1273ea49",
+      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
+      "translatedTitle": null,
+      "description": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney, police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:51:10Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7ff2f004a1cac752a844",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.01991,
+      "related": []
+    },
     {
       "id": "978103b5485ebf6a17da4691",
       "title": "Burnham seeking to broker AI safety agreement at major summit",
@@ -85,16 +326,166 @@
       "clusterId": "b0d8ba5e55e854d5bdc5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.41678
+      "rankingScore": 6.63493,
+      "related": []
     },
     {
-      "id": "8be5b47574e7f107ff45db42",
-      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+      "id": "acef3a6c39fe749b49b320c0",
+      "title": "Burnham says plan will address 'social vandalism' of austerity",
       "translatedTitle": null,
-      "description": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney, police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "description": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm5y14z7rdp5o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T03:07:27Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ab870091526fde849469",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.97075
+    },
+    {
+      "id": "cd192d54ccc6998966170c14",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "translatedTitle": null,
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6eq4ee2e997o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:25:54Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3f0804bf9e1c9c6dd8cf",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.89297
+    },
+    {
+      "id": "d599f0ba04dc261a797fe171",
+      "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+      "translatedTitle": null,
+      "description": "\"Wrong, wrong, wrong,\" says one Austen fan, as the new series faces backlash for rewriting some of the characters.",
+      "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmr4gpre6pxxo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:21:28Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60d2/live/4a558560-f555-11f1-a177-cdd300155b36.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cbe2c3f97683203a6b2b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.88485
+    },
+    {
+      "id": "d4d67cac60605485c797989b",
+      "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "translatedTitle": null,
+      "description": "Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims.",
+      "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cq23j55pjzryo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:20:50Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f28/live/330d12c0-f699-11f1-b569-e3341985c705.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "db4ae67e19bb0f94fc7d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.88369
+    },
+    {
+      "id": "56a79a8d7a849ba2a86fd648",
+      "title": "'My plan will reverse austerity' and 'Levy fears'",
+      "translatedTitle": null,
+      "description": "Details of Andy Burnham's forthcoming 10-year plan and worries around potential methods of funding the BBC lead Sunday's papers.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T02:14:33Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34f0/live/2ca708a0-f68a-11f1-a11e-7d1d67700488.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f348830017a6ffd2fd7b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.87224
+    },
+    {
+      "id": "96764a278131b92b24065fc1",
+      "title": "Australia v New Zealand: first men’s Test, day five – live",
+      "translatedTitle": null,
+      "description": "Updates from the opening match of the series at Optus Stadium Get our cricket newsletter The Spin | Get in touch with an email Dean Kinsella is on the email. “Good morning from the west of Ireland. I’ve been loving this Test match. It’s brought me back to the cricket I first fell in love with 50 years ago. Realistically, a draw is by far the most likely result. And no harm in that. Its a four-Test series and that’s half the beauty of it. We’ve become too accustomed to life in 15-second snatches,",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
+      "canonicalUrl": "https://theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -103,23 +494,113 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-13T00:04:40Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=140&quality=85&auto=format&fit=max&s=be4bb0d9bbb90620ff04a31dc5177235",
+      "publishedAt": "2026-12-13T04:09:25Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f6f864f662d714336d1f0b8a6bc5c74735b51a0e/545_0_4623_3699/master/4623.jpg?width=140&quality=85&auto=format&fit=max&s=5d141b94b3c1eb9dd1b6c7e9527c2e2d",
       "imageAlt": null,
-      "category": "Culture",
+      "category": "Sports",
       "topics": [],
-      "retrievedAt": "2026-12-13T00:18:00Z",
+      "retrievedAt": "2026-12-13T04:18:03Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "a18ed78af4b47eb1b9f1",
+      "clusterId": "988d0b22ac5dcc33c82c",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.16298
+      "rankingScore": 5.82244
     },
     {
-      "id": "3a8b5b9f5df5be34152ec725",
+      "id": "3461bc8160d38f5b0601d69d",
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "translatedTitle": null,
+      "description": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm8x028v5l2yo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T01:30:35Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3647a25b5bfe88c7c004",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.79396
+    },
+    {
+      "id": "949436f5d48d185cba6ecc9c",
+      "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+      "translatedTitle": null,
+      "description": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.",
+      "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cj752gxznryxo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T00:28:39Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc59/live/52ebaab0-f67c-11f1-93d4-672fc7cf94f5.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "844d5ddbb4df4928fac1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68896
+    },
+    {
+      "id": "35b067f3d6f12ab681cfc1e6",
+      "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+      "translatedTitle": null,
+      "description": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6x29kex5ly4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T00:27:57Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ce5d99dfda2b4a518dea",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68781
+    },
+    {
+      "id": "56ec875e8b4854fb84eab95f",
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "translatedTitle": null,
       "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
@@ -138,7 +619,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-13T00:18:00Z",
+      "retrievedAt": "2026-12-13T04:18:03Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -146,7 +627,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.10058
+      "rankingScore": 5.66399
     },
     {
       "id": "9b1814fb4e0d355575cd98db",
@@ -168,7 +649,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-13T00:18:00Z",
+      "retrievedAt": "2026-12-13T04:18:03Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -176,7 +657,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.09491
+      "rankingScore": 5.65945
     },
     {
       "id": "bd80a71a05de7cfc6aba979b",
@@ -198,7 +679,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-13T00:18:00Z",
+      "retrievedAt": "2026-12-13T04:18:03Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -206,7 +687,37 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.08063
+      "rankingScore": 5.64802
+    },
+    {
+      "id": "08a8b56b2517c6247720c0d4",
+      "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
+      "translatedTitle": null,
+      "description": "The family of a Chinese immigrant who died after being attacked by teenagers on a New York City subway have arrived in the US.",
+      "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+      "canonicalUrl": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-13T00:59:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-newyork-china_7431793.jpg?20261213011349",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-13T04:18:03Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c96e56c814f1f5d66160",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.46966
     },
     {
       "id": "41ca00127ff411d4e607ecbf",
@@ -235,8 +746,8 @@
       "clusterId": "f97828070fcd7dd7b227",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.74268
+      "rankingScore": 5.30567,
+      "related": []
     },
     {
       "id": "25c462723500cbc957bd0da8",
@@ -265,8 +776,8 @@
       "clusterId": "ab90f5079bf775efdf7d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.73016
+      "rankingScore": 5.29565,
+      "related": []
     },
     {
       "id": "914e64edbb8d89ef7f430703",
@@ -295,8 +806,8 @@
       "clusterId": "a327f8cff06183ddf5bd",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71752
+      "rankingScore": 5.28552,
+      "related": []
     },
     {
       "id": "44056f0a50b27c072922e55d",
@@ -325,8 +836,8 @@
       "clusterId": "7a845109a0461da03d90",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71748
+      "rankingScore": 5.2855,
+      "related": []
     }
   ]
 }
