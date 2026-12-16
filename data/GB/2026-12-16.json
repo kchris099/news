@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T04:18:01Z",
-  "lastAttemptAt": "2026-12-16T04:18:01Z",
-  "lastSuccessfulUpdate": "2026-12-16T04:18:01Z",
-  "status": "current",
+  "generatedAt": "2026-12-16T08:18:14Z",
+  "lastAttemptAt": "2026-12-16T08:18:14Z",
+  "lastSuccessfulUpdate": "2026-12-16T08:18:14Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 33,
+  "articleCount": 45,
   "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-16T04:18:00Z",
-      "lastSuccessAt": "2026-12-16T04:18:01Z",
-      "articlesRetrieved": 33,
-      "responseTimeMs": 485,
+      "lastAttemptAt": "2026-12-16T08:18:13Z",
+      "lastSuccessAt": "2026-12-16T08:18:13Z",
+      "articlesRetrieved": 31,
+      "responseTimeMs": 300,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-16T04:18:00Z",
-      "lastSuccessAt": "2026-12-16T04:18:00Z",
-      "articlesRetrieved": 139,
-      "responseTimeMs": 337,
+      "lastAttemptAt": "2026-12-16T08:18:13Z",
+      "lastSuccessAt": "2026-12-16T08:18:13Z",
+      "articlesRetrieved": 140,
+      "responseTimeMs": 171,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,26 +38,56 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-16T04:18:00Z",
-      "lastSuccessAt": "2026-12-16T04:18:01Z",
+      "lastAttemptAt": "2026-12-16T08:18:13Z",
+      "lastSuccessAt": "2026-12-16T08:18:13Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 513,
+      "responseTimeMs": 372,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-16T04:18:00Z",
-      "lastSuccessAt": "2026-12-16T04:18:01Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 450,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-16T08:18:13Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
+    {
+      "id": "1271686706d88a14464683bb",
+      "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+      "translatedTitle": null,
+      "description": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that has maimed and likely killed Palestinian detainees. Yair Golan promised to review detention policy “as soon as possible” and act swiftly to tackle violations and hold abusers accountable. Continue readi",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T07:00:32Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ec0fd7735dc4224d79e2e63d257aa88ef2901472/658_0_3940_3152/master/3940.jpg?width=140&quality=85&auto=format&fit=max&s=91f5ce8bb26f1e9cf48dcd7e10d63fe7",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bbf356c02fc8d3a7dc76",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 10.08726
+    },
     {
       "id": "90a59f05c0efac395491d793",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -73,16 +103,16 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-16T02:34:59Z",
+      "publishedAt": "2026-12-16T05:53:15Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "3be01adf80da8a65399c",
+      "clusterId": "139c461fee59f3b97d5c",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
@@ -110,19 +140,19 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "3be01adf80da8a65399c",
+          "clusterId": "139c461fee59f3b97d5c",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
           "normalizedTitle": "ukraine russia war latest trump ends g20 by cosying up to putin and telling zelensky to quit"
         },
         {
-          "id": "40b655ff1059d0225fbe00bb",
-          "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+          "id": "0023d0b624d7be37e8ab876c",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
           "translatedTitle": null,
-          "description": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.",
-          "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss",
-          "canonicalUrl": "https://bbc.co.uk/news/articles/cmn80wx6p4x6o?at_campaign=rss&at_medium=RSS",
+          "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "canonicalUrl": "https://bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_campaign=rss&at_medium=RSS",
           "sourceName": "BBC News",
           "sourceDomain": "bbc.co.uk",
           "sourceCountry": "GB",
@@ -131,53 +161,53 @@
             "GB"
           ],
           "language": "en",
-          "publishedAt": "2026-12-16T02:02:13Z",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f81/live/268b4690-f8ef-11f1-8a7e-61ae51f7b93a.jpg",
+          "publishedAt": "2026-12-16T01:44:27Z",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-16T04:18:01Z",
+          "retrievedAt": "2026-12-16T08:18:13Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "3be01adf80da8a65399c",
+          "clusterId": "139c461fee59f3b97d5c",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.2,
-          "normalizedTitle": "divisions over ukraine overshadow trump s g20 summit"
-        },
-        {
-          "id": "c566427878b3f93b8fa1daf7",
-          "title": "Trump releases G20 declaration running 3,000 words long... with no mention of war in Ukraine or Iran",
-          "translatedTitle": null,
-          "description": "The statement did not mention Ukraine or Iran despite the wars being repeatedly brought up throughout the G20 summit",
-          "url": "https://www.independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
-          "canonicalUrl": "https://independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-16T00:18:58Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/15/23/2026-12-15T232412Z_233088347_RC2F8PA0RSQV_RTRMADP_3_G20-SUMMIT.JPG?width=1200&auto=webp&trim=2%2C0%2C2%2C0",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-16T04:18:01Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "3be01adf80da8a65399c",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "trump releases g20 declaration running 3 000 words long with no mention of war in ukraine or iran"
+          "normalizedTitle": "g20 exposes rifts between trump and allies on russia"
         }
       ],
-      "rankingScore": 9.0098
+      "rankingScore": 8.58361
+    },
+    {
+      "id": "863667375e2caeb7207c4d00",
+      "title": "Vladimir Putin might be the only person left who believes Russia is winning | Rafael Behr",
+      "translatedTitle": null,
+      "description": "The Ukraine war will end when economic and political reality force the Kremlin to stop pretending that the president’s methods are working Vladimir Putin is a bore. He is worse things, too – a tyrant, a crook, a cold-blooded killer. But those aren’t traits the president broadcasts to a domestic audience. His pompous lectures on the history of civilisation and Russia’s special place in it get primetime airing on multiple channels. According to official ratings, 15.4 million people tuned in to a l",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/vladimir-putin-russia-winning-ukraine-war-reality-kremlin",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/16/vladimir-putin-russia-winning-ukraine-war-reality-kremlin",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T06:00:31Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6adb90b81a725a28d6a87cf2d03fec42cae07b04/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0c6420abb46e3f2dde113563245266c5",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8d8b5ac546475ef3fa13",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.2766
     },
     {
       "id": "319a0c2f6392894b4f10465f",
@@ -206,8 +236,8 @@
       "clusterId": "a109c78a15b5616a4152",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.1621
+      "rankingScore": 7.78078,
+      "related": []
     },
     {
       "id": "74e1c31aa8f971488eb7e73d",
@@ -236,38 +266,8 @@
       "clusterId": "4f345296df615a0913db",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.14648
-    },
-    {
-      "id": "225673d793a0d60c13988ebd",
-      "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
-      "translatedTitle": null,
-      "description": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region. Continue reading",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
-      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-16T00:15:35Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/3ef81ea408107d0bf6d6e44bee8d59c78ca9238f/383_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=0553b02bbf422d5f66ad49f2644edbaa",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-16T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5249235d55a5d492d182",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.09764
+      "rankingScore": 7.69623,
+      "related": []
     },
     {
       "id": "66a2f3103ea5a5916c726a43",
@@ -296,8 +296,398 @@
       "clusterId": "6abcff2383f86e0fd67e",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 7.68648,
+      "related": []
+    },
+    {
+      "id": "225673d793a0d60c13988ebd",
+      "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+      "translatedTitle": null,
+      "description": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region. Continue reading",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T00:15:35Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3ef81ea408107d0bf6d6e44bee8d59c78ca9238f/383_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=0553b02bbf422d5f66ad49f2644edbaa",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T04:18:00Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5249235d55a5d492d182",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.65713,
+      "related": []
+    },
+    {
+      "id": "71b44d92eccdbe3eeff9f688",
+      "title": "Tesco plans grocery deliveries by drone",
+      "translatedTitle": null,
+      "description": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw143dyg47m4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T07:44:32Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f418874813edd764b2cf",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 8.04431
+      "rankingScore": 7.39239
+    },
+    {
+      "id": "ce11336d4822ba77b4bfab34",
+      "title": "Single-digit temperatures to return as wind and rain sweep across UK",
+      "translatedTitle": null,
+      "description": "Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.",
+      "url": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T07:18:59Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea3a/live/82954a00-f875-11f1-8602-43a0ec90194e.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f26d1b0cf85a35b94907",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.34254
+    },
+    {
+      "id": "9fab4dd76ee46efb22251da4",
+      "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
+      "translatedTitle": null,
+      "description": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab, wipes a tear from her eye. We are at her flat in the Egyptian capital, Cairo, drinking Sudanese coffee. The rising clouds of bakhūr incense remind her of home, she tells me, as she goes on to explain why she had no choice but to leave Sudan. At the beginning of Sudan’s brutal civil war in April 2023, Fatim",
+      "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
+      "canonicalUrl": "https://theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T08:00:33Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/638dcf53516ebe08a68f239cd93ea7a44d8e4be9/288_0_1538_1231/master/1538.jpg?width=140&quality=85&auto=format&fit=max&s=6d1bb1155708937eb406e6d72d7085aa",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "45d76ffc7601cd7f4be3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.15425
+    },
+    {
+      "id": "c86caaa2e2290c44f249c5ac",
+      "title": "UK inflation holds steady at 3.6% despite pressure from fuel and energy prices",
+      "translatedTitle": null,
+      "description": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Business live – latest updates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with 3.6% in October, and was below the expectations of City economists who had forecast a rise to 3.7%. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T07:58:52Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ea5332e3e991ceb9035c58396b722bdda77ff23d/372_0_3044_2435/master/3044.jpg?width=140&quality=85&auto=format&fit=max&s=3fff82dbe661f0da7face828ee2944e1",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2c4430a9060ec497d2e1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.15088
+    },
+    {
+      "id": "51bf04d06e2d8a13cee38283",
+      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
+      "translatedTitle": null,
+      "description": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed it was the right path for Britain to forge closer ties with the EU – and that his 10-year plan would set out new options for a deeper relationship. Bu",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+      "canonicalUrl": "https://theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T07:12:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=140&quality=85&auto=format&fit=max&s=21f0defffa756345b159c9e6b549bc33",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "405d1383bb183087648c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.06058
+    },
+    {
+      "id": "bc193c9133544241ed600621",
+      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+      "translatedTitle": null,
+      "description": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with severe disruptions to food supply, as climate breakdown and cyber-attacks pose serious and growing risks to food security. This year has seen much of Europe endure record-breaking heatwaves and devastating drought, both of which contributed to the UK suffering its worst harvest since records began. Continue re",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T07:00:31Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=140&quality=85&auto=format&fit=max&s=18a8845e9288a590dbf588dbfdea1861",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7b61db9b125f39d03c43",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.03723
+    },
+    {
+      "id": "3e54570ea54f31260eaba33e",
+      "title": "Share of pigs slaughtered using ‘cruel’ CO2 method nearly doubles since 2013",
+      "translatedTitle": null,
+      "description": "Calls for ban as figures show carbon dioxide was used in 93% of cases in England and Wales, despite method being discredited decades ago The proportion of pigs subjected to a controversial slaughter method has risen to 93% in England and Wales, despite three decades of scientific warnings about the animal suffering involved. New figures from the Food Standards Agency (FSA) reveal that the use of carbon dioxide to stun pigs before slaughter increased from 90% in 2024 and from just over 50% in 201",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T06:00:32Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/7d9299f716d112f7c682c7c09b5cb1c89c3af3d8/0_0_3267_2615/master/3267.jpg?width=140&quality=85&auto=format&fit=max&s=04a8a69ef9e742aaf90d1fb0d2291faf",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ddca1c99a54cbba930dd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.92663
+    },
+    {
+      "id": "ef5ab2deb59cf4a7c7a9e992",
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "translatedTitle": null,
+      "description": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian a",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T05:00:30Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "16082c3e9225e9237d4b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.82191
+    },
+    {
+      "id": "c96c00ea3834c83dc8a91554",
+      "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+      "translatedTitle": null,
+      "description": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts. Increasing prevalence of plastics, forever chemicals, air pollution, unhealthy lifestyles and even the use of smartphones have all been to",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T05:00:29Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f08deb428ff1f83f904a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.82189
+    },
+    {
+      "id": "087af110508afbf9fd49f649",
+      "title": "Why CNews, France’s answer to Fox, should have its licence revoked | Rokhaya Diallo",
+      "translatedTitle": null,
+      "description": "Outrage over a gun rampage shows why regulators must act. As presidential elections loom, there is too much at stake The life of Pengo Bossio Wangi, a young French martial artist, was violently cut short on 23 October when a gunman conducted a racially motivated drive-by shooting in the town of Trappes. Others were seriously injured during the rampage, including a 12-year-old girl who was shot eight times. The national counter-terrorism prosecutor said its investigators identified 30 victims in",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/france-cnews-licence-revoked-regulators-presidential-elections",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/16/france-cnews-licence-revoked-regulators-presidential-elections",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T05:00:28Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/cf0fa9759c2a8efa104a59cb2f0434b7621be0f6/1366_846_5291_4233/master/5291.jpg?width=140&quality=85&auto=format&fit=max&s=614dbe17d3c725fae2243fe35cdba857",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f93d89e7d9eec9a80a0f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.82186
+    },
+    {
+      "id": "a8242729c9bdc1302d64f8aa",
+      "title": "Take care popping champagne this Christmas, doctors warn",
+      "translatedTitle": null,
+      "description": "Looking to ring in Christmas and the new year with a bottle of champagne? Doctors have issued a warning to those dangerously popping the bubbly.",
+      "url": "https://news.sky.com/story/champagne-corks-can-cause-serious-eye-damage-doctors-warn-ahead-of-christmas-13624289",
+      "canonicalUrl": "https://news.sky.com/story/champagne-corks-can-cause-serious-eye-damage-doctors-warn-ahead-of-christmas-13624289",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T04:33:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-istock-champagne-bottle_7434216.jpg?20261216045314",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "35c5f853ad796a8436fc",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.77586
+    },
+    {
+      "id": "6c5f3cb1ee2e0c54d29ebebd",
+      "title": "'No contingency plan' for UK's 'alarmingly exposed' food supply, MPs warn",
+      "translatedTitle": null,
+      "description": "The UK's \"alarmingly exposed\" food system has \"no contingency plan\" for severe disruption from extreme weather and cyber attacks, a group of MPs have warned.",
+      "url": "https://news.sky.com/story/uks-alarmingly-exposed-food-supply-at-risk-from-extreme-weather-and-cyber-attacks-mps-warn-13624286",
+      "canonicalUrl": "https://news.sky.com/story/uks-alarmingly-exposed-food-supply-at-risk-from-extreme-weather-and-cyber-attacks-mps-warn-13624286",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T04:02:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-food-supermarket-supply_7434208.jpg?20261216043130",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3826edeb19cfddc6893f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.72532
     },
     {
       "id": "0813070bbc4f8cf3d1184299",
@@ -319,7 +709,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -358,7 +748,7 @@
           "normalizedTitle": "immigration officer charged with murder over alex pretti killing during trump s minnesota deportation surge"
         }
       ],
-      "rankingScore": 7.05375
+      "rankingScore": 6.70601
     },
     {
       "id": "7765c0cf510cb28fe177dad2",
@@ -380,7 +770,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -388,7 +778,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.03418
+      "rankingScore": 6.68037
     },
     {
       "id": "2d218aaf941e6d8ff316f0f1",
@@ -410,7 +800,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -418,37 +808,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.03126
-    },
-    {
-      "id": "71b44d92eccdbe3eeff9f688",
-      "title": "Tesco plans grocery deliveries by drone",
-      "translatedTitle": null,
-      "description": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cw143dyg47m4o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-16T00:16:03Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f418874813edd764b2cf",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.0184
+      "rankingScore": 6.67803
     },
     {
       "id": "e00faefc0411d18ea2eb428f",
@@ -477,38 +837,8 @@
       "clusterId": "cb1361abeba4eccbd492",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.92592
-    },
-    {
-      "id": "22fbf70f2ce69d86050d4887",
-      "title": "Nvidia boss admits having more affairs - as shares fall further",
-      "translatedTitle": null,
-      "description": "Nvidia's CEO admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week.",
-      "url": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-      "canonicalUrl": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-16T01:44:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "c417a8d3aefb6077107c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.89759
+      "rankingScore": 6.52191,
+      "related": []
     },
     {
       "id": "04355318d8a0004eb33a3d0b",
@@ -537,8 +867,8 @@
       "clusterId": "821f192bfef2a34519b6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.80432
+      "rankingScore": 6.42456,
+      "related": []
     },
     {
       "id": "ecb6be3b8501570f5c48aae5",
@@ -567,8 +897,8 @@
       "clusterId": "6257830619a7f11cbae8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.77869
+      "rankingScore": 6.40404,
+      "related": []
     },
     {
       "id": "41357c7c373969b4b9f00b13",
@@ -597,8 +927,8 @@
       "clusterId": "1ee3736073a76fcc4a24",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.70442
+      "rankingScore": 6.34457,
+      "related": []
     },
     {
       "id": "d8cd0792a2c1d566b4b5e958",
@@ -627,8 +957,38 @@
       "clusterId": "5ab6fb43e2036bebbda8",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.31549,
+      "related": []
+    },
+    {
+      "id": "c566427878b3f93b8fa1daf7",
+      "title": "Trump releases G20 declaration running 3,000 words long... with no mention of war in Ukraine or Iran",
+      "translatedTitle": null,
+      "description": "The statement did not mention Ukraine or Iran despite the wars being repeatedly brought up throughout the G20 summit",
+      "url": "https://www.independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
+      "canonicalUrl": "https://independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T00:18:58Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/15/23/2026-12-15T232412Z_233088347_RC2F8PA0RSQV_RTRMADP_3_G20-SUMMIT.JPG?width=1200&auto=webp&trim=2%2C0%2C2%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T04:18:01Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "56d4f5899d299aa27f55",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.66809
+      "rankingScore": 6.31154
     },
     {
       "id": "e6f05d18f4f6042ca1e23634",
@@ -657,188 +1017,158 @@
       "clusterId": "6e49f5d96a9ac48daa48",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.63441
+      "rankingScore": 6.28853,
+      "related": []
     },
     {
-      "id": "7af5f6d6f19cd16fa34395eb",
-      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "id": "002fbebf0ab8635e1e171d58",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
       "translatedTitle": null,
-      "description": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions of",
-      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c804w0xqr0dqo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-16T01:50:29Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=40c565b47417b1992937af10f1b0cb46",
-      "imageAlt": null,
-      "category": "Technology",
-      "topics": [],
-      "retrievedAt": "2026-12-16T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "9c76db9d3ff7829711e1",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.90907
-    },
-    {
-      "id": "bd570557163b428a59b6ad60",
-      "title": "Japan's imports soar as energy costs rise, resulting in a bigger trade deficit",
-      "translatedTitle": null,
-      "description": "Japan has recorded the eighth straight month of trade deficits, logging a 1.22 trillion yen, or $7.5 billion, trade deficit in November as the soaring costs of energy imports continue to outpace exports",
-      "url": "https://www.independent.co.uk/news/japan-tokyo-sweden-new-zealand-oman-b3103489.html",
-      "canonicalUrl": "https://independent.co.uk/news/japan-tokyo-sweden-new-zealand-oman-b3103489.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-16T04:07:31Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/16/04/Japan_Trade_28928.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Business",
-      "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "abfa9134af500458a187",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.72869
-    },
-    {
-      "id": "790dea50c27f00e0130ff6c2",
-      "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-      "translatedTitle": null,
-      "description": "Pike River mine blast killed 29 miners and contractors",
-      "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-16T04:07:13Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/16/02/New_Zealand_Mine_Explosion_225_9.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-16T07:42:40Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "009702f4b8e6708ec727",
+      "clusterId": "1a2270d0657a2e1e5733",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.72809
+      "rankingScore": 6.03871
     },
     {
-      "id": "03d7c688e2d4e40e5ee3a277",
-      "title": "‘A long time coming’: 29 manslaughter charges laid 16 years after New Zealand Pike River mine disaster",
+      "id": "6d6837ac00c37a97315f1675",
+      "title": "'I suffered a lot' - Khelif wins on boxing return",
       "translatedTitle": null,
-      "description": "Defendant with interim name suppression was arrested overseas and will be extradited to New Zealand, police say New Zealand police have laid 29 manslaughter charges against an individual over the Pike River mine disaster, one of the country’s worst mining tragedies, after a complex, eight-year investigation. The blast that killed 29 workers in November 2010 was New Zealand’s worst mining tragedy in 100 years and resonated around the world: among the men who died were 24 New Zealanders, two Austr",
-      "url": "https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-16T03:14:35Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/8e9183a4f8e644c1a0c728340ec3b0259871a5a1/303_0_2039_1632/master/2039.jpg?width=140&quality=85&auto=format&fit=max&s=82c65e46fb69a951f1807adf96ef91f3",
+      "publishedAt": "2026-12-16T07:29:09Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:00Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5f363365e3212beea1dd",
+      "clusterId": "c2d7eedadb56219e38bf",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.71449
+      "rankingScore": 6.01223
     },
     {
-      "id": "5cb81079e8684857db2bc22d",
-      "title": "ICE facility opens in Louisiana for families and children facing deportation",
+      "id": "983223763fbbe0e33c65a674",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
       "translatedTitle": null,
-      "description": "U.S. Immigration and Customs Enforcement says a Louisiana holding facility for migrant families and unaccompanied children has begun receiving people slated for deportation",
-      "url": "https://www.independent.co.uk/news/louisiana-new-orleans-trump-office-of-refugee-resettlement-department-of-health-and-human-services-b3103485.html",
-      "canonicalUrl": "https://independent.co.uk/news/louisiana-new-orleans-trump-office-of-refugee-resettlement-department-of-health-and-human-services-b3103485.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-16T03:13:49Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/16/03/Immigration_Children_923_6.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-16T07:28:27Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5c04e9019c1dff3bf5ca",
+      "clusterId": "e0c8c13589b7c163f359",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.62301
+      "rankingScore": 6.01087
     },
     {
-      "id": "c81f7ea8bb138f62ba6dbe67",
-      "title": "Rubio gets surly when Trump hands him the mic at G20: ‘Just because you reported it doesn’t mean it’s true’",
+      "id": "fc27d26b392e878348236cef",
+      "title": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
       "translatedTitle": null,
-      "description": "Secretary of State lashes into reporter over allegations that US officials are strong-arming Cuba’s government",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-rubio-g20-press-conference-cuba-b3103460.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-rubio-g20-press-conference-cuba-b3103460.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
+      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-16T02:48:20Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/15/23/2309443787..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-16T06:44:15Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-16T04:18:01Z",
+      "retrievedAt": "2026-12-16T08:18:13Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "1e3c985634b6d4e020bf",
+      "clusterId": "741bca9011f545b19453",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.57467
+      "rankingScore": 5.92663
+    },
+    {
+      "id": "22fbf70f2ce69d86050d4887",
+      "title": "Nvidia boss admits having more affairs - as shares fall further",
+      "translatedTitle": null,
+      "description": "Nvidia's chief executive has reportedly admitted to having multiple affairs with foreign nationals.",
+      "url": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
+      "canonicalUrl": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T01:44:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang-nvidia_7434247.jpg?20261216070556",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c417a8d3aefb6077107c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 5.16717,
+      "related": []
     },
     {
       "id": "7dc3a814f4de797f8e590fac",
@@ -867,8 +1197,8 @@
       "clusterId": "c584c7a2fafcc40a7c08",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.5477
+      "rankingScore": 5.14931,
+      "related": []
     },
     {
       "id": "f17f859aa96d7c3722a4c885",
@@ -897,8 +1227,38 @@
       "clusterId": "25c61f3ec9a5531cea4a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.53869
+      "rankingScore": 5.1421,
+      "related": []
+    },
+    {
+      "id": "e8dd192db086c5fe3dd4eae4",
+      "title": "Japan’s bears are seen as ‘gifts’ from the gods. And as numbers soar, chefs are putting them on the menu",
+      "translatedTitle": null,
+      "description": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stew As the sunlight pokes through the towering beech trees, Eigo Mori and Haruki Nagai pause in front of a tiny shrine, bow their heads and clasp their hands in silent prayer, before taking gulps of cool water from a stream. They are in the Shirakami-Sanchi forest, in the north of Japan’s main island of Honshu. The licensed hunters are armed with rifles as a p",
+      "url": "https://www.theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-16T00:18:40Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3f57ab3ea08d51dfb956d921984e8fd2361fda7f/341_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=57a2e07f29c81412bd3b8ddd990f05a1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-16T08:18:13Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3f06a4b271a730b64d22",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 5.05115,
+      "related": []
     },
     {
       "id": "a584386288cd4524e3ccf0bd",
@@ -927,38 +1287,8 @@
       "clusterId": "d8edf10e206838fb812d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40946
-    },
-    {
-      "id": "e8dd192db086c5fe3dd4eae4",
-      "title": "Japan’s bears are seen as ‘gifts’ from the gods. And as numbers soar, chefs are putting them on the menu",
-      "translatedTitle": null,
-      "description": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stew As the sunlight pokes through the towering beech trees, Eigo Mori and Haruki Nagai pause in front of a tiny shrine, bow their heads and clasp their hands in silent prayer, before taking gulps of cool water from a stream. They are in the Shirakami-Sanchi forest, in the north of Japan’s main island of Honshu. The licensed hunters are armed with rifles as a p",
-      "url": "https://www.theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-16T00:18:40Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/3f57ab3ea08d51dfb956d921984e8fd2361fda7f/341_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=57a2e07f29c81412bd3b8ddd990f05a1",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-16T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "3f06a4b271a730b64d22",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40267
+      "rankingScore": 5.03864,
+      "related": []
     },
     {
       "id": "2bbfb12d5e088ced3afc1722",
@@ -987,8 +1317,8 @@
       "clusterId": "00314c3774938c2fffd8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40112
+      "rankingScore": 5.03197,
+      "related": []
     },
     {
       "id": "8f0d52cd994e3d2feb54984e",
@@ -1017,8 +1347,8 @@
       "clusterId": "12a00e9241f3ca59d1b1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.37751
+      "rankingScore": 5.01306,
+      "related": []
     },
     {
       "id": "db1ba717eb54081b922ebb70",
@@ -1047,8 +1377,8 @@
       "clusterId": "e4b13f3b331bae5184f5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.34894
+      "rankingScore": 4.99019,
+      "related": []
     },
     {
       "id": "f5b367478389bcb32b4e084d",
@@ -1077,8 +1407,8 @@
       "clusterId": "fbe06cd18457d14cb5a9",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.32673
+      "rankingScore": 4.97241,
+      "related": []
     },
     {
       "id": "fe7bcd17f4c4ab1ec5c8d164",
@@ -1107,8 +1437,8 @@
       "clusterId": "b9ef2a8bcf803d507c25",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.28407
+      "rankingScore": 4.93825,
+      "related": []
     },
     {
       "id": "99738b231b2a4724fd7f855e",
@@ -1137,8 +1467,8 @@
       "clusterId": "44be5cc598b31a29e3ba",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.28407
+      "rankingScore": 4.93825,
+      "related": []
     },
     {
       "id": "fee9269116923034554aae25",
@@ -1167,8 +1497,8 @@
       "clusterId": "28634129ad44dd7b880f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.28407
+      "rankingScore": 4.93825,
+      "related": []
     }
   ]
 }
