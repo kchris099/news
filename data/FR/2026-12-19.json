@@ -4,22 +4,22 @@
   "countryName": "France",
   "timeZone": "Europe/Paris",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:18:40Z",
-  "lastAttemptAt": "2026-12-19T00:18:40Z",
-  "lastSuccessfulUpdate": "2026-12-19T00:18:40Z",
-  "status": "current",
+  "generatedAt": "2026-12-19T04:18:44Z",
+  "lastAttemptAt": "2026-12-19T04:18:44Z",
+  "lastSuccessfulUpdate": "2026-12-19T04:18:44Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 6,
-  "publisherCount": 3,
+  "articleCount": 14,
+  "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "france24-en",
       "sourceName": "France 24",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T00:18:39Z",
-      "lastSuccessAt": "2026-12-19T00:18:39Z",
+      "lastAttemptAt": "2026-12-19T04:18:44Z",
+      "lastSuccessAt": "2026-12-19T04:18:44Z",
       "articlesRetrieved": 24,
-      "responseTimeMs": 296,
+      "responseTimeMs": 283,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,37 +27,217 @@
       "sourceId": "lemonde-une",
       "sourceName": "Le Monde",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T00:18:39Z",
-      "lastSuccessAt": "2026-12-19T00:18:39Z",
+      "lastAttemptAt": "2026-12-19T04:18:44Z",
+      "lastSuccessAt": "2026-12-19T04:18:44Z",
       "articlesRetrieved": 16,
-      "responseTimeMs": 350,
+      "responseTimeMs": 341,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "franceinfo-top",
       "sourceName": "Franceinfo",
-      "status": "success",
-      "lastAttemptAt": "2026-12-19T00:18:39Z",
-      "lastSuccessAt": "2026-12-19T00:18:39Z",
-      "articlesRetrieved": 25,
-      "responseTimeMs": 540,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-19T04:18:44Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '403 Forbidden' for url 'https://www.franceinfo.fr/titres.rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "sourceId": "le-figaro-top",
       "sourceName": "Le Figaro",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T00:18:39Z",
-      "lastSuccessAt": "2026-12-19T00:18:40Z",
+      "lastAttemptAt": "2026-12-19T04:18:44Z",
+      "lastSuccessAt": "2026-12-19T04:18:44Z",
       "articlesRetrieved": 19,
-      "responseTimeMs": 1012,
+      "responseTimeMs": 456,
       "errorType": null,
       "errorMessage": null
     }
   ],
   "articles": [
+    {
+      "id": "f2637a450f628b06100bc4f9",
+      "title": "Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël",
+      "translatedTitle": null,
+      "description": "Selon le New York Times, ces ventes incluent plusieurs dizaines de milliers de bombes et des missiles pour l’armée israélienne.",
+      "url": "https://www.lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
+      "canonicalUrl": "https://lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T03:25:17Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2065_crop/2026/12/19/c7056dcf2239ed801223c94917aecbd02f31f872bb6c4abd131a4e0b96096f02.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "aff0947f0b1636b04eba",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.34374
+    },
+    {
+      "id": "d290035255b38155d43e5e46",
+      "title": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+      "translatedTitle": null,
+      "description": "Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir. L’Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant les fêtes de fin d’année, une première depuis 2024.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+      "canonicalUrl": "https://lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T04:00:20Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/17/429/0/8000/4000/644/322/60/0/8c9aa1d_upload-1-ehelqmidakbc-jmug261216079.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6f5e486bc1757d48d4ab",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.98281
+    },
+    {
+      "id": "1050633a3d6ce70a00b7812d",
+      "title": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
+      "translatedTitle": null,
+      "description": "L’administration de Donald Trump, qui cible régulièrement les Somaliens vivant sur le sol américain, accuse notamment les réfugiés de ce pays d’avoir « recours de manière disproportionnée aux prestations sociales fédérales », selon un communiqué du département d’Etat.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+      "canonicalUrl": "https://lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T02:40:37Z",
+      "imageUrl": "https://img.lemde.fr/2026/01/13/458/0/5500/2750/644/322/60/0/3eca6b8_ftp-1-oi8ucaizhzqm-2026-01-13t160918z-1565852241-rc2ncia1rez7-rtrmadp-3-usa-trump-migration-somalia.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3ec1d8f393e54cf4a543",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.82892
+    },
+    {
+      "id": "37388687b1ddaa1a2fd0eb1f",
+      "title": "Des intempéries meurtrières font au moins 30 morts et 23 disparus en Équateur et au Pérou",
+      "translatedTitle": null,
+      "description": "Au moins 23 personnes sont toujours portées disparues dans les deux pays sud-américains, où les secours poursuivent leurs recherches.",
+      "url": "https://www.lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+      "canonicalUrl": "https://lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T03:38:40Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/19/d7560cc0664ada495fe627f11dab876639c59111c8dbfd38703b99304c2767c4.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b110cf574de1b13dc7d6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.66985
+    },
+    {
+      "id": "cfe08d825b301e028617088d",
+      "title": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+      "translatedTitle": null,
+      "description": "La capture du président vénézuélien et de son épouse par des militaires américains, le 3 janvier, dans la capitale du pays, avait permis à ce gradé de l’armée de terre de réaliser des gains considérables sur la plateforme de prédictions Polymarket.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+      "canonicalUrl": "https://lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T00:57:12Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/15/583/0/3500/1750/644/322/60/0/707b7ce_ftp-1-6b5fqn6hysod-2026-12-15t172302z-1796687972-rc2fukas0krg-rtrmadp-3-usa-venezuela-gambling.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "30c2d3df44644ec9caa4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.64547
+    },
+    {
+      "id": "bb8c4ef8c16b55d733973a75",
+      "title": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
+      "translatedTitle": null,
+      "description": "Les joueuses françaises ont su livrer un combat de chaque instant, vendredi soir, en Pologne, pour venir à bout (33-32) des championnes en titre, au terme d’un match époustouflant.",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
+      "canonicalUrl": "https://lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T00:47:14Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/18/435/0/5225/2612/644/322/60/0/2d1df04_ftp-1-2dqymn8orzcb-afp-e2ym6zj.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "33a5d634a3d89164f61b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.62871
+    },
     {
       "id": "28d7f21c63b6b60d4dffdced",
       "title": "Un homme condamné à perpétuité pour les viols et le meurtre de Vanesa, 14 ans, en 2022 dans le Lot-et-Garonne",
@@ -85,8 +265,8 @@
       "clusterId": "f967b6e30347b7457bc9",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.34507
+      "rankingScore": 5.56154,
+      "related": []
     },
     {
       "id": "55ad8becaf9a7115644fc354",
@@ -108,15 +288,75 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T00:18:39Z",
+      "retrievedAt": "2026-12-19T04:18:44Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "b15ed34cb39bb43bc5ce",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 5.53363,
+      "related": []
+    },
+    {
+      "id": "7af68b8a7a8ef2dbbce724c3",
+      "title": "Pyrénées-Atlantiques : un séisme de magnitude 4,0 enregistré près de Pau",
+      "translatedTitle": null,
+      "description": "La secousse a été enregistrée vendredi à 23h56 sur la commune d’Artix, dans une zone régulièrement sujette à des séismes.",
+      "url": "https://www.lefigaro.fr/actualite-france/pyrenees-atlantiques-un-seisme-de-magnitude-4-0-enregistre-pres-de-pau-20261219",
+      "canonicalUrl": "https://lefigaro.fr/actualite-france/pyrenees-atlantiques-un-seisme-de-magnitude-4-0-enregistre-pres-de-pau-20261219",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-19T02:18:45Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/19/aa0a5589cabefad41e00c5ddd6a5e382da1531356ee5f48d7f9bf89aacefd22f.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e659289394f6b1cdc290",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.96021
+      "rankingScore": 5.51865
+    },
+    {
+      "id": "8679da1b1b71dcc0657a1766",
+      "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+      "translatedTitle": null,
+      "description": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, discussing how the Lords will be safeguarded. The Conservatives say the proposal is an ill thought deliberate distration from the real problems facing the UK. France 24's Gavin Lee speaks with Don Foster, Baron Foster of Bath.",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+      "canonicalUrl": "https://france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+      "sourceName": "France 24",
+      "sourceDomain": "france24.com",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-18T23:00:36Z",
+      "imageUrl": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T04:18:44Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d40d52cddbdffef3ac39",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.36866
     },
     {
       "id": "105e6b087d63c18561807df0",
@@ -145,8 +385,8 @@
       "clusterId": "03c3a85edbfddf117f1f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.70698
+      "rankingScore": 5.205,
+      "related": []
     },
     {
       "id": "759d1d360a7daeabd8f780d2",
@@ -175,8 +415,8 @@
       "clusterId": "e0cde020fc759a5f12eb",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.69474
+      "rankingScore": 5.19519,
+      "related": []
     },
     {
       "id": "23ba846d5e5f5c461966001f",
@@ -205,8 +445,8 @@
       "clusterId": "1817e1fed1fd93681d0f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.59974
+      "rankingScore": 5.19119,
+      "related": []
     },
     {
       "id": "c1250de6ec2d7df2fbad59a1",
@@ -228,15 +468,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T00:18:40Z",
+      "retrievedAt": "2026-12-19T04:18:44Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "e5fad31d648849b4745b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.59882
+      "rankingScore": 5.19045,
+      "related": []
     }
   ]
 }
