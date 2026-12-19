@@ -4,10 +4,10 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T16:18:23Z",
-  "lastAttemptAt": "2026-12-19T16:18:23Z",
-  "lastSuccessfulUpdate": "2026-12-19T16:18:23Z",
-  "status": "current",
+  "generatedAt": "2026-12-19T20:18:38Z",
+  "lastAttemptAt": "2026-12-19T20:18:38Z",
+  "lastSuccessfulUpdate": "2026-12-19T20:18:38Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,10 +16,10 @@
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:22Z",
-      "lastSuccessAt": "2026-12-19T16:18:22Z",
-      "articlesRetrieved": 27,
-      "responseTimeMs": 401,
+      "lastAttemptAt": "2026-12-19T20:18:37Z",
+      "lastSuccessAt": "2026-12-19T20:18:38Z",
+      "articlesRetrieved": 26,
+      "responseTimeMs": 315,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:22Z",
-      "lastSuccessAt": "2026-12-19T16:18:22Z",
+      "lastAttemptAt": "2026-12-19T20:18:37Z",
+      "lastSuccessAt": "2026-12-19T20:18:38Z",
       "articlesRetrieved": 143,
-      "responseTimeMs": 288,
+      "responseTimeMs": 200,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:22Z",
-      "lastSuccessAt": "2026-12-19T16:18:22Z",
+      "lastAttemptAt": "2026-12-19T20:18:37Z",
+      "lastSuccessAt": "2026-12-19T20:18:38Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 519,
+      "responseTimeMs": 176,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:22Z",
-      "lastSuccessAt": "2026-12-19T16:18:22Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 421,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-19T20:18:37Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
@@ -62,7 +62,7 @@
       "id": "ac92418116dc405869ef0a9c",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "translatedTitle": null,
-      "description": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
@@ -73,12 +73,12 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T15:05:05Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-19T17:22:40Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -118,7 +118,67 @@
           "rankingScore": 6.36972
         }
       ],
-      "rankingScore": 9.06545
+      "rankingScore": 8.87917
+    },
+    {
+      "id": "4eb2669d5858e345f693ed40",
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "translatedTitle": null,
+      "description": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Th",
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T18:33:08Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "79f30f80bb95f0900fda",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.33519
+    },
+    {
+      "id": "e27a4b870f5cbbdb90c48f45",
+      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "translatedTitle": null,
+      "description": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T15:44:06Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/15085fc100257b4c63137d4d2b65f4e835651bb7/442_0_4421_3537/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=cfe019f7308809dbb2f2a1f9cc76051e",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "63f1d0563a49f9aafadd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 8.04613,
+      "related": []
     },
     {
       "id": "a8505a74701bae48a828e5a9",
@@ -147,38 +207,8 @@
       "clusterId": "86c65cc6c5d1378e20c9",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.49322
-    },
-    {
-      "id": "e27a4b870f5cbbdb90c48f45",
-      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-      "translatedTitle": null,
-      "description": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T15:44:06Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/15085fc100257b4c63137d4d2b65f4e835651bb7/442_0_4421_3537/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=cfe019f7308809dbb2f2a1f9cc76051e",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "63f1d0563a49f9aafadd",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.47107
+      "rankingScore": 7.97386,
+      "related": []
     },
     {
       "id": "49e827272cb2bd083e0473b0",
@@ -207,8 +237,8 @@
       "clusterId": "6c80d9e75c81702f28a5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.31786
+      "rankingScore": 7.90553,
+      "related": []
     },
     {
       "id": "9c2ae49c51e93446be9ccfa6",
@@ -230,13 +260,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "48e454378e7a9f4e1b5f",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 7.83415,
       "related": [
         {
           "id": "2348befcdfb416002d4328a9",
@@ -288,7 +319,7 @@
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-19T16:18:22Z",
+          "retrievedAt": "2026-12-19T20:18:38Z",
           "dataSources": [
             "publisher-rss"
           ],
@@ -298,99 +329,7 @@
           "sourceQuality": 1.05,
           "normalizedTitle": "burnham welcomes king s comments on plans to abolish house of lords"
         }
-      ],
-      "rankingScore": 8.18138
-    },
-    {
-      "id": "08bed69bd07d6c503d7b2a60",
-      "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
-      "translatedTitle": null,
-      "description": "Trump’s most prominent Republican opponent leaves Congress in January after bruising fights over Pete Hegseth, among many others The Republican congressman Thomas Massie’s reputation as an iconoclast is so persistent that out of all 435 members of the US House of Representatives, his nickname is “Mr No”. During his 14 years in office, Massie was the sole no vote on bills to ban weapons that are undetectable by metal detectors, to sanction Iran and North Korea, and to denounce antisemitism. When",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
-      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T11:00:34Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/825f711056c9fea433755d65553f61be7e418ac6/67_0_4681_3744/master/4681.jpg?width=140&quality=85&auto=format&fit=max&s=635cc3567676d2b8d5dc58462ce7568a",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d291a53050c334e3cc65",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 7.97901,
-      "related": []
-    },
-    {
-      "id": "c44ca963ffebb64c02607449",
-      "title": "Emotional Root leads England in first Test against South Africa before Ackerman ton",
-      "translatedTitle": null,
-      "description": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T15:53:14Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "85e7f8be7acba869b443",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "c135ef024b36f9a35dc981ce",
-          "title": "Joe Root pays tribute to late grandfather as majestic century puts England in charge against South Africa",
-          "translatedTitle": null,
-          "description": "South Africa opener Marques Ackerman hit a century of his own but England remain on top in Johannesburg",
-          "url": "https://www.independent.co.uk/sport/cricket/joe-root-century-grandfather-don-england-vs-south-africa-b3105726.html",
-          "canonicalUrl": "https://independent.co.uk/sport/cricket/joe-root-century-grandfather-don-england-vs-south-africa-b3105726.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-19T16:07:26Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/19/16/2026-12-19T121406Z_1964393256_UP1EMCJ0XZHRC_RTRMADP_3_CRICKET-TEST-ZAF-ENG.JPG?width=1200&auto=webp&trim=9%2C0%2C9%2C0",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-19T16:18:22Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "85e7f8be7acba869b443",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "joe root pays tribute to late grandfather as majestic century puts england in charge against south africa"
-        }
-      ],
-      "rankingScore": 7.45917
+      ]
     },
     {
       "id": "b7457f6a788d370955474919",
@@ -419,8 +358,38 @@
       "clusterId": "632948bfdcdce922ab4a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.42379,
+      "rankingScore": 7.18973,
       "related": []
+    },
+    {
+      "id": "a7f646f16d7dfcd20bd45747",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "translatedTitle": null,
+      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm62p2r1109wo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T15:59:59Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bb15bda5a9e93d8eb692",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.99141
     },
     {
       "id": "f8cac18e2b9b695f44dcc2c8",
@@ -442,7 +411,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -450,7 +419,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.28554
+      "rankingScore": 6.88164
     },
     {
       "id": "556320ab91c470e31ecec6d3",
@@ -479,8 +448,8 @@
       "clusterId": "490d9755dad7977d7cef",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.03924
+      "rankingScore": 6.61267,
+      "related": []
     },
     {
       "id": "dd64423101e140aebb2fa492",
@@ -502,14 +471,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "8cb8a8d6a02483d7caf6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.02534,
+      "rankingScore": 5.82886,
       "related": [
         {
           "id": "889b571c8e51ce949cd354ec",
@@ -544,12 +513,12 @@
       ]
     },
     {
-      "id": "2939e0dcea93c2b4fe2c4bbd",
-      "title": "Girl, 9, and two women injured - including one critically - on carnival ride",
+      "id": "52584c02f04d202cec07e7df",
+      "title": "Hundreds arrested in French cost-of-living protests",
       "translatedTitle": null,
-      "description": "A nine-year-old girl and two women, including a 44-year-old who is in a life-threatening condition, were taken to hospital after being injured on a carnival ride.",
-      "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544",
-      "canonicalUrl": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544",
+      "description": "French police have arrested 662 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.",
+      "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+      "canonicalUrl": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
       "sourceName": "Sky News",
       "sourceDomain": "news.sky.com",
       "sourceCountry": "GB",
@@ -558,88 +527,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:18:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-glasgow-carnival_7437085.jpg?20261219075237",
+      "publishedAt": "2026-12-19T18:37:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5fd4f9189a451aa5e6c8",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.97377,
-      "related": []
-    },
-    {
-      "id": "9ebfa59b70e991941137f144",
-      "title": "Is Arsenal vs Man United on TV? Channel, kick-off time and how to watch Premier League clash",
-      "translatedTitle": null,
-      "description": "Everything you need to know ahead of the clash",
-      "url": "https://www.independent.co.uk/sport/football/arsenal-man-united-tv-channel-live-stream-premier-league-b3105624.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/arsenal-man-united-tv-channel-live-stream-premier-league-b3105624.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T08:25:45Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/17/12/2309754218..?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "86d635a4fb1c84a42a93",
+      "clusterId": "d745dd2992ac44b390a9",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.97012
+      "rankingScore": 5.64235
     },
     {
-      "id": "33444861627a46ec8a307767",
-      "title": "Cacace vs Ball: Start time, undercard and how to watch fight tonight",
+      "id": "41168cb756a92f34f9766752",
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
       "translatedTitle": null,
-      "description": "Belfast’s Anthony Cacace defends the WBA super-featherweight belt against Liverpool’s Nick Ball",
-      "url": "https://www.independent.co.uk/sport/boxing/cacace-ball-start-time-card-tv-ring-walks-b3105623.html",
-      "canonicalUrl": "https://independent.co.uk/sport/boxing/cacace-ball-start-time-card-tv-ring-walks-b3105623.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T08:24:45Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/18/12/2266539963..?width=1200&auto=webp&trim=27%2C0%2C58%2C39",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "082872f9111d8f0139ab",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.96881
-    },
-    {
-      "id": "39a566808539448ee27889af",
-      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
-      "translatedTitle": null,
-      "description": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy Burnham’s very own Rail Force One: the Avanti West Coast train between London and Manchester. And in June, in a move seemingly engineered to show how much he is one of us, he made his grand arrival down south, disembarking from the 10.54am serv",
-      "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-      "canonicalUrl": "https://theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+      "description": "Bournemouth’s wild fluctuations continue. Bookending an 11-game winning run, two winless sequences, the latest stretching to six matches. Dogged Coventry dug out their late leveller of António Silva’s header via Tatsuhiro Sakamoto, an unlikely candidate to nod in a corner even if the Japanese winger does has a habit of scoring important goals. Sakamoto’s goal continued another statistical anomaly for Bournemouth. This season, Alex Scott has yet to enjoy victory when starting a Premier League gam",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -648,28 +557,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b41160336ebc6d5209398457f9e0ea12",
+      "publishedAt": "2026-12-19T17:57:40Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4998d4eeb1f60e0455aa135e3bc82ccfbd7c8bac/399_0_4586_3669/master/4586.jpg?width=140&quality=85&auto=format&fit=max&s=a46a788a618f86da4107168c97e2ce86",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "dd3a42ef9bf125d58100",
+      "clusterId": "5fa2752c6bb7658e5d6a",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.95238
+      "rankingScore": 5.57073
     },
     {
-      "id": "ce9cb7fb47fc7f584acb7d02",
-      "title": "Our 26 favourite travel discoveries of 2026",
+      "id": "85a29dfb388074608e620b03",
+      "title": "Saracens go second after Daly and George dampen Gloucester’s fast start",
       "translatedTitle": null,
-      "description": "From the mountains of the Peloponnese to the valleys of Georgia, our writers share their most exciting finds of the year The Turquoise Coast – cove-nibbled with half-moon bays and sands as golden as baklava – gets busy. Mercifully, when I visited in October after the so-hot high season, I felt as if I had its most perfect town to myself. Continue reading...",
-      "url": "https://www.theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026",
-      "canonicalUrl": "https://theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026",
+      "description": "Gloucester 24-37 Saracens Will Knight’s two tries in vain for beaten hosts Gloucester may find themselves at the happier end of the table these days, but certain truths remain. One of them is that they cannot find a way to beat Saracens. The Cherry-and-Whites have not won against them in the Prem for more than four years. They did not look remotely like doing so on Saturday, bar an early lead very much offered up by Saracens, but taken well enough by the home team. Thereafter, Saracens took over",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/gloucester-saracens-prem-rugby-union-match-report",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/19/gloucester-saracens-prem-rugby-union-match-report",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -678,28 +587,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/96f8a5b6dbb435183cf5bb306e51b64aed0be0be/212_0_6010_4808/master/6010.jpg?width=140&quality=85&auto=format&fit=max&s=12cadf3178bd6fac6905ec8b30f5eabc",
+      "publishedAt": "2026-12-19T17:42:02Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b414161b342734050b11dc45e35b24315be894db/0_0_3624_2900/master/3624.jpg?width=140&quality=85&auto=format&fit=max&s=0ae2e7a86b27cf6159fac3ecee24e9a0",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "f3e1d41b0e173c74471a",
+      "clusterId": "1346b83d45d3b8f21d83",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.95236
+      "rankingScore": 5.54299
     },
     {
-      "id": "a6338aa81e17f235ae555b42",
-      "title": "The Guide #274: Cringe comedy, drum’n’bass revival and controversial fiction – our picks of 2026’s best culture",
+      "id": "0762dde4574253a5ab290a6b",
+      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
       "translatedTitle": null,
-      "description": "In this week’s newsletter: The annual romp through the finest offerings of the past 12 months is here – ‘tis the season of lists, after all … With 2026 down to its last flickering embers, it’s time for the Guide’s end-of-year review. Below, I’ve rounded up some of the culture that delighted me in 2026 (with my colleague Ella giving her top book picks, too). And next week – on Christmas Day, no less – I’ll share some of yours. Meanwhile, over on the Guardian website, list season is in full flow.",
-      "url": "https://www.theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
-      "canonicalUrl": "https://theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
+      "description": "Ramazani leveller seals 3-3 draw for Burnley Norwich win 3-1; Middlesbrough 1-0 Portsmouth Burnley twice came from behind to rescue a point at Turf Moor in a compelling 3-3 Championship draw with Stoke. Mark Robins’ side dominated the first half and led 2-0 at the break, but faced a stirring Burnley response in the second period as they initially cancelled out that two-goal lead. Bosun Lawal’s sensational strike from distance had looked set to secure all three points for Stoke and put them into",
+      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -708,28 +617,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/5b6d53554c150abf742e4a01cfd47a75d88aa129/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=755f19d2098b6783f34599f27371d472",
+      "publishedAt": "2026-12-19T17:37:07Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/13b0986ffe250ac9f97c89bac8d6b545dc0e2df9/749_249_3332_2665/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=4ebfac3c7d882225b6ae29be0bab094a",
       "imageAlt": null,
-      "category": "Culture",
+      "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "606c900edb63c28416aa",
+      "clusterId": "3de6b9e39168a6383630",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.95236
+      "rankingScore": 5.53434
     },
     {
-      "id": "1527425ddf760d5954b0079c",
-      "title": "TV tonight: can Michael Sheen pull off his big theatre project?",
+      "id": "fcfc2a17dbe07f7fd9ff1cf8",
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
       "translatedTitle": null,
-      "description": "Cameras follow the Hollywood star as he attempts to bring the drama to Wales. Plus: get those sequins out for the Strictly final! Here’s what to watch this evening 8.10pm, BBC Four Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
-      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
+      "description": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered. Leeds are 12 unbeaten at home in the Premier League, the longest run in the top flight, and are eyeing a European spot, aided by Fulham offering up festive gifts. Antonee Robinson picked u",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -738,28 +647,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T06:15:28Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/7603ee925e199608174e7c77d60d2ec26b7fe892/901_436_3025_2421/master/3025.jpg?width=140&quality=85&auto=format&fit=max&s=30bc77ab6ec7ba7548c79b03cd59ca9e",
+      "publishedAt": "2026-12-19T17:34:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/34c54c376227af4c03650142f9c20de4f6c5c748/374_0_2126_1700/master/2126.jpg?width=140&quality=85&auto=format&fit=max&s=e15983740f6ebb7881639e5299915eaf",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "ab6ce80cea880ba23452",
+      "clusterId": "73ac7ba6eb266fe698e8",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.89874
+      "rankingScore": 5.53052
     },
     {
-      "id": "c08f9be02dd219a1762c4bad",
-      "title": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
+      "id": "bd987dd74a753e2447939fec",
+      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
       "translatedTitle": null,
-      "description": "Beyond the hit viral shows and rappers celebrating chicken in a box are cramped sheds and an industry with little transparency Carlotta Ubiaño, a tourist from Spain, is with a friend, smoking and waiting for an order at Wingstop in Cambridge Circus. “Since we are in London, we wanted to give it a try,” says the 21-year-old from Asturias. Ubiaño’s stop at a Texan fried-chicken chain in London may seem odd. But chicken is not just flavour of the month in Britain; it’s flavour of the decade. In rec",
-      "url": "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
-      "canonicalUrl": "https://theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
+      "description": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull. The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in minutes 42 and 77 but Sergej Jakirovic’s men carried scant belief they could get something from the game until a consolation handed them four minutes from time via Gianluigi Donnarumma’s late",
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -768,28 +677,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T06:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/7e64d5f937e8ab9c9f41ea230e33323f502efd70/0_0_4556_3644/master/4556.jpg?width=140&quality=85&auto=format&fit=max&s=3ccd7183a33889113810dace5b1d5d58",
+      "publishedAt": "2026-12-19T17:07:16Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/d988aef41eeac79b7cb7a22ba81c02197b51102a/262_0_2607_2087/master/2607.jpg?width=140&quality=85&auto=format&fit=max&s=49ddc82f8c14beda94babb0eb5303a14",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "4811b2da8d7fafd3db69",
+      "clusterId": "3bd2939d2ef9d2b01f8a",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.88145
+      "rankingScore": 5.4827
     },
     {
-      "id": "015760f55d4b1327b8207669",
-      "title": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
+      "id": "a65a268d6c79608f981f55e2",
+      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
       "translatedTitle": null,
-      "description": "An excellent new Dune, a not excellent new Avengers, teen strife in La Gradiva and big trouble in the Big Apple in Paper Tiger *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
-      "canonicalUrl": "https://theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
+      "description": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -798,298 +707,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T06:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/928_0_2615_2092/master/2615.jpg?width=140&quality=85&auto=format&fit=max&s=8fb9006f84bac3151bbc83c761647632",
+      "publishedAt": "2026-12-19T16:50:19Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6e4f71c0bda1446120133789489cf7e6d13cc920/146_0_2007_1606/master/2007.jpg?width=140&quality=85&auto=format&fit=max&s=7c1ea11919eec3984548a690d63f5938",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "6f843cd708b8f896cfa0",
+      "clusterId": "db2c2ce3831babc54630",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.88145
+      "rankingScore": 5.45401
     },
     {
-      "id": "0f40dbce48df61a82c148bae",
-      "title": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
+      "id": "a216006466b8fed42d44d2e0",
+      "title": "West End star 'unnerved' after hotel staff entered room",
       "translatedTitle": null,
-      "description": "The third helping of sandy sci-fi from Denis Villeneuve lands in cinemas, while the Cole Porter musical brings a breath of sea air to Reading Dune: Part Three Out now Timothée Chalamet’s Paul Atreides is now an all-powerful emperor, and matters are coming to a head in the third instalment of Denis Villeneuve’s muscular adaptation of Frank Herbert’s series of epic sci-fi novels. Among those returning to the fray are Javier Bardem and Zendaya, while new cast members include one Robert Pattinson. C",
-      "url": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
-      "canonicalUrl": "https://theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/e97069abe41564d54ceec8e3f6f992d8a7c5fc01/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fb2a1732bbce8c72f1ae3a2d257045ec",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "7b058d8cf915d6b1fdd9",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88145
-    },
-    {
-      "id": "b9dc27f6a3c69df7f633dc6a",
-      "title": "Tim Dowling: it’s taken a lifetime to realise which side my bread is buttered",
-      "translatedTitle": null,
-      "description": "It has finally dawned on me that every slice of bread has a definite front and back. But my wife wants to talk about the garden trellis My wife and I are eating lunch when something occurs to me. Without having ever consciously acknowledged it, I realise that all my life I’ve believed that every slice of bread has a definite front and back side, and should only ever be buttered – or otherwise spread – on its front. “You’re fun,” my wife says. Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/tim-dowling-which-side-my-bread-buttered",
-      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/19/tim-dowling-which-side-my-bread-buttered",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/78b1ca1d723b0a15b4deb05535e1dffe52172ce0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3354eae4bc2897a4b9014716e7edca5c",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1577a44513d7c9503c48",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88145
-    },
-    {
-      "id": "dc552bd3413142ea42d720f1",
-      "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-      "translatedTitle": null,
-      "description": "Georgia’s Jon Ossoff has potential, but the sooner a strong candidate emerges, the better. Just because the Democrats should win doesn’t mean they will This should be a great time for the Democrats. Last month they won the midterms in a landslide, they are favourites to take back the White House in two years’ time – and Donald Trump keeps finding new ways to detonate his approval rating. His late-night decision this week to veto a bill that would have forced the justice department to release mor",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
-      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/b9431d29e372ba580a0823138908883f89344784/0_0_4668_3735/master/4668.jpg?width=140&quality=85&auto=format&fit=max&s=8ee83aec41434c1807d73fd22046cc83",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "743239b3b5f80ea4a75c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88144
-    },
-    {
-      "id": "08d7f1ccfb49b24c07d8afc3",
-      "title": "A pain in the backside: the Edith Pritchett cartoon",
-      "translatedTitle": null,
-      "description": "Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/19/a-pain-in-the-backside-the-edith-pritchett-cartoon",
-      "canonicalUrl": "https://theguardian.com/lifeandstyle/picture/2026/dec/19/a-pain-in-the-backside-the-edith-pritchett-cartoon",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/b08bcfc14390df0bab99c38297bc1bd7c7c89893/6_0_913_730/master/913.jpg?width=140&quality=85&auto=format&fit=max&s=a6a7eb8e05721e3a7af6bb419fddcf14",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2c674762d6fcfdb78565",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88144
-    },
-    {
-      "id": "6aa2833a7d179d61f7c7c474",
-      "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
-      "translatedTitle": null,
-      "description": "Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation When Hannah Usher heard that Wonky Tail, an affectionately named fox with a crooked appendage, might also have been visiting one of her neighbours, she began wondering who else was getting frequent visits from her vulpine friend – what was its territory and how far did it venture? “How nice would it be to know for sure if we could connect these observations?” she said.",
-      "url": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
-      "canonicalUrl": "https://theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:30Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/df0c94b41748d1e0bbd561b5452ed57e7f916dda/208_779_1031_825/master/1031.jpg?width=140&quality=85&auto=format&fit=max&s=08ae3994da15368ccd5ef1a49fa70f04",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1a1a684dcf12b383b7e6",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88142
-    },
-    {
-      "id": "f46647314ed7ebd29f756110",
-      "title": "Blind date: ‘It was relaxing to be with someone who hadn’t already finished his meal by my third mouthful’",
-      "translatedTitle": null,
-      "description": "Anita, 74, a retired headteacher, meets Jack, 77, a retired teacher and lecturer What were you hoping for? That she would turn up and we would have something in common. Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/blind-date-anita-jack",
-      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/19/blind-date-anita-jack",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:30Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/7d429158d25d4a6f09bb056ac17434fe7fbb4667/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=7406e9bf8b88af3fcf7ac5a3e671e41d",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "12397e8fce73f5362488",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88142
-    },
-    {
-      "id": "51d6b1c60f3c6417d372b0e1",
-      "title": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
-      "translatedTitle": null,
-      "description": "The Russell Brand and David Walliams allegations shocked the nation – but for women in comedy it wasn’t a surprise. From Lucy Beaumont and Sarah Solemani to Sophie Duker and Katy Brand, we gathered performers and writers who have spoken out, sounded the alarm and challenged the status quo First it was Russell Brand. On 5 November, the comedian was convicted of one count of rape and three counts of sexual assault against four women. Five days later, it was David Walliams, who was accused of groom",
-      "url": "https://www.theguardian.com/culture/2026/dec/19/women-in-comedy-changing-industry-crisis",
-      "canonicalUrl": "https://theguardian.com/culture/2026/dec/19/women-in-comedy-changing-industry-crisis",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:29Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/b398c2ca7e2369fe0afb5d49218dc5daf86a4cfd/1385_0_11811_9449/master/11811.jpg?width=140&quality=85&auto=format&fit=max&s=21a67ff22c889ecabd2f34cc871149a3",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "3a5e15728a8efcfa426b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.8814
-    },
-    {
-      "id": "146756b01d4c53016dac63b4",
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "translatedTitle": null,
-      "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "canonicalUrl": "https://theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:29Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/c808798f8dc5a0cf5d9987e32c5c7f36baff4e19/984_0_5120_4098/master/5120.jpg?width=140&quality=85&auto=format&fit=max&s=d359b00a7deea6d176f39a40a7e33a21",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "a9077f2178c38c8ec1c4",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.8814
-    },
-    {
-      "id": "e53e8f41d650a77769de4e3e",
-      "title": "Roy Brett’s recipe for monkfish in peppercorn sauce",
-      "translatedTitle": null,
-      "description": "Luxurious and indulgent, monkfish’s firm, succulent texture makes it a perfect fishy alternative to roast meat and an impressive festive centrepiece Monkfish is not your average fish. There is something so luxurious and indulgent about it that makes it the perfect fish choice for the festive season. The colder winter waters mean we have excellent-quality fish and shellfish around now, and monkfish has a particularly firm, succulent texture that makes it superb for roasting; it’s also an impressi",
-      "url": "https://www.theguardian.com/food/2026/dec/19/monkfish-in-peppercorn-sauce-recipe-roy-brett",
-      "canonicalUrl": "https://theguardian.com/food/2026/dec/19/monkfish-in-peppercorn-sauce-recipe-roy-brett",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:00:28Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/fe737065dbae0f450ac53dbc4f7c7d5c83d983a3/46_1326_3252_2600/master/3252.jpg?width=140&quality=85&auto=format&fit=max&s=7e919373a91b8a0ca8bb3e747afac6a9",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "30788627a54689b8f92f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88138
-    },
-    {
-      "id": "154e8d532f838c69d10e762a",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "translatedTitle": null,
-      "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/credq33yx69vo?at_campaign=rss&at_medium=RSS",
+      "description": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmd616794yp6o?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -1098,28 +737,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T01:13:58Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-19T13:45:40Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c510/live/21affdb0-fbaa-11f1-9e45-9b61e08bd868.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "32b05e4dae997e454239",
+      "clusterId": "ca5342dda9735fe18799",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.86213
+      "rankingScore": 5.43893
     },
     {
-      "id": "5a71bf86a6a4ea4a84192e6f",
-      "title": "You love your partner, but whose family gets you for Christmas?",
+      "id": "a0b996835102ba0ae90712cb",
+      "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
       "translatedTitle": null,
-      "description": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c65y112nrr1vo?at_campaign=rss&at_medium=RSS",
+      "description": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+      "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/videos/cm0rkr4zz71ko?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -1128,28 +767,58 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T01:09:04Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12e4/live/b3be3f60-fbb8-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-19T13:17:05Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "15d47799e02dfe2ef646",
+      "clusterId": "d906fb0eb34c8e19023e",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.85782
+      "rankingScore": 5.39899
     },
     {
-      "id": "88d2546bdac714bb3cc3c23a",
-      "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
+      "id": "288f895468f6bcadcecf2a6d",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "translatedTitle": null,
-      "description": "Pasqual Maragall brought the Olympics and Freddie Mercury to the city. But his inspiring, inclusive vision went way beyond that Barcelonians of all political stripes, and none, queued in their thousands for hours this week to bid farewell to their former mayor Pasqual Maragall, who died on 13 December. At a time of polarisation, cynicism and widespread despair, this was a rare show of public love and gratitude for a politician. But why did Maragall, a socialist mayor, earn such respect from acro",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
-      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
+      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c9m2j2kre53po?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T13:01:23Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7023f05dd2b14f75aa20",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.3775
+    },
+    {
+      "id": "1e47f4d4fa47392f76a421ca",
+      "title": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
+      "translatedTitle": null,
+      "description": "Proteas opener blasts 87-ball century in fightback Root hits 148 not out, his 42nd Test century As the shadows lengthened, and with South Africa’s position in the game still dismal, in the stands a brass band played and home fans sang and danced. For two days and two sessions their team had been outplayed, the atmosphere in the ground deflating as belief leaked out of their champion team. Marques Ackerman changed it in the space of a few minutes, the time it took him to become the fourth person",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1158,58 +827,148 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T05:00:27Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/6467c413b6ded14b65c9620b1a2a1ed8987b0fdd/159_0_2457_1965/master/2457.jpg?width=140&quality=85&auto=format&fit=max&s=6091b356ef18908a91687ece149a8586",
+      "publishedAt": "2026-12-19T15:54:37Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/5f0177f8801b9430189d6c589ba8c29bf7dbf2cc/627_0_2191_1753/master/2191.jpg?width=140&quality=85&auto=format&fit=max&s=f710ca6d6c50dc1ace2a48e342dff22f",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "2ab5acdde28df53ee9e6",
+      "clusterId": "4187b85798a5bc19c871",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.81428
+      "rankingScore": 5.36282
     },
     {
-      "id": "121e18179e215b49407be740",
-      "title": "Cambridge chancellor steps back from some duties after serious misconduct probe",
+      "id": "cb63b9f8b8aa011b1f0cd3eb",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "translatedTitle": null,
-      "description": "The University of Cambridge's chancellor has stepped back from some duties after an investigation into serious misconduct.",
-      "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530",
-      "canonicalUrl": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6y80857zv9no?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T04:50:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-lord-smith-of-finsbury_7437055.jpg?20261219050521",
+      "publishedAt": "2026-12-19T12:37:58Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "0b7042170780f255c202",
+      "clusterId": "3e9837da4b7a74e4312e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.80297,
-      "related": []
+      "related": [],
+      "rankingScore": 5.34603
     },
     {
-      "id": "4bdb71f26187a50ef6b21567",
-      "title": "The best albums of 2026, from Olivia Rodrigo to Madonna and Fontaines DC",
+      "id": "bd9a366dc6aa875e7bc44e55",
+      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
       "translatedTitle": null,
-      "description": "Many of the year’s best albums tackle truly pertinent themes, whether they be modern dread, self-discovery or the yearning for connection. Roisin O’Connor picks the ones that stood out the most",
-      "url": "https://www.independent.co.uk/arts-entertainment/music/features/best-albums-2026-ranked-b3103148.html",
-      "canonicalUrl": "https://independent.co.uk/arts-entertainment/music/features/best-albums-2026-ranked-b3103148.html",
+      "description": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa. Earps recorded an extraordinary five spot-kick saves in the Players Cup shootout win against Bristol City on Wednesday and on Saturday she denied Lynn Wilms five minutes before half-time. Jana Fernández broke the deadlock for the visitors with a six-yard header in the 72nd minu",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T15:36:58Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/45a8db9e834af52b693a146f0796ecc3bca0f360/80_0_2250_1800/master/2250.jpg?width=140&quality=85&auto=format&fit=max&s=7435fcd6b1c0be5964725d7ad1f6a64a",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8d3233abc2f4b74af8ea",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.3349
+    },
+    {
+      "id": "17b232f009b5699057bf6992",
+      "title": "Thank God for Reform’s very white Christmas",
+      "translatedTitle": null,
+      "description": "Fake snow and the second coming of Nige. It’s the story of us – why else was the Bible written in English? Arthur sits alone in his house. Thinking of his wife who died recently. Outside there is a flurry of fake snow. Everywhere is white. This is Christmas as it used to be – as told by Reform UK in its official Christmas message. It’s a throwback to a time when people would stumble into church half-pissed after several glasses of sherry for their once-yearly brush with religion. Off screen, God",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+      "canonicalUrl": "https://theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T15:29:13Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/10f5369128e92e235fabcc29df44c1c00148ebc2/18_0_1593_1274/master/1593.jpg?width=140&quality=85&auto=format&fit=max&s=d1c53a1ab431819ef4600e9f6f1dfb88",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7d8a66d6872e07626136",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.32278
+    },
+    {
+      "id": "4d76037c1639ab48d115313d",
+      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+      "translatedTitle": null,
+      "description": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither securi",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T15:19:00Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=140&quality=85&auto=format&fit=max&s=9902a6031f025f838f2dbc533b615e4e",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7948cb32492eea1a4c58",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.30693
+    },
+    {
+      "id": "c135ef024b36f9a35dc981ce",
+      "title": "Joe Root pays tribute to late grandfather as majestic century puts England in charge against South Africa",
+      "translatedTitle": null,
+      "description": "South Africa opener Marques Ackerman hit a century of his own but England remain on top in Johannesburg",
+      "url": "https://www.independent.co.uk/sport/cricket/joe-root-century-grandfather-don-england-vs-south-africa-b3105726.html",
+      "canonicalUrl": "https://independent.co.uk/sport/cricket/joe-root-century-grandfather-don-england-vs-south-africa-b3105726.html",
       "sourceName": "The Independent",
       "sourceDomain": "independent.co.uk",
       "sourceCountry": "GB",
@@ -1218,8 +977,8 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T06:00:16Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/15/14/47/Albums-of-the-Year-2026_v2.png?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "publishedAt": "2026-12-19T16:07:26Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/19/16/2026-12-19T121406Z_1964393256_UP1EMCJ0XZHRC_RTRMADP_3_CRICKET-TEST-ZAF-ENG.JPG?width=1200&auto=webp&trim=9%2C0%2C9%2C0",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
@@ -1227,229 +986,319 @@
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5428f52c594328651387",
+      "clusterId": "bc94d5c1f89d1b4bfc32",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.79115
+      "rankingScore": 5.29339
     },
     {
-      "id": "4894b2b5f870a51d182c6c06",
-      "title": "I’ve never hosted Christmas – will Millennials like me ever get their chance?",
+      "id": "171ba178ea0d0c375b7e8932",
+      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
       "translatedTitle": null,
-      "description": "Organising Christmas is seen as a milestone that makes you a ‘proper’ adult, but research suggests that most people won’t host their first festive get-together until the age of 38. Helen Coffey is now 39 and still waiting to enter her hosting era. Will anyone ever pass on the festive torch?",
-      "url": "https://www.independent.co.uk/life-style/christmas-day-hosting-millennials-gen-z-b3098802.html",
-      "canonicalUrl": "https://independent.co.uk/life-style/christmas-day-hosting-millennials-gen-z-b3098802.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously la",
+      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "canonicalUrl": "https://theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T06:00:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/08/13/49/Screenshot-2026-12-08-at-13-15-15.png?width=1200&auto=webp&trim=177%2C315%2C127%2C213",
+      "publishedAt": "2026-12-19T15:00:40Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3d23327e0603b4f489a9c39f1d3e4f038a1487ad/722_0_7217_5773/master/7217.jpg?width=140&quality=85&auto=format&fit=max&s=050a85b58bb58c3a450595679547fba7",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5dd7e356cc88297712b2",
+      "clusterId": "a32b8dc470762d8fe62b",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.79084
+      "rankingScore": 5.27888
     },
     {
-      "id": "89c59cce3397d053a45d1d71",
-      "title": "A look inside the Rhode Island factory that creates the White House ornament",
+      "id": "73925470d4365ce1e60e50ca",
+      "title": "Know your boy kibble from your body tea? A guide to this year’s UK gen-Z slang",
       "translatedTitle": null,
-      "description": "A Rhode Island factory that employs artisans has been making the official White House ornament for 45 years",
-      "url": "https://www.independent.co.uk/news/white-house-rhode-island-jimmy-carter-lincoln-jacqueline-kennedy-b3105611.html",
-      "canonicalUrl": "https://independent.co.uk/news/white-house-rhode-island-jimmy-carter-lincoln-jacqueline-kennedy-b3105611.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "We don’t all need to be goated, but if you’re lowkenuinely afraid you’re a 404-coded chud who’s been larping it all this time, read on Are you lowkenuinely worried that you’re going to look like a chopped chud this Christmas when your gen-Zs scuba at you over their plate of boy kibble? This goated list will stop you from looking like a larper when you’re 404-coded and the saxophones are getting louder. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/19/christmas-guide-gen-z-slang",
+      "canonicalUrl": "https://theguardian.com/society/2026/dec/19/christmas-guide-gen-z-slang",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T05:03:19Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/19/05/White_House_Ornament__3413.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-19T15:00:39Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6c6945b4b5ccc032cb70c58709e3b6d17a5e080a/318_0_4565_3653/master/4565.jpg?width=140&quality=85&auto=format&fit=max&s=d4742ff66526791e96b71542b4f6f437",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "aeb63350fb7d1fcc879c",
+      "clusterId": "74c42ba3c42a99256dab",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.7274
+      "rankingScore": 5.27885
     },
     {
-      "id": "2c547bdfd980bfe601ab3a9f",
-      "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+      "id": "42f904f72c53d85bdccaa4ed",
+      "title": "Three die in Derry house fire",
       "translatedTitle": null,
-      "description": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
-      "url": "https://www.independent.co.uk/news/world/americas/nvidia-wall-street-chinese-google-donald-trump-b3105609.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/nvidia-wall-street-chinese-google-donald-trump-b3105609.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters attended the scene. Police said three adults had died and two more were being treated in hospital for smoke inhalation. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T05:00:06Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/10/21/APTOPIX_Nvidia_Congress_9_183.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-19T14:48:23Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/393299996d74341c1d21fcd86943d2585a9c1d45/762_0_5258_4207/master/5258.jpg?width=140&quality=85&auto=format&fit=max&s=0d30c9b90dd71fddfc54413d499cffa0",
       "imageAlt": null,
-      "category": "Business",
+      "category": "Science & Health",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "fccd7809354a4432f80f",
+      "clusterId": "5c09c6fed4b610f17c42",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.72389
+      "rankingScore": 5.26034
     },
     {
-      "id": "8c04b03e3c0a1fddce0590b8",
-      "title": "Hawaii Five-0 actor Chi McBride’s cause of death revealed",
+      "id": "b67b2ddec03b65cbdc6bd7e5",
+      "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
       "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/culture/chi-mcbride-death-cause-b3105639.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/culture/chi-mcbride-death-cause-b3105639.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck9872g0z686o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T10:11:23Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/19/10/2283830381..?width=1200&auto=webp&trim=231%2C1562%2C1612%2C1259",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4c7bf7c4e622b6b494bb",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.71604
-    },
-    {
-      "id": "8fd46b7d6028479580daa55f",
-      "title": "What time is the Strictly Come Dancing final and who’s competing?",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/culture/strictly-come-dancing-the-final-b3105637.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/culture/strictly-come-dancing-the-final-b3105637.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T10:00:59Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/16/09/01M9QMDGN5DDA96EZPY6G9W2X0.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-19T11:30:36Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ea/live/238be9c0-f7b1-11f1-8af3-d54e01305421.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "8749bc6353cf32e6e2a3",
+      "clusterId": "1d08923105fa88e0342c",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 4.70104
+      "rankingScore": 5.25919
     },
     {
-      "id": "d4f56e12b5ef4ac5bdadbfb0",
-      "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+      "id": "374d65f6c2d3ff22eabbf3b7",
+      "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll",
       "translatedTitle": null,
-      "description": "Andy Burnham has announced that extra police will be deployed to areas with high levels of anti-social behaviour.",
-      "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
-      "canonicalUrl": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
-      "sourceName": "Sky News",
-      "sourceDomain": "news.sky.com",
+      "description": "After his ‘weird’ audition for the hit sketch show, his skit with Cynthia Erivo has been watched millions of times. Now the actor is brightening up Christmas Day in The Baddies with Rob Brydon and Alison Steadman Lately, people have been shouting “Wizard!” at Hammed Animashaun in the street. “A few weeks ago,” he laughs, “I would have taken it as an insult. Now I know it’s a term of endearment.” Those baffled by this anecdote should probably stop reading right now and go and watch SNL UK’s Niger",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T02:29:00Z",
-      "imageUrl": "https://e3.365dm.com/26/10/1920x1080/skynews-met-police-london_7371047.jpg?20261008080127",
+      "publishedAt": "2026-12-19T14:00:39Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f9c595990e3dc0e22bc2d39b43799235cb914c74/20_303_3202_2562/master/3202.jpg?width=140&quality=85&auto=format&fit=max&s=fa65508c28f1b5882852dc17397a5432",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "cbffa146891074bd8c15",
+      "clusterId": "f6e3fd0f65ffe58bccb1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.66063,
-      "related": []
+      "related": [],
+      "rankingScore": 5.19029
     },
     {
-      "id": "185c89ec7c6c3e5859cef8ff",
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "id": "6eeeecb1d81b3f85371f0a80",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
       "translatedTitle": null,
-      "description": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023",
-      "url": "https://www.independent.co.uk/news/san-francisco-giants-rob-manfred-san-francisco-mlb-los-angeles-dodgers-b3105597.html",
-      "canonicalUrl": "https://independent.co.uk/news/san-francisco-giants-rob-manfred-san-francisco-mlb-los-angeles-dodgers-b3105597.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real peo",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T02:34:06Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/19/02/Pride_Night_Uniforms_Baseball_22257.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-19T14:00:38Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "abdee71d6c8c7d08418f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.19026
+    },
+    {
+      "id": "6fcaac84f269609c80a5082e",
+      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+      "translatedTitle": null,
+      "description": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T14:00:38Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a3e6dd33301233859d0d5ff3dc45ed80",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d3362a2ecd3fc4cf6f60",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.19026
+    },
+    {
+      "id": "f9e2222fc46ddd9cb411f854",
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+      "translatedTitle": null,
+      "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T10:21:20Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "83eba64b116b6ee924e0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.17538
+    },
+    {
+      "id": "6fd5888e53aa6cd5301b5c89",
+      "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+      "translatedTitle": null,
+      "description": "Channel 4 axed reality show after female participants made allegations of rape and sexual misconduct during production Former contestants on Married at First Sight UK have called for a “full and independent” investigation into welfare on the show after allegations of rape and sexual misconduct. Last month, Channel 4 axed its popular reality show after female participants made the claims of abuse during its production. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+      "canonicalUrl": "https://theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T13:34:33Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/a6b67ef3e1652e2fd5bcd2d331cbf005965d2bc1/66_0_4778_3824/master/4778.jpg?width=140&quality=85&auto=format&fit=max&s=82d5665e2c417e4046b6e722e1691a24",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8a5ee79a36c4b065c951",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.15327
+    },
+    {
+      "id": "b1db85f82ad0829f7a093d6d",
+      "title": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
+      "translatedTitle": null,
+      "description": "The senator blocked a resolution that mentioned ‘the advancement of women’s sports’ and celebrated diverse fans There’s nothing Republicans love more than guns, God, and women’s sports. They talk about the latter every single opportunity they can get. When flights were grounded across the country last month, for example, JD Vance blamed the issue on Democrats and their “ridiculous obsession with men in women’s sports”. And when asked to define “socialism” in October, Vance said it was a “hard te",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T13:00:38Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6652d1a0a19b87eb690b974b018dc05b9889d864/223_0_2223_1779/master/2223.jpg?width=140&quality=85&auto=format&fit=max&s=85a275fdd69d8183a0d8b89f0ee5397e",
       "imageAlt": null,
       "category": "Sports",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "fc2e9665b2be00cc46dc",
+      "clusterId": "8a6a57ef965d71d507f5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.57546,
-      "related": []
+      "related": [],
+      "rankingScore": 5.10649
     },
     {
-      "id": "0b00ef3b1554afe55cea6b05",
-      "title": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
+      "id": "0e355088c193c6d06e81db2a",
+      "title": "‘Pure nostalgia’: Georgina Hayden’s best ready-made Christmas kitchen essentials",
       "translatedTitle": null,
-      "description": "Odds of success are stacked against alpinist Jost Kobusch and some climbers worry about the risks involved Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter. Making the climb even harder, Kobusch won’t be aided by supplemental oxygen, and he will head up the rarely used, treacherous west ridge route. It is a perilous mission into extreme conditions up Everest’s 8,849 metres (29,032ft). Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "description": "Don’t sweat the stuffing – everyone wants Paxo, anyway – and there’s something charmingly cheesy about a shop-bought chocolate yule log • The best supermarket Christmas desserts The more Christmas Day dinners I’m in charge of, the more I value the art of outsourcing. Whether that means asking friends and family to bring a dish or buying in a few ready-made elements, sharing the load makes for a calmer, more enjoyable time for everyone. Yes, you want to be the best host, show off your skills and",
+      "url": "https://www.theguardian.com/thefilter/2026/dec/19/best-ready-made-christmas-kitchen-essentials",
+      "canonicalUrl": "https://theguardian.com/thefilter/2026/dec/19/best-ready-made-christmas-kitchen-essentials",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1458,110 +1307,230 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T00:15:21Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/a7a8930c66028a72804746e467e1899fad3d4ce4/0_374_1349_1078/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=be7b8df3de4d6c0befcbceba4c353931",
+      "publishedAt": "2026-12-19T13:00:37Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/20ca3d7d438ab701127a13507e28c00395fb5ac9/1430_556_5679_4546/master/5679.jpg?width=140&quality=85&auto=format&fit=max&s=ac8c8b6334fa794e0f1f10ef94bd8984",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T16:18:22Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "2a46ff446dd52f82c9bc",
+      "clusterId": "de550e9a725eb0221131",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.54183,
-      "related": []
+      "related": [],
+      "rankingScore": 5.10646
     },
     {
-      "id": "201aaead0975c432f967fcfa",
-      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "id": "e3f0bc1b9f264b79152266f9",
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
       "translatedTitle": null,
-      "description": "A second Google engineer resigned this week because of concerns about artificial intelligence safety",
-      "url": "https://www.independent.co.uk/news/google-big-tech-california-mountain-view-b3105595.html",
-      "canonicalUrl": "https://independent.co.uk/news/google-big-tech-california-mountain-view-b3105595.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T01:56:07Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/19/02/Google_AI_Schools_32865.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-19T12:00:38Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
       "imageAlt": null,
-      "category": "Technology",
+      "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:23Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "638e74e576e4cbcb52b6",
+      "clusterId": "6fac0d3469ea5ad41c0a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.54002,
-      "related": []
+      "related": [],
+      "rankingScore": 5.02724
     },
     {
-      "id": "7f9227444ceab5f62189e8a6",
-      "title": "UN extends peacekeeping mission in Congo for a year",
+      "id": "bee1618ed21185b2993931e8",
+      "title": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
       "translatedTitle": null,
-      "description": "The Security Council has voted unanimously to extend the United Nations peacekeeping mission in Congo for a year",
-      "url": "https://www.independent.co.uk/news/congo-donald-trump-security-council-allied-democratic-forces-joseph-kabila-b3105592.html",
-      "canonicalUrl": "https://independent.co.uk/news/congo-donald-trump-security-council-allied-democratic-forces-joseph-kabila-b3105592.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "The star channelled Game of Thrones for his big Christmas Dickens revamp. He talks about playing an ashamed addict, doing sex scenes in petticoats – and shooting while his mother was dying It wasn’t the best of times, it was the worst of times. Having his head chopped off was genuinely upsetting for Kit Harington. “Putting my head in a guillotine was horrible,” he says. “Kneeling down, putting your head in a stock and seeing a basket in front of you is chilling. You can’t help thinking about his",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T01:36:24Z",
-      "imageUrl": "https://static.independent.co.uk/2026/11/30/20/Congo-Fighting_86337.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-19T12:00:37Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/8c9abc5e8bf038ca131320a50d76398ba5c6c6e6/29_27_2842_2274/master/2842.jpg?width=140&quality=85&auto=format&fit=max&s=2df7f7c78be4676bd29a70fe01b0e22b",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:23Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "75cc7b617edda661219f",
+      "clusterId": "484cbbe6107fe4b2e12a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.52211,
-      "related": []
+      "related": [],
+      "rankingScore": 5.02721
     },
     {
-      "id": "e219858b41c1104698b9e880",
-      "title": "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea",
+      "id": "cd6b5888d93ecaf3c32374ca",
+      "title": "The gift that changed me: focaccia is now part of my personality – all because of a lovely leaving present",
       "translatedTitle": null,
-      "description": "Hundreds gathered in Gambia on Friday to commemorate International Migrants Day, honoring African migrants who died trying to reach Europe by sea",
-      "url": "https://www.independent.co.uk/news/europe-gambia-african-senegal-spain-b3105589.html",
-      "canonicalUrl": "https://independent.co.uk/news/europe-gambia-african-senegal-spain-b3105589.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "I’d only worked with my former colleagues for two years, but they sent me off in generous style, with a bakery class. Ever since, I’ve been cooking up a storm ‘You’re a bit of a perfectionist, aren’t you?” my baking course teacher teases me as I hold up the ball of dough I have been kneading to show her. Ever the class swot, I swell with pride. It is a sunny Sunday in May 2022, and I am in a classroom above a bakery, cashing in the voucher my former colleagues presented me with, months earlier,",
+      "url": "https://www.theguardian.com/food/2026/dec/19/the-gift-that-changed-me-focaccia-is-now-part-of-my-personality-all-because-of-a-lovely-leaving-present",
+      "canonicalUrl": "https://theguardian.com/food/2026/dec/19/the-gift-that-changed-me-focaccia-is-now-part-of-my-personality-all-because-of-a-lovely-leaving-present",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T00:44:17Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/19/00/International_Migrants_Day_Gambia_85691.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-19T12:00:37Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/90e8aa70b3632c811971e1f1ec8bfd69a946468e/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a8541961cc5500d12b3044cd105ea40a",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:23Z",
+      "retrievedAt": "2026-12-19T20:18:38Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "12c7fe28e0b782ba533b",
+      "clusterId": "0707b5c1b484635b5167",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.47632,
-      "related": []
+      "related": [],
+      "rankingScore": 5.02721
+    },
+    {
+      "id": "2f7919c1235403fc08c309de",
+      "title": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis",
+      "translatedTitle": null,
+      "description": "While pop’s 1% played it safe, a crop of fearless fledgling stars and tenacious bands unleashed purgative pleasures that resonated in an era when half-measures no longer cut it On the face of it, 2026 has seemed an oddly sluggish year for music. There was perilously little movement in either the US or the UK singles chart: Ella Langley’s Choosin’ Texas spent six months at the top of the former, while Sam Fender and Olivia Dean’s 2025 song Rein Me In ruled the latter for just as long. That’s boun",
+      "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
+      "canonicalUrl": "https://theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T12:00:36Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4289464101485bcd6b6bac492b136010fb253ab2/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=f4f20a5209771822b3879c5de6628e57",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a6320397c535edd140fe",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02719
+    },
+    {
+      "id": "d5289217e736cee44e8ff296",
+      "title": "Julie Walters criticises Samaritans’ decision to close 100 branches",
+      "translatedTitle": null,
+      "description": "Longtime ambassador urges charity’s board to publish evidence for its strategy amid growing unrest among volunteers The actor Julie Walters has spoken out against the Samaritans’ decision to shut 100 of its local branches, amid growing unrest among volunteers over the suicide prevention charity’s future strategy. Walters, a longtime Samaritans ambassador, urged the charity’s board to pause its plans or risk losing “vital connections” with volunteers and the public. “Before any more irreversible",
+      "url": "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
+      "canonicalUrl": "https://theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T12:00:36Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/75f906e01b21ac87e8efca0fc123e6b473a2bc5d/252_0_2881_2305/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=d2eddbe59d5fa060fb935bd46dd0d41c",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "27fa7cfb0762ff210a93",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02719
+    },
+    {
+      "id": "39dcdcddcfb6d3ceeb4b365b",
+      "title": "I felt cold and lonely as a newcomer to the UK – until a Doctor Who Christmas special made me feel at home",
+      "translatedTitle": null,
+      "description": "As a nerdy Australian, I was a target for bullies and feared I’d never fit in. But watching a festive episode of the sci-fi show made me understand myself – and set me on a path to writing for the Whoniverse I was nine years old when my parents sat me down and told me we were moving to the other side of the world. It was December and blazing hot because we lived in Sydney, Australia. The school year would finish in a couple of days. We’d be moving into my grandmother’s old house in England in Ja",
+      "url": "https://www.theguardian.com/culture/2026/dec/19/my-cultural-awakening-doctor-who-australia-science-fiction",
+      "canonicalUrl": "https://theguardian.com/culture/2026/dec/19/my-cultural-awakening-doctor-who-australia-science-fiction",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T12:00:35Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/eb1f8dd72775a85113bfaa19f164775d7e936c05/14_0_1688_1350/master/1688.jpg?width=140&quality=85&auto=format&fit=max&s=272f28b4f91106aefc87c065ef2345a0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "39deb7e840b57a89fdb8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02717
+    },
+    {
+      "id": "a8d3843f770f6a8a336fe55e",
+      "title": "Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon",
+      "translatedTitle": null,
+      "description": "Continue reading...",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
+      "canonicalUrl": "https://theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T11:00:34Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4d8db07459f8682182ab916613e03b29eb1bb252/0_0_1080_863/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=9a1a8d708827c60b65e6a5fd7629fd54",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T20:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6fb24ec8f48f9225ec77",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95219
     }
   ]
 }

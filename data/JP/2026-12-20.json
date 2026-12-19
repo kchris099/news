@@ -5,9 +5,9 @@
   "timeZone": "Asia/Tokyo",
   "date": "2026-12-20",
   "generatedAt": "2026-12-19T16:18:42Z",
-  "lastAttemptAt": "2026-12-19T16:18:42Z",
+  "lastAttemptAt": "2026-12-19T20:18:51Z",
   "lastSuccessfulUpdate": "2026-12-19T16:18:42Z",
-  "status": "current",
+  "status": "retained",
   "samplePreview": false,
   "articleCount": 1,
   "publisherCount": 1,
@@ -15,22 +15,22 @@
     {
       "sourceId": "nhk-main",
       "sourceName": "NHK",
-      "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:33Z",
-      "lastSuccessAt": "2026-12-19T16:18:33Z",
-      "articlesRetrieved": 7,
-      "responseTimeMs": 314,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-19T20:18:47Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '403 Forbidden' for url 'https://www3.nhk.or.jp/rss/news/cat0.xml' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "sourceId": "japan-times",
       "sourceName": "The Japan Times",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:33Z",
-      "lastSuccessAt": "2026-12-19T16:18:33Z",
+      "lastAttemptAt": "2026-12-19T20:18:47Z",
+      "lastSuccessAt": "2026-12-19T20:18:47Z",
       "articlesRetrieved": 30,
-      "responseTimeMs": 182,
+      "responseTimeMs": 228,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,10 +38,10 @@
       "sourceId": "asahi-top",
       "sourceName": "The Asahi Shimbun",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:33Z",
-      "lastSuccessAt": "2026-12-19T16:18:33Z",
-      "articlesRetrieved": 40,
-      "responseTimeMs": 114,
+      "lastAttemptAt": "2026-12-19T20:18:47Z",
+      "lastSuccessAt": "2026-12-19T20:18:47Z",
+      "articlesRetrieved": 0,
+      "responseTimeMs": 54,
       "errorType": null,
       "errorMessage": null
     },
@@ -49,10 +49,10 @@
       "sourceId": "jiji-top",
       "sourceName": "Jiji Press",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:33Z",
-      "lastSuccessAt": "2026-12-19T16:18:34Z",
+      "lastAttemptAt": "2026-12-19T20:18:47Z",
+      "lastSuccessAt": "2026-12-19T20:18:47Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 407,
+      "responseTimeMs": 127,
       "errorType": null,
       "errorMessage": null
     },
@@ -60,10 +60,10 @@
       "sourceId": "mainichi-top",
       "sourceName": "Mainichi Shimbun",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:33Z",
-      "lastSuccessAt": "2026-12-19T16:18:33Z",
+      "lastAttemptAt": "2026-12-19T20:18:47Z",
+      "lastSuccessAt": "2026-12-19T20:18:49Z",
       "articlesRetrieved": 20,
-      "responseTimeMs": 371,
+      "responseTimeMs": 2333,
       "errorType": null,
       "errorMessage": null
     },
@@ -71,10 +71,10 @@
       "sourceId": "nikkei-asia-top",
       "sourceName": "Nikkei Asia",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T16:18:33Z",
-      "lastSuccessAt": "2026-12-19T16:18:33Z",
+      "lastAttemptAt": "2026-12-19T20:18:47Z",
+      "lastSuccessAt": "2026-12-19T20:18:47Z",
       "articlesRetrieved": 50,
-      "responseTimeMs": 51,
+      "responseTimeMs": 118,
       "errorType": null,
       "errorMessage": null
     }
@@ -110,5 +110,6 @@
       "related": [],
       "rankingScore": 5.09977
     }
-  ]
+  ],
+  "warning": "Latest collection produced 2 articles versus 1 retained articles."
 }
