@@ -4,10 +4,10 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T08:18:24Z",
-  "lastAttemptAt": "2026-12-19T08:18:24Z",
-  "lastSuccessfulUpdate": "2026-12-19T08:18:24Z",
-  "status": "current",
+  "generatedAt": "2026-12-19T12:18:22Z",
+  "lastAttemptAt": "2026-12-19T12:18:22Z",
+  "lastSuccessfulUpdate": "2026-12-19T12:18:22Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,10 +16,10 @@
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T08:18:23Z",
-      "lastSuccessAt": "2026-12-19T08:18:24Z",
-      "articlesRetrieved": 30,
-      "responseTimeMs": 554,
+      "lastAttemptAt": "2026-12-19T12:18:21Z",
+      "lastSuccessAt": "2026-12-19T12:18:21Z",
+      "articlesRetrieved": 29,
+      "responseTimeMs": 437,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T08:18:23Z",
-      "lastSuccessAt": "2026-12-19T08:18:24Z",
+      "lastAttemptAt": "2026-12-19T12:18:21Z",
+      "lastSuccessAt": "2026-12-19T12:18:21Z",
       "articlesRetrieved": 143,
-      "responseTimeMs": 397,
+      "responseTimeMs": 293,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,29 +38,29 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-19T08:18:23Z",
-      "lastSuccessAt": "2026-12-19T08:18:24Z",
+      "lastAttemptAt": "2026-12-19T12:18:21Z",
+      "lastSuccessAt": "2026-12-19T12:18:22Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 575,
+      "responseTimeMs": 464,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-19T08:18:23Z",
-      "lastSuccessAt": "2026-12-19T08:18:23Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 351,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-19T12:18:21Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
     {
-      "id": "4b1caeaa342065dd077fbb09",
-      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "id": "90963f6ad54485ed0f28ca98",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
       "translatedTitle": null,
       "description": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
@@ -73,16 +73,16 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:34:41Z",
+      "publishedAt": "2026-12-19T10:38:08Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "dbcef74535badef264d1",
+      "clusterId": "b5f9826e3f6c1c9bc7fc",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
@@ -106,11 +106,11 @@
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-19T08:18:24Z",
+          "retrievedAt": "2026-12-19T12:18:21Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "dbcef74535badef264d1",
+          "clusterId": "b5f9826e3f6c1c9bc7fc",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.05,
@@ -140,7 +140,7 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "dbcef74535badef264d1",
+          "clusterId": "b5f9826e3f6c1c9bc7fc",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "rankingScore": 5.81103,
@@ -148,7 +148,67 @@
           "sourceQuality": 1.0
         }
       ],
-      "rankingScore": 9.12268
+      "rankingScore": 9.01496
+    },
+    {
+      "id": "08bed69bd07d6c503d7b2a60",
+      "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
+      "translatedTitle": null,
+      "description": "Trump’s most prominent Republican opponent leaves Congress in January after bruising fights over Pete Hegseth, among many others The Republican congressman Thomas Massie’s reputation as an iconoclast is so persistent that out of all 435 members of the US House of Representatives, his nickname is “Mr No”. During his 14 years in office, Massie was the sole no vote on bills to ban weapons that are undetectable by metal detectors, to sanction Iran and North Korea, and to denounce antisemitism. When",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T11:00:34Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/825f711056c9fea433755d65553f61be7e418ac6/67_0_4681_3744/master/4681.jpg?width=140&quality=85&auto=format&fit=max&s=635cc3567676d2b8d5dc58462ce7568a",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d291a53050c334e3cc65",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.38704
+    },
+    {
+      "id": "349c72631ab8ce73780bf405",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "translatedTitle": null,
+      "description": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T01:17:07Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d8133f4cdaa8878a45c0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.88263,
+      "related": []
     },
     {
       "id": "ff77276b8a89e7a38deccb1e",
@@ -177,37 +237,7 @@
       "clusterId": "dbfc6af7c85b9db5baa4",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.36693
-    },
-    {
-      "id": "349c72631ab8ce73780bf405",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "translatedTitle": null,
-      "description": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T01:17:07Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
-      "imageAlt": null,
-      "category": "Business",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d8133f4cdaa8878a45c0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 8.17938,
+      "rankingScore": 7.87309,
       "related": []
     },
     {
@@ -237,8 +267,8 @@
       "clusterId": "632948bfdcdce922ab4a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.08077
+      "rankingScore": 7.716,
+      "related": []
     },
     {
       "id": "b889a99538c11926449f99e5",
@@ -267,16 +297,107 @@
       "clusterId": "db565b0da8f8bd2139b8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.89971,
+      "rankingScore": 7.49895,
       "related": []
     },
     {
-      "id": "03cdfa95f935f77fc0c2086a",
-      "title": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
+      "id": "f16fd5b8dad4fe02172885de",
+      "title": "New Zealand lead despite another Head century",
       "translatedTitle": null,
-      "description": "⚽ All the latest news before Saturday’s major action⚽ Today’s fixtures | Tables | Top scorers | Email Billy The festive season is upon us in English football. Teams across the country will play four fixtures in the next two weeks and this is the sort of spell that can make or break a campaign. This Premier League weekend is building up to tomorrow’s meeting between champions Arsenal and strugglers Manchester United, but there is plenty to look forward to today. We will kick off with Brentford v",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-      "canonicalUrl": "https://theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+      "description": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T10:21:17Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb41/live/2b6125e0-fb92-11f1-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6206469685f6fb43be34",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "971bfa2f18af8668bf6fbe93",
+          "title": "Travis Head hits historic century before Australia collapse allows New Zealand to build lead",
+          "translatedTitle": null,
+          "description": "Opener is second batter to hit tons in five consecutive Tests at one venue Josh Inglis falls for 99 after late flurry drags Australia to 363 all out Travis Head has struck yet another century at his beloved Adelaide Oval before a Josh Inglis 99 edged Australia near New Zealand in the second Test. In reply to the Kiwis’ 384 all out, the Australians were bowled out for 363 on Saturday’s third day, with plucky paceman Nathan Smith snaring 5 for 45. Continue reading...",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/australia-new-zealand-second-test-day-three-head-inglis-report",
+          "canonicalUrl": "https://theguardian.com/sport/2026/dec/19/australia-new-zealand-second-test-day-three-head-inglis-report",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-19T08:22:24Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/c302aa71d537b369d0d8f048fcda32705c987135/615_582_5440_4352/master/5440.jpg?width=140&quality=85&auto=format&fit=max&s=2f22333a641d35ed27f3a474416c0f58",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-19T12:18:21Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "6206469685f6fb43be34",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "travis head hits historic century before australia collapse allows new zealand to build lead"
+        }
+      ],
+      "rankingScore": 7.28392
+    },
+    {
+      "id": "f8cac18e2b9b695f44dcc2c8",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "translatedTitle": null,
+      "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c60747znxpkro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T10:25:40Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d99025017272b8fc4c0d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.24195
+    },
+    {
+      "id": "17e066e85423f1fc3e588276",
+      "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+      "translatedTitle": null,
+      "description": "Governments around the world are advising citizens to put together an emergency kit. Here’s what you need to know Governments around the world have been advising their citizens to put together a kit to help them survive an emergency. This week New Zealand’s national emergency management agency suggested people stock up on three days’ worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+      "canonicalUrl": "https://theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -285,20 +406,140 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T08:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/f101aac8d54cf386c19df0fc229e64c09131b89a/0_13_4967_3974/master/4967.jpg?width=140&quality=85&auto=format&fit=max&s=3a2481ee7627dea60300e73adf0783e3",
+      "publishedAt": "2026-12-19T12:00:38Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/048eefcc78353bac7017987763e6eed58d43b2d7/522_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82394d7f3dc2569c855e35a53b3e13f5",
       "imageAlt": null,
-      "category": "Sports",
+      "category": "Technology",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "63d28f48a62aa4645d5b",
+      "clusterId": "b19e92baf6a3a01f5b7f",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.15386
+      "rankingScore": 7.15412
+    },
+    {
+      "id": "ae44b8139ae7f0c223c1c671",
+      "title": "‘This film shows the courage we need in these times’: what you told us about NAZA",
+      "translatedTitle": null,
+      "description": "Last week, the Guardian released the award-winning documentary for free on our website. Here are some messages about how the film has been impacting our audience The documentary film NAZA has so far been viewed more than 7m times since the Guardian launched it for free on our website last week. A further 1.6 million people saw it in cinemas in recent months. You can watch it here. The Guardian was only able to produce the film – and the years of investigative reporting that led to it – thanks to",
+      "url": "https://www.theguardian.com/membership/2026/dec/19/this-film-shows-the-courage-we-need-in-these-times-what-you-told-us-about-naza",
+      "canonicalUrl": "https://theguardian.com/membership/2026/dec/19/this-film-shows-the-courage-we-need-in-these-times-what-you-told-us-about-naza",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T11:00:35Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/caa74cf521f4808e3e296588f49c22f1a7ff852d/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=22f63c618428f32d85a793fed3791293",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "354dab12841a8206e0ad",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.03708
+    },
+    {
+      "id": "c64ab0cadf64516c72194e6a",
+      "title": "Alfie Allen: ‘My closest brush with the law? Being in a police chase and not getting caught’",
+      "translatedTitle": null,
+      "description": "The actor on almost coming a cropper in Magaluf, growing his nails too long, and losing sleep over golf Born in London, Alfie Allen, 40, played Theon Greyjoy in Game of Thrones, appearing in all eight seasons and receiving an Emmy nomination. In 2022, he made his Broadway debut in Martin McDonagh’s play Hangmen and was Tony award-nominated. He stars in the second series of Stephen King’s The Institute, now streaming on MGM+. He is single, lives in London and has a daughter. What is your greatest",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/alfie-allen-actor-interview-the-institute-stephen-king",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/19/alfie-allen-actor-interview-the-institute-stephen-king",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T10:00:34Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3b4ce0310084a4dcece73bc254224707d8d7f4d4/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=10c1fb408eca6e3da30115684b26664b",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8d7aad4463a71ac71d66",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.92642
+    },
+    {
+      "id": "408ec2e129bb2ed5c38c4bf0",
+      "title": "Christmas dinner delights: chefs on 16 surprising dishes to try – from cheese to bhajis to baby potatoes",
+      "translatedTitle": null,
+      "description": "Some are twists on classic recipes. Others are unexpected side dishes. Chefs share the recipes they turn to when they need to wow their festive guests If you happen to have a low threshold for boredom then food at Christmas can be a problem. First there’s the grinding repetitiveness of the food on offer, which never changes year on year. And then there’s the fact that most of it requires hours spent slaving over a hot oven. It’s not exactly inspiring. Here to fix things is a selection of chefs w",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/christmas-dinner-delights-chefs-on-16-surprising-dishes-to-try-from-cheese-to-bhajis-to-baby-potatoes",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/19/christmas-dinner-delights-chefs-on-16-surprising-dishes-to-try-from-cheese-to-bhajis-to-baby-potatoes",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T10:00:33Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c81af0ccdfdfbaa655d505a75caf4dd64b2320a3/1124_0_7100_5683/master/7100.jpg?width=140&quality=85&auto=format&fit=max&s=afe4c4f066c957ebb4dd5d912cdc83ad",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8f33acb1923193893697",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.92639
+    },
+    {
+      "id": "bfd17e6b91af64656f15b315",
+      "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+      "translatedTitle": null,
+      "description": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an intervention from the department. Operation Recomply, which focuses on relatives of defendants in jail awaiting trial over a 2024 Palestine Action raid on an Israeli arms factory in Filton, near Bristol, w",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T08:25:03Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/20ef31f054e1d8cc13589745ae76d836909a0662/0_0_2362_1891/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=0281b42e10c4cddb888c98d8f07fead0",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4725cc374d06429496c1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.76252
     },
     {
       "id": "fd0dfe6d6c98d45fd1be81c9",
@@ -320,15 +561,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "db20c341c896b13529f7",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.15386
+      "rankingScore": 6.72273,
+      "related": []
     },
     {
       "id": "89329d329e559e95c4cdf29b",
@@ -350,15 +591,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "adb984a8b167d62818ee",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.03686
+      "rankingScore": 6.62904,
+      "related": []
     },
     {
       "id": "a95356ef90d557a3b69b5b2c",
@@ -380,15 +621,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "abd94cc988e63e364e31",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.03683
+      "rankingScore": 6.62902,
+      "related": []
     },
     {
       "id": "8b90b8a921f7b53d32eeeeac",
@@ -410,15 +651,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "3d27b879525c5c6c32fa",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.01772
+      "rankingScore": 6.61371,
+      "related": []
     },
     {
       "id": "c3f238999c1b25ff397a2e29",
@@ -447,38 +688,68 @@
       "clusterId": "fcf9eebeb7fa7b63787c",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.91801
+      "rankingScore": 6.51594,
+      "related": []
     },
     {
-      "id": "f8cac18e2b9b695f44dcc2c8",
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "id": "7af8cb11d0a2470b0ca4615c",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
       "translatedTitle": null,
-      "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c60747znxpkro?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
+      "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missi",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T03:02:12Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-19T05:00:28Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "d99025017272b8fc4c0d",
+      "clusterId": "f223c095ba9355d6ebf0",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.90158
+      "rankingScore": 6.45663,
+      "related": []
+    },
+    {
+      "id": "d5addee51bca8bb8bfae02bb",
+      "title": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
+      "translatedTitle": null,
+      "description": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the same Jerry Bone, 30, Essex Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
+      "canonicalUrl": "https://theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T05:00:27Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c59664dfccd986b6c746d148ff60efb3b0e04c2d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=10ca717041530dcad0b747777b39ee0e",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "59a154eb56e841897ba5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.45661,
+      "related": []
     },
     {
       "id": "ca39e8a47a783a9969e47b88",
@@ -507,68 +778,69 @@
       "clusterId": "3afdf94f046b51941048",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.83535
+      "rankingScore": 6.44975,
+      "related": []
     },
     {
-      "id": "f2bd6ae8f1b75f5138a6741c",
-      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "id": "e71eb0de8d4f54cfc6bc41f2",
+      "title": "The best albums and songs of 2026",
       "translatedTitle": null,
-      "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missi",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
+      "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T05:00:28Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/830ca1a0-fb4e-11f1-b462-6bbda1ac84cb.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "c48a1d21e0d840fc8bec",
+      "clusterId": "cf0a349a20892a2325e0",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.82156
-    },
-    {
-      "id": "d5addee51bca8bb8bfae02bb",
-      "title": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
-      "translatedTitle": null,
-      "description": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the same Jerry Bone, 30, Essex Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
-      "canonicalUrl": "https://theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
+      "related": [
+        {
+          "id": "a6338aa81e17f235ae555b42",
+          "title": "The Guide #274: Cringe comedy, drum’n’bass revival and controversial fiction – our picks of 2026’s best culture",
+          "translatedTitle": null,
+          "description": "In this week’s newsletter: The annual romp through the finest offerings of the past 12 months is here – ‘tis the season of lists, after all … With 2026 down to its last flickering embers, it’s time for the Guide’s end-of-year review. Below, I’ve rounded up some of the culture that delighted me in 2026 (with my colleague Ella giving her top book picks, too). And next week – on Christmas Day, no less – I’ll share some of yours. Meanwhile, over on the Guardian website, list season is in full flow.",
+          "url": "https://www.theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
+          "canonicalUrl": "https://theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-19T07:00:31Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/5b6d53554c150abf742e4a01cfd47a75d88aa129/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=755f19d2098b6783f34599f27371d472",
+          "imageAlt": null,
+          "category": "Culture",
+          "topics": [],
+          "retrievedAt": "2026-12-19T12:18:21Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "cf0a349a20892a2325e0",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "the guide 274 cringe comedy drum n bass revival and controversial fiction our picks of 2026 s best culture"
+        }
       ],
-      "language": "en",
-      "publishedAt": "2026-12-19T05:00:27Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/c59664dfccd986b6c746d148ff60efb3b0e04c2d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=10ca717041530dcad0b747777b39ee0e",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "59a154eb56e841897ba5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.82153
+      "rankingScore": 6.42044
     },
     {
       "id": "68eca61ec2a5e35389c6208d",
@@ -597,7 +869,7 @@
       "clusterId": "891e94995ce1a4a8aa46",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.7354,
+      "rankingScore": 6.36972,
       "related": []
     },
     {
@@ -627,16 +899,16 @@
       "clusterId": "38fda062f95bf670e455",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.73266
+      "rankingScore": 6.36752,
+      "related": []
     },
     {
-      "id": "e71eb0de8d4f54cfc6bc41f2",
-      "title": "The best albums and songs of 2026",
+      "id": "54c151cea5b89a3b24d946c6",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
       "translatedTitle": null,
-      "description": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
-      "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_campaign=rss&at_medium=RSS",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6y80857zv9no?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -645,51 +917,110 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/830ca1a0-fb4e-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-19T11:55:10Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "cf0a349a20892a2325e0",
+      "clusterId": "50c12463e34fe51938e3",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "a6338aa81e17f235ae555b42",
-          "title": "The Guide #274: Cringe comedy, drum’n’bass revival and controversial fiction – our picks of 2026’s best culture",
-          "translatedTitle": null,
-          "description": "In this week’s newsletter: The annual romp through the finest offerings of the past 12 months is here – ‘tis the season of lists, after all … With 2026 down to its last flickering embers, it’s time for the Guide’s end-of-year review. Below, I’ve rounded up some of the culture that delighted me in 2026 (with my colleague Ella giving her top book picks, too). And next week – on Christmas Day, no less – I’ll share some of yours. Meanwhile, over on the Guardian website, list season is in full flow.",
-          "url": "https://www.theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
-          "canonicalUrl": "https://theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-19T07:00:31Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/5b6d53554c150abf742e4a01cfd47a75d88aa129/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=755f19d2098b6783f34599f27371d472",
-          "imageAlt": null,
-          "category": "Culture",
-          "topics": [],
-          "retrievedAt": "2026-12-19T08:18:24Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "cf0a349a20892a2325e0",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "the guide 274 cringe comedy drum n bass revival and controversial fiction our picks of 2026 s best culture"
-        }
+      "related": [],
+      "rankingScore": 6.06319
+    },
+    {
+      "id": "e49923b607b5d8205fcdfcdf",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "translatedTitle": null,
+      "description": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
       ],
-      "rankingScore": 6.69674
+      "language": "en",
+      "publishedAt": "2026-12-19T11:42:40Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "77e5fc81ce6c6935cfb9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.03842
+    },
+    {
+      "id": "289e2ab33097acab3b946646",
+      "title": "Three dead in Londonderry house fire",
+      "translatedTitle": null,
+      "description": "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqly4y6nd0rzo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T11:35:15Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f745/live/c6d81da0-fb9f-11f1-884f-fddda5f6509e.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cd5880cff7c46f4241bc",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.02385
+    },
+    {
+      "id": "b67b2ddec03b65cbdc6bd7e5",
+      "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
+      "translatedTitle": null,
+      "description": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck9872g0z686o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T11:30:36Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ea/live/238be9c0-f7b1-11f1-8af3-d54e01305421.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1d08923105fa88e0342c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.01477
     },
     {
       "id": "fb5f16353fe91af6afb9d05c",
@@ -718,7 +1049,7 @@
       "clusterId": "b4f30fae615923c14123",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.29066,
+      "rankingScore": 6.01359,
       "related": []
     },
     {
@@ -748,254 +1079,14 @@
       "clusterId": "5fa312f3ece4dc06b711",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.28927,
+      "rankingScore": 6.01247,
       "related": []
     },
     {
-      "id": "f26241a70f301203adf0a9d3",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "id": "f9e2222fc46ddd9cb411f854",
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
       "translatedTitle": null,
-      "description": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T07:39:44Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "92cc9a9774d07a247f9f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.03259
-    },
-    {
-      "id": "20ccc92ef6b9c30732b131d5",
-      "title": "US says thousands of Somali refugees could be deported",
-      "translatedTitle": null,
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c60qjqldx1kxo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T07:27:23Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ee0ffa61d7765d41fe8c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.00845
-    },
-    {
-      "id": "32bfeae7f53c230a48aad542",
-      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-      "translatedTitle": null,
-      "description": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
-      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cr62ppey5peeo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T05:57:02Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "666e2faacece7c52e989",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.84004
-    },
-    {
-      "id": "55e0ee21cf209452f5b8c9d2",
-      "title": "South Africa v England: first men’s cricket Test, day three – live",
-      "translatedTitle": null,
-      "description": "Updates from third day, 8am GMT start in Johannesburg Sign up for The Spin | Follow us on TikTok | Email Tim 21st over: England 90-2 (Tribe 36, Root 21) Just as Mike Atherton says the bowlers have been “too straight” to Tribe, Marco Jansen strays on to leg stump and gives Tribe an easy single. Jansen then switches on his radar and finds Root’s inside edge, though there’s no danger and it brings another single. Jerusalem rings out, followed by Joe Root to the tune of Hey Jude. The players are out",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
-      "canonicalUrl": "https://theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T08:06:10Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/549a8c582bae4cacd9efb4678aebcc960a16a89b/309_0_3017_2415/master/3017.jpg?width=140&quality=85&auto=format&fit=max&s=36b8eac8bafd9351aa89e9ebabf3f2b3",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "c2cf6c824ceb5f739a32",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.81518
-    },
-    {
-      "id": "5c546e8e9761c20b01f24032",
-      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-      "translatedTitle": null,
-      "description": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria m",
-      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T08:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/46a8675b00738c5ed35a6f7624a3721c3501f746/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=a245ab1d55a8daf7953df7f985104925",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "3bc6d5e46f5a603d2059",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80386
-    },
-    {
-      "id": "28a386b86f226fdcd8d2b41d",
-      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-      "translatedTitle": null,
-      "description": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-shaking. Hearts, with the title in the palm of their hand on matchday 38 of 38, had supposedly jousted with giants as a one-off. This sentiment, often delivered with force by those who have n",
-      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-      "canonicalUrl": "https://theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T08:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/b8df038a136599d3c7cfee769e30dfb4e32630d5/0_0_6051_4841/master/6051.jpg?width=140&quality=85&auto=format&fit=max&s=2fde9df0abffb377bef87e9f3adaef03",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "008d0667299a62a67b18",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80383
-    },
-    {
-      "id": "e2e010632ca43ef6f60a1aee",
-      "title": "Medical records, neurologist letters, MRI scans and raw data: what else were rugby’s brain injured players supposed to provide?",
-      "translatedTitle": null,
-      "description": "A week after legal claims against governing bodies were struck out many are at a loss to understand why There must be close to a hundred seats in room 74 of the Royal Courts of Justice, and by 10 o’clock on the last day of the latest set of hearings in the case that has come to be known as the Rugby Head Injuries Litigation, almost every one of them was taken. Looking across the court from the press benches, you could see judges, clerks, senior and junior barristers, lawyers, executives, consult",
-      "url": "https://www.theguardian.com/sport/2026/dec/19/rugby-union-league-players-brain-injury-legal-case",
-      "canonicalUrl": "https://theguardian.com/sport/2026/dec/19/rugby-union-league-players-brain-injury-legal-case",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T08:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/8561ccaea6241b9e6f8b759ac2f354092ae2303b/850_0_3857_3086/master/3857.jpg?width=140&quality=85&auto=format&fit=max&s=f15df48887c8196131dbf2853d2c1560",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "15db6cb768d6704d7be8",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80383
-    },
-    {
-      "id": "3f535394d7e5d40dd9685f99",
-      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
-      "translatedTitle": null,
-      "description": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cmwy9y7edjlvo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T05:20:25Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b14e/live/e8a8c460-fb3c-11f1-83aa-1be806eb3ef7.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "71211c30508dc2fe308b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.7757
-    },
-    {
-      "id": "4a5b7dc4b9f64b06136a6f3e",
-      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-      "translatedTitle": null,
-      "description": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+      "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
       "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
@@ -1006,140 +1097,80 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T04:28:08Z",
+      "publishedAt": "2026-12-19T10:21:20Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "9ce1e4db4ca7df44d51d",
+      "clusterId": "83eba64b116b6ee924e0",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.68754
+      "rankingScore": 5.88401
     },
     {
-      "id": "39a566808539448ee27889af",
-      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+      "id": "4eaa77340e7ddcf9f25f4dc0",
+      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
       "translatedTitle": null,
-      "description": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy Burnham’s very own Rail Force One: the Avanti West Coast train between London and Manchester. And in June, in a move seemingly engineered to show how much he is one of us, he made his grand arrival down south, disembarking from the 10.54am serv",
-      "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-      "canonicalUrl": "https://theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crgj3j26q4x4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:00:32Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b41160336ebc6d5209398457f9e0ea12",
+      "publishedAt": "2026-12-19T10:17:07Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "dd3a42ef9bf125d58100",
+      "clusterId": "95ebf20ceaea3f1f1936",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.68693
+      "rankingScore": 5.87632
     },
     {
-      "id": "ce9cb7fb47fc7f584acb7d02",
-      "title": "Our 26 favourite travel discoveries of 2026",
+      "id": "2939e0dcea93c2b4fe2c4bbd",
+      "title": "Girl, 9, and two women injured - including one critically - on carnival ride",
       "translatedTitle": null,
-      "description": "From the mountains of the Peloponnese to the valleys of Georgia, our writers share their most exciting finds of the year The Turquoise Coast – cove-nibbled with half-moon bays and sands as golden as baklava – gets busy. Mercifully, when I visited in October after the so-hot high season, I felt as if I had its most perfect town to myself. Continue reading...",
-      "url": "https://www.theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026",
-      "canonicalUrl": "https://theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "A nine-year-old girl and two women, including a 44-year-old who is in a life-threatening condition, were taken to hospital after being injured on a carnival ride.",
+      "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544",
+      "canonicalUrl": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T07:00:31Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/96f8a5b6dbb435183cf5bb306e51b64aed0be0be/212_0_6010_4808/master/6010.jpg?width=140&quality=85&auto=format&fit=max&s=12cadf3178bd6fac6905ec8b30f5eabc",
+      "publishedAt": "2026-12-19T07:18:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-glasgow-carnival_7437085.jpg?20261219075237",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:22Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "f3e1d41b0e173c74471a",
+      "clusterId": "5fd4f9189a451aa5e6c8",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.68689
-    },
-    {
-      "id": "37583b55c36728f7711c256d",
-      "title": "Premier League matchday 16 odds: Arsenal vs Man Utd, Liverpool vs Spurs, Chelsea vs Aston Villa and more",
-      "translatedTitle": null,
-      "description": "Find the latest odds for Premier League games in matchday 16",
-      "url": "https://www.independent.co.uk/sport/premier-league-odds-matchday-16-man-city-man-utd-arsenal-liverpool-chelsea-tottenham-newcastle-leeds-b3104409.html",
-      "canonicalUrl": "https://independent.co.uk/sport/premier-league-odds-matchday-16-man-city-man-utd-arsenal-liverpool-chelsea-tottenham-newcastle-leeds-b3104409.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T07:30:41Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/17/11/01M9YNY38BYPC3WAB6M7BC77HH.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Sports",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:23Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "626ddce1310b283c7108",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.65487
-    },
-    {
-      "id": "1527425ddf760d5954b0079c",
-      "title": "TV tonight: can Michael Sheen pull off his big theatre project?",
-      "translatedTitle": null,
-      "description": "Cameras follow the Hollywood star as he attempts to bring the drama to Wales. Plus: get those sequins out for the Strictly final! Here’s what to watch this evening 8.10pm, BBC Four Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
-      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T06:15:28Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/7603ee925e199608174e7c77d60d2ec26b7fe892/901_436_3025_2421/master/3025.jpg?width=140&quality=85&auto=format&fit=max&s=30bc77ab6ec7ba7548c79b03cd59ca9e",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ab6ce80cea880ba23452",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.60327
+      "rankingScore": 5.30582
     },
     {
       "id": "121e18179e215b49407be740",
@@ -1161,15 +1192,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:22Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "0b7042170780f255c202",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.45389
+      "rankingScore": 5.09249,
+      "related": []
     },
     {
       "id": "d4f56e12b5ef4ac5bdadbfb0",
@@ -1191,15 +1222,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:22Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "cbffa146891074bd8c15",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.23189
+      "rankingScore": 4.91472,
+      "related": []
     },
     {
       "id": "dd64423101e140aebb2fa492",
@@ -1221,15 +1252,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:22Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "ebd714e0b7ff7609165d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.17685
+      "rankingScore": 4.87065,
+      "related": []
     },
     {
       "id": "185c89ec7c6c3e5859cef8ff",
@@ -1258,8 +1289,38 @@
       "clusterId": "fc2e9665b2be00cc46dc",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.14942
+      "rankingScore": 4.83075,
+      "related": []
+    },
+    {
+      "id": "1acd81aa1808a7cf277581ec",
+      "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+      "translatedTitle": null,
+      "description": "US defense secretary also took shots at trans rights and called university education ‘a scam’ Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements with an eccentric speech in which he boiled his worldview down to “bibles, babies, borders and bullets”. The US defense secretary’s alliterative distillation came in a speech at the Turning Point USA’s AmericaFest conference in Phoenix, where he was greeted by cheering adherents of Charlie Kirk, the late rig",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-19T00:42:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/49c477fbc3f14b7b2153aebc504095787747e762/475_0_5663_4531/master/5663.jpg?width=140&quality=85&auto=format&fit=max&s=915ee3585e40effea81b4ca51a68c287",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-19T12:18:21Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "dce0c563f010e0a3373d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.79544,
+      "related": []
     },
     {
       "id": "201aaead0975c432f967fcfa",
@@ -1288,16 +1349,16 @@
       "clusterId": "638e74e576e4cbcb52b6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.09415
+      "rankingScore": 4.78649,
+      "related": []
     },
     {
-      "id": "1acd81aa1808a7cf277581ec",
-      "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+      "id": "0b00ef3b1554afe55cea6b05",
+      "title": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
       "translatedTitle": null,
-      "description": "US defense secretary also took shots at trans rights and called university education ‘a scam’ Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements with an eccentric speech in which he boiled his worldview down to “bibles, babies, borders and bullets”. The US defense secretary’s alliterative distillation came in a speech at the Turning Point USA’s AmericaFest conference in Phoenix, where he was greeted by cheering adherents of Charlie Kirk, the late rig",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
-      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+      "description": "Odds of success are stacked against alpinist Jost Kobusch and some climbers worry about the risks involved Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter. Making the climb even harder, Kobusch won’t be aided by supplemental oxygen, and he will head up the rarely used, treacherous west ridge route. It is a perilous mission into extreme conditions up Everest’s 8,849 metres (29,032ft). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1306,19 +1367,19 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-19T00:42:54Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/49c477fbc3f14b7b2153aebc504095787747e762/475_0_5663_4531/master/5663.jpg?width=140&quality=85&auto=format&fit=max&s=915ee3585e40effea81b4ca51a68c287",
+      "publishedAt": "2026-12-19T00:15:21Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/a7a8930c66028a72804746e467e1899fad3d4ce4/0_374_1349_1078/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=be7b8df3de4d6c0befcbceba4c353931",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
+      "retrievedAt": "2026-12-19T12:18:21Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "dce0c563f010e0a3373d",
+      "clusterId": "2a46ff446dd52f82c9bc",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.08293,
+      "rankingScore": 4.76634,
       "related": []
     },
     {
@@ -1348,37 +1409,7 @@
       "clusterId": "75cc7b617edda661219f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.06621
-    },
-    {
-      "id": "0b00ef3b1554afe55cea6b05",
-      "title": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
-      "translatedTitle": null,
-      "description": "Odds of success are stacked against alpinist Jost Kobusch and some climbers worry about the risks involved Jost Kobusch is setting out to do what no mountaineer has achieved: climb Everest alone in winter. Making the climb even harder, Kobusch won’t be aided by supplemental oxygen, and he will head up the rarely used, treacherous west ridge route. It is a perilous mission into extreme conditions up Everest’s 8,849 metres (29,032ft). Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-19T00:15:21Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/a7a8930c66028a72804746e467e1899fad3d4ce4/0_374_1349_1078/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=be7b8df3de4d6c0befcbceba4c353931",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-19T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2a46ff446dd52f82c9bc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.04659,
+      "rankingScore": 4.76412,
       "related": []
     },
     {
@@ -1408,8 +1439,8 @@
       "clusterId": "12c7fe28e0b782ba533b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.99478
+      "rankingScore": 4.70692,
+      "related": []
     },
     {
       "id": "edf7f1b1e24d98ddf4f1d459",
@@ -1438,8 +1469,8 @@
       "clusterId": "1b484e52dd6071465d24",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.9528
+      "rankingScore": 4.6733,
+      "related": []
     },
     {
       "id": "4d1135d258674a3ee338fa8f",
@@ -1468,7 +1499,7 @@
       "clusterId": "f5938726e95875aa16ad",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.9388,
+      "rankingScore": 4.66209,
       "related": []
     },
     {
@@ -1498,7 +1529,7 @@
       "clusterId": "7631b0b1d323940e50ba",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.93867,
+      "rankingScore": 4.66199,
       "related": []
     }
   ]
