@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T00:18:23Z",
-  "lastAttemptAt": "2026-12-20T00:18:23Z",
-  "lastSuccessfulUpdate": null,
-  "status": "empty",
+  "generatedAt": "2026-12-20T04:18:39Z",
+  "lastAttemptAt": "2026-12-20T04:18:39Z",
+  "lastSuccessfulUpdate": "2026-12-20T04:18:39Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 0,
-  "publisherCount": 0,
+  "articleCount": 17,
+  "publisherCount": 3,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-20T00:18:22Z",
-      "lastSuccessAt": "2026-12-20T00:18:23Z",
-      "articlesRetrieved": 31,
-      "responseTimeMs": 569,
+      "lastAttemptAt": "2026-12-20T04:18:38Z",
+      "lastSuccessAt": "2026-12-20T04:18:38Z",
+      "articlesRetrieved": 32,
+      "responseTimeMs": 180,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-20T00:18:22Z",
-      "lastSuccessAt": "2026-12-20T00:18:23Z",
-      "articlesRetrieved": 142,
-      "responseTimeMs": 237,
+      "lastAttemptAt": "2026-12-20T04:18:38Z",
+      "lastSuccessAt": "2026-12-20T04:18:38Z",
+      "articlesRetrieved": 140,
+      "responseTimeMs": 224,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,24 +38,535 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-20T00:18:22Z",
-      "lastSuccessAt": "2026-12-20T00:18:23Z",
+      "lastAttemptAt": "2026-12-20T04:18:38Z",
+      "lastSuccessAt": "2026-12-20T04:18:38Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 563,
+      "responseTimeMs": 190,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-20T00:18:22Z",
-      "lastSuccessAt": "2026-12-20T00:18:23Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 503,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-20T04:18:38Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "6f22c1d491acbd76cd14e069",
+      "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
+      "translatedTitle": null,
+      "description": "Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T03:11:07Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/504b/live/6dea1980-fc14-11f1-b5bf-2ffb2826065f.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1c79240a0c6b7e0ee732",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.67664
+    },
+    {
+      "id": "305cbc45d453c278d8bed055",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "translatedTitle": null,
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c8r4g4v691xgo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T02:00:53Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "790b2425119afe838496",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.19652
+    },
+    {
+      "id": "28ffb6162ae3d67ae813a880",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "translatedTitle": null,
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:40:33Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "88fbfa39660e287dd7a0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.05771
+    },
+    {
+      "id": "a1dc91415c730fa142d807a7",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "translatedTitle": null,
+      "description": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T03:07:36Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "386c014895ecd213ea82",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.04993
+    },
+    {
+      "id": "6d5ae4ef3d1d839e6947e619",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "translatedTitle": null,
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:05:23Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "63db604d100a478e6c4d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.00011
+    },
+    {
+      "id": "a65165a6680dfdb8c788a8bc",
+      "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
+      "translatedTitle": null,
+      "description": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel.",
+      "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+      "canonicalUrl": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T01:55:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7129c177ae6dfc2ddf5a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.916
+    },
+    {
+      "id": "16a86c36afc7716308fb6f76",
+      "title": "When is the 2026 winter solstice, and what does it mean?",
+      "translatedTitle": null,
+      "description": "This year the winter solstice occurs on 21 December - but what does it mean?",
+      "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/cqx2xegw9n0no?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T03:20:28Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27e4/live/096cb580-ee36-11f1-9d3a-1beaa81e5006.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3b63fc2443f8735ec0fa",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.99461
+    },
+    {
+      "id": "3ffa730aed4a2ff0d0a53e2a",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "translatedTitle": null,
+      "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crgj3p62pw05o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T01:15:27Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "82287b54575d4134ba24",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.76675
+    },
+    {
+      "id": "08e7aa768fe6c1f877a68ae9",
+      "title": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
+      "translatedTitle": null,
+      "description": "Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.",
+      "url": "https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c623j3r4g120o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T01:06:55Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c37/live/ebd058d0-fbad-11f1-9e45-9b61e08bd868.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c70a68860f8e683f87ba",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.75214
+    },
+    {
+      "id": "1fa5a2d533c20c37978d2f67",
+      "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+      "translatedTitle": null,
+      "description": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+      "url": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cq702dgxz9wdo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:51:47Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01a4/live/08460d70-fa37-11f1-9ac5-d55a3ed42023.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a0c5b459184b5cc90c83",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.7265
+    },
+    {
+      "id": "0c2330be975c78e26fb0e373",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "translatedTitle": null,
+      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cjy5x549lenro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:49:44Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d9500a46775dd529b772",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.72306
+    },
+    {
+      "id": "35fda061f240fd4d1d2b4de5",
+      "title": "King breaks with tradition to deliver Christmas speech from Highgrove",
+      "translatedTitle": null,
+      "description": "The King has recorded his annual Christmas message from his private Highgrove home in Gloucestershire for the first time.",
+      "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973",
+      "canonicalUrl": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T03:19:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-king-charles-highgrove_7438019.jpg?20261220033815",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b8518b949999a62f6a2a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.72178
+    },
+    {
+      "id": "e581973fe142ca9aac48fb7b",
+      "title": "India's Kumar extends Asia record as Aspinall shines",
+      "translatedTitle": null,
+      "description": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:22:01Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7764/live/2ac06250-fbf0-11f1-867a-df84f06698d8.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "fe0493d4da1a92ec27d7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.67712
+    },
+    {
+      "id": "f39c6a1b7ec731c638b091cd",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "translatedTitle": null,
+      "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c933gxxexlkpo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:17:49Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2bce418dbf0cfb31dbf8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.67026
+    },
+    {
+      "id": "6b528b45d78cf675be620c69",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "translatedTitle": null,
+      "description": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:01:36Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "30ed65bfc3845c6fe485",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.64403
+    },
+    {
+      "id": "a44f1d6a00dfbd7150dc7b5a",
+      "title": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
+      "translatedTitle": null,
+      "description": "The restriction goes back decades but venue owners, musicians and club-goers are demanding the right to boogie When district officials earlier this year visited Ovantgarde, a basement music club in South Korea’s port city of Busan, they found tables and chairs cleared away and people on their feet. Within weeks, the venue was shut down. The offence? Letting customers dance. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:36:24Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ab329f2e3e08cc34bee408898f7308d2c3081b30/213_0_2133_1707/master/2133.jpg?width=140&quality=85&auto=format&fit=max&s=d27948b7f8ddd572b4bd2ea779a5f9d1",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "79560e5c8a9980c13305",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.43081
+    },
+    {
+      "id": "80919c52c368b687a6b58c4a",
+      "title": "Wet and windy start to week expected while Christmas Day 'somewhat uncertain'",
+      "translatedTitle": null,
+      "description": "More wind and rain is expected for much of the UK going into next week but forecasts for Christmas Day are \"somewhat uncertain\", according to the Met Office.",
+      "url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
+      "canonicalUrl": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-20T00:16:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-christmas-shopping_7438010.jpg?20261220004108",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-20T04:18:38Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0f6fcc57450bea36cee0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.3973
+    }
+  ]
 }
