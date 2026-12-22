@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T00:18:25Z",
-  "lastAttemptAt": "2026-12-22T00:18:25Z",
-  "lastSuccessfulUpdate": "2026-12-22T00:18:25Z",
-  "status": "partial",
+  "generatedAt": "2026-12-22T04:18:26Z",
+  "lastAttemptAt": "2026-12-22T04:18:26Z",
+  "lastSuccessfulUpdate": "2026-12-22T04:18:26Z",
+  "status": "current",
   "samplePreview": false,
-  "articleCount": 3,
-  "publisherCount": 2,
+  "articleCount": 32,
+  "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-22T00:18:24Z",
-      "lastSuccessAt": "2026-12-22T00:18:25Z",
-      "articlesRetrieved": 38,
-      "responseTimeMs": 317,
+      "lastAttemptAt": "2026-12-22T04:18:25Z",
+      "lastSuccessAt": "2026-12-22T04:18:25Z",
+      "articlesRetrieved": 40,
+      "responseTimeMs": 575,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-22T00:18:24Z",
-      "lastSuccessAt": "2026-12-22T00:18:25Z",
+      "lastAttemptAt": "2026-12-22T04:18:25Z",
+      "lastSuccessAt": "2026-12-22T04:18:25Z",
       "articlesRetrieved": 142,
-      "responseTimeMs": 417,
+      "responseTimeMs": 313,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,26 +38,297 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-22T00:18:24Z",
-      "lastSuccessAt": "2026-12-22T00:18:25Z",
+      "lastAttemptAt": "2026-12-22T04:18:25Z",
+      "lastSuccessAt": "2026-12-22T04:18:25Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 359,
+      "responseTimeMs": 495,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "failed",
-      "lastAttemptAt": "2026-12-22T00:18:24Z",
-      "lastSuccessAt": null,
-      "articlesRetrieved": 0,
-      "responseTimeMs": null,
-      "errorType": "RuntimeError",
-      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "status": "success",
+      "lastAttemptAt": "2026-12-22T04:18:25Z",
+      "lastSuccessAt": "2026-12-22T04:18:25Z",
+      "articlesRetrieved": 100,
+      "responseTimeMs": 605,
+      "errorType": null,
+      "errorMessage": null
     }
   ],
   "articles": [
+    {
+      "id": "9175c8a991f9958ef1da5f56",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "translatedTitle": null,
+      "description": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ckq66r34m9z0o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T01:35:15Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4022ba51c6c1f56d3aaf",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "f765ea859ae1c83076426719",
+          "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+          "translatedTitle": null,
+          "description": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+          "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+          "canonicalUrl": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+          "sourceName": "Sky News",
+          "sourceDomain": "news.sky.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-22T01:29:00Z",
+          "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-22T04:18:25Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "4022ba51c6c1f56d3aaf",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "us congress approves bill to tighten ai export controls amid nvidia turmoil"
+        }
+      ],
+      "rankingScore": 8.90147
+    },
+    {
+      "id": "9b2d1da515b2d6aa77b5dbbd",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "translatedTitle": null,
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6y88941pj2vo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T02:55:57Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "81589b89ef5a3f440725",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.64822
+    },
+    {
+      "id": "7b9860edca8bf5f298e43e36",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "translatedTitle": null,
+      "description": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the leg",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:55:45Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3626125367e665caeafb883a345898f66439429a/0_0_5433_4347/master/5433.jpg?width=140&quality=85&auto=format&fit=max&s=f59af01ebc52e8b54ae0d294c64c80b7",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "96e3cd02685a14cba302",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.14426
+    },
+    {
+      "id": "d4234f60f5191d1cc24d9983",
+      "title": "New 2027 rates for Universal Credit, state pension and PIP shared by DWP",
+      "translatedTitle": null,
+      "description": "Some benefits will see an above-inflation rise – while others remain frozen for another year",
+      "url": "https://www.independent.co.uk/news/uk/home-news/dwp-2027-benefits-pensions-universal-credit-pip-changes-b3106790.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/dwp-2027-benefits-pensions-universal-credit-pip-changes-b3106790.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:52:39Z",
+      "imageUrl": "https://static.independent.co.uk/2026/02/05/17/cbc56874d3d0cbc57fd36e3058d0463fY29udGVudHNlYXJjaGFwaSwxNzcwMzk1NzQ3-2.34653078.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b3466ef9e29053101105",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.04809
+    },
+    {
+      "id": "1f146c3553d0e5786cf65cf4",
+      "title": "Scientists hail ‘major step forward’ with jab that could halt dementia",
+      "translatedTitle": null,
+      "description": "Alzheimer’s is the most common form of dementia, making up 60 to 80 per cent of the almost one million dementia cases in the UK",
+      "url": "https://www.independent.co.uk/news/uk/home-news/alzheimers-dementia-jab-aro-mapt-uk-symptoms-b3106785.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/alzheimers-dementia-jab-aro-mapt-uk-symptoms-b3106785.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:37:14Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/17/13/17115954-a9b8496b-c6d9-4576-b41e-64ca00439d72.jpg?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4e6728c8948da9662533",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.01764
+    },
+    {
+      "id": "980694eff8752d354c830626",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "translatedTitle": null,
+      "description": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqlymmdy7djko?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:01:13Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9aa51a7c54f6fc9628dd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.99375
+    },
+    {
+      "id": "fb9b470b471c96f8023407dd",
+      "title": "Ukraine-Russia war latest: Kyiv claims destruction of another section of Putin’s prized Crimean Bridge",
+      "translatedTitle": null,
+      "description": "Strikes damage arch of crossing’s railway section and halt all remaining traffic",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+      "canonicalUrl": "https://independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:23:32Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/20/20/download..?width=1200&auto=webp&trim=0%2C1290%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "60764e34fd3f84063a6e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.99095
+    },
+    {
+      "id": "771402ba80b3fb3bce17d905",
+      "title": "Tagged offenders to be tracked 'within minutes' using new software",
+      "translatedTitle": null,
+      "description": "Criminals wearing electronic tags can now be pinpointed \"within minutes\" by probation officers, the justice secretary has announced.",
+      "url": "https://news.sky.com/story/tagged-offenders-to-be-tracked-within-minutes-using-new-software-13626659",
+      "canonicalUrl": "https://news.sky.com/story/tagged-offenders-to-be-tracked-within-minutes-using-new-software-13626659",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:56:00Z",
+      "imageUrl": "https://e3.365dm.com/26/10/1920x1080/skynews-electronic-bracelet_7386160.jpg?20261024203942",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0497981c1483cf47aca4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.81397
+    },
     {
       "id": "1f4ddb434e656860d0dd152f",
       "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
@@ -78,15 +349,405 @@
       "imageAlt": null,
       "category": "Technology",
       "topics": [],
-      "retrievedAt": "2026-12-22T00:18:25Z",
+      "retrievedAt": "2026-12-22T04:18:25Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "1b2dc0e0540d5b6ef24c",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.72469,
+      "related": []
+    },
+    {
+      "id": "730624318f8da49f65a2b7e4",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "translatedTitle": null,
+      "description": "North Korean leader Kim Jong Un called for a further expansion of his country’s nuclear forces and vowed to resist outside attempts to undermine its “strategic position” as a nuclear weapons state",
+      "url": "https://www.independent.co.uk/news/kim-jong-un-south-korea-pyongyang-korean-central-news-agency-seoul-b3106769.html",
+      "canonicalUrl": "https://independent.co.uk/news/kim-jong-un-south-korea-pyongyang-korean-central-news-agency-seoul-b3106769.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:53:16Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/15/00/Koreas_Tensions_29221.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bbc866a1c812744611dd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.50639
+      "rankingScore": 6.71935
+    },
+    {
+      "id": "d667ae315a1f3b420424b850",
+      "title": "The extra amount Brits drink during festive period – as experts issue Christmas alcohol warning",
+      "translatedTitle": null,
+      "description": "A study of more than 14,000 adults found alcohol consumption peaked between Christmas Eve and Boxing Day, and again on New Year’s Eve",
+      "url": "https://www.independent.co.uk/news/uk/home-news/christmas-alcohol-units-hangover-symptoms-b3106582.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/christmas-alcohol-units-hangover-symptoms-b3106582.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:01:22Z",
+      "imageUrl": "https://static.independent.co.uk/2025/11/28/10/17/iStock-2235128449.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "614266339f51256c7169",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.63399
+    },
+    {
+      "id": "baa0723a6dd611ccf4d49122",
+      "title": "MPs call for low-income households to receive further £250 to cover energy bills",
+      "translatedTitle": null,
+      "description": "MPs have called for another £150 for households receiving the warm home discount and a further £100 for those on pre-payment meters.",
+      "url": "https://www.independent.co.uk/news/business/government-mps-b3106758.html",
+      "canonicalUrl": "https://independent.co.uk/news/business/government-mps-b3106758.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:01:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/22/00/36e8f08fd24109994a61780b27d690acY29udGVudHNlYXJjaGFwaSwxNzk3OTM2ODg4-2.22381837.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c0a2492904c70ee8c45b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.6334
+    },
+    {
+      "id": "4d91574d423c625968103d7e",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "translatedTitle": null,
+      "description": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crlyy43184q7o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:30:59Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/c675b1c0-fda1-11f1-abaf-b5bc6383ddef.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ebeb7f803452d7ee0593",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.01542
+    },
+    {
+      "id": "74d1201e9b10446724298546",
+      "title": "The Papers: 'He has broken me' and 'Silence isn't an option'",
+      "translatedTitle": null,
+      "description": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
+      "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw077e72y5mxo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:04:51Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c1c/live/862ef8a0-fdb1-11f1-ab39-9f464ff9aaaa.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4a21dbbeb7f54dd782b5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.96509
+    },
+    {
+      "id": "745b036f9d55d9c5b826d722",
+      "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+      "translatedTitle": null,
+      "description": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6kggmmjzrkdo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T02:57:03Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7c75bebb04f568bf46fa",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.9503
+    },
+    {
+      "id": "1c8a04093d121acf15f71aa4",
+      "title": "Why has China cancelled Dune: Part Three events? Dalai Lama row explained",
+      "translatedTitle": null,
+      "description": "Dune costume designer Jacqueline West said she took inspiration from the Dalai Lama’s robes when designing Paul Atreides’ outfits for the third film",
+      "url": "https://www.independent.co.uk/arts-entertainment/films/news/dune-3-china-cancelled-dalai-lama-b3106793.html",
+      "canonicalUrl": "https://independent.co.uk/arts-entertainment/films/news/dune-3-china-cancelled-dalai-lama-b3106793.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T04:17:26Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/19/10/Awards_Season_83_81.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0728b8e31a60c0312db4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.74795
+    },
+    {
+      "id": "b5646fbfcf542ccf3c813f75",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "translatedTitle": null,
+      "description": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwlym70y08n7o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T01:03:42Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2c70c87fa3a123d2857a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.74702
+    },
+    {
+      "id": "f9b515b8ae8448d01be23175",
+      "title": "Rain and wind forecast ahead of mild Christmas Day",
+      "translatedTitle": null,
+      "description": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
+      "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/cklyyl7pg2lro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:56:38Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a792/live/5423b1c0-fd5c-11f1-bba1-1dc7aaef0ea9.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "17c5b4ff1dbba2fc2942",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.73504
+    },
+    {
+      "id": "dbcabb73cc1fd7ebf24a2c7c",
+      "title": "Why I'm choosing to spend Christmas alone",
+      "translatedTitle": null,
+      "description": "From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ckd71r7lqdjxo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:50:11Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/251e/live/01447d90-ef1a-11f1-be7b-cbbb60768047.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0f6f7b7c849eed42d3f1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.72417
+    },
+    {
+      "id": "dd6f5c2454bfe3dfba2f4c7f",
+      "title": "New York City parents get a free night off just before the holidays",
+      "translatedTitle": null,
+      "description": "New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwlym7jzjx0ro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:48:32Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2bc/live/2a15d1f0-f7f4-11f1-955c-975520b26ff2.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4059789b5f993c01a30e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.7214
+    },
+    {
+      "id": "f89555987c6f5433822d3437",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "translatedTitle": null,
+      "description": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c8n500k4694wo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:41:08Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b0/live/6449cfb0-fa07-11f1-9bd3-41cc38a77406.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ada3534650105e2ed4e1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.70903
+    },
+    {
+      "id": "7ba53c35ff329f281b37ad1b",
+      "title": "Charlie Sheen makes public plea to Jon Cryer after Two and a Half Men falling out",
+      "translatedTitle": null,
+      "description": "The two have not connected in recent years despite appearing in the same documentary",
+      "url": "https://www.independent.co.uk/arts-entertainment/tv/news/charlie-sheen-jon-cryer-two-and-a-half-men-b3106789.html",
+      "canonicalUrl": "https://independent.co.uk/arts-entertainment/tv/news/charlie-sheen-jon-cryer-two-and-a-half-men-b3106789.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T03:50:08Z",
+      "imageUrl": "https://static.independent.co.uk/2025/09/05/10/09/Charlie-Sheen-and-Jon-Cryer.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4f95e8b12f21e63f87d2",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.69309
     },
     {
       "id": "9e1bed77f617aa282da5627b",
@@ -108,7 +769,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-22T00:18:25Z",
+      "retrievedAt": "2026-12-22T04:18:25Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -116,7 +777,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.44008
+      "rankingScore": 5.65564
     },
     {
       "id": "5008d18e3f8d1d23afbd1b27",
@@ -138,7 +799,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-22T00:18:25Z",
+      "retrievedAt": "2026-12-22T04:18:25Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -146,7 +807,247 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.08531
+      "rankingScore": 5.65182
+    },
+    {
+      "id": "5a3fa8adb24b6a15e3292401",
+      "title": "My family is facing a leaner Christmas this year. There will be less under the tree but plenty of celebration | Myke Bartlett",
+      "translatedTitle": null,
+      "description": "We’ve shortened the usual post-yuletide holiday and cancelled another in January. The required fuel alone has gone from minor splurge to mortgage risk In our household, Christmas has always been an exercise in excess. So it was as a child and so it is as an adult, where we parents year-on-year find ourselves still wrapping presents at 2am in the knowledge we will soon be woken by ungrateful youngsters demanding to open them. Likewise, one of my chief memories of childhood Christmases is that of",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/australia-cost-of-living-christmas-groceries-fuel-interest-rates",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/22/australia-cost-of-living-christmas-groceries-fuel-interest-rates",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T02:00:50Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/0ce3af823d20d82bd354ec53fc05d4fac38dd76e/1213_0_6037_4833/master/6037.jpg?width=140&quality=85&auto=format&fit=max&s=524cc0f0d985c363616023a6aee1d0e8",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "15d959f694b6b698485e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57681
+    },
+    {
+      "id": "8f87c4c8f1f1cd769fc5ecb6",
+      "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+      "translatedTitle": null,
+      "description": "A former U.S. ambassador has agreed to give up his American citizenship after decades of spying for Cuba",
+      "url": "https://www.independent.co.uk/news/cuba-miami-cia-havana-fbi-b3106780.html",
+      "canonicalUrl": "https://independent.co.uk/news/cuba-miami-cia-havana-fbi-b3106780.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T02:35:26Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/22/02/Former_Ambassador_Cuba_Spying_32438.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e426d25ce81958bfd21e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.54987
+    },
+    {
+      "id": "1c786a3da2ff164d4e3d23eb",
+      "title": "Research says China's labor programs in Tibet use coercion",
+      "translatedTitle": null,
+      "description": "New research suggests Chinese authorities have used coercive measures to move Tibetan farmers and herders into wage work",
+      "url": "https://www.independent.co.uk/news/tibet-research-china-chinese-washington-b3106775.html",
+      "canonicalUrl": "https://independent.co.uk/news/tibet-research-china-chinese-washington-b3106775.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T01:26:48Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/22/01/China_Tibet_Labor_88994.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Science & Health",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5d2dd11fd2c350073edd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.42673
+    },
+    {
+      "id": "c23a4bed756996070e6e949c",
+      "title": "Judge orders release of woman arrested on the jet bridge at Seattle’s airport",
+      "translatedTitle": null,
+      "description": "A federal judge has ordered the release of a woman who has been held in immigration detention since she and her father were arrested by agents on a crowded jet bridge at Seattle-Tacoma International Airport one month ago",
+      "url": "https://www.independent.co.uk/news/seattle-california-alaska-airlines-b3106774.html",
+      "canonicalUrl": "https://independent.co.uk/news/seattle-california-alaska-airlines-b3106774.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T01:25:10Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/22/01/Washington_Extreme_Weather_59628.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1550c8f7eff7e15223ab",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.42389
+    },
+    {
+      "id": "e2bc2d5a292a8cde11533bc6",
+      "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
+      "translatedTitle": null,
+      "description": "Thousands of Kaiser Permanente nurses in California have begun a 48-hour strike over concerns about artificial intelligence in the workplace",
+      "url": "https://www.independent.co.uk/news/northern-california-los-angeles-nurses-b3106772.html",
+      "canonicalUrl": "https://independent.co.uk/news/northern-california-los-angeles-nurses-b3106772.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T01:08:54Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/22/01/Kaiser_Nurses_Strike_53348.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "82a2218f218f47434e74",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.39588
+    },
+    {
+      "id": "ec85c991f3add7d4256f5026",
+      "title": "Stephen Miller’s White House reign is a ‘s***show’ and he is only focused on immigration, insiders reveal",
+      "translatedTitle": null,
+      "description": "Current and former officials say the new chief of staff failed to intervene when Trump and JD Vance personally lobbied Nvidia’s board to reinstate Jensen Huang",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/stephen-miller-trump-white-house-chaos-b3106751.html",
+      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/stephen-miller-trump-white-house-chaos-b3106751.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:58:19Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/14/15/2309221650..?width=1200&auto=webp&trim=0%2C2%2C0%2C2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3db0372528149614adef",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.37788
+    },
+    {
+      "id": "88684d3cb74c0627439bd13e",
+      "title": "MPs call for extra £250 payment to cover soaring energy bills",
+      "translatedTitle": null,
+      "description": "From next month, a typical household paying for gas and electricity by direct debit will see its annual bill rise to £2,166",
+      "url": "https://www.independent.co.uk/news/uk/home-news/energy-price-cap-bill-warm-home-discount-b3106537.html",
+      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/energy-price-cap-bill-warm-home-discount-b3106537.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:01:30Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/17/00/6342d555ca9294db0f7623bcba456ee5Y29udGVudHNlYXJjaGFwaSwxNzk3NTEzODg2-2.86494485.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9e248691627eb4e6f4b4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.28421
+    },
+    {
+      "id": "ca7c1f715b1c46d8b7ba0aaf",
+      "title": "Barclays sees ‘return’ of the tracker mortgage in 2026",
+      "translatedTitle": null,
+      "description": "Tracker products made up 12.7% of Barclays mortgage completions from January to November 2026, the bank said.",
+      "url": "https://www.independent.co.uk/money/barclays-bank-of-england-mortgages-b3106757.html",
+      "canonicalUrl": "https://independent.co.uk/money/barclays-bank-of-england-mortgages-b3106757.html",
+      "sourceName": "The Independent",
+      "sourceDomain": "independent.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-22T00:01:00Z",
+      "imageUrl": "https://static.independent.co.uk/2026/12/22/00/fafb1be442e395dabf075c00195bd36dY29udGVudHNlYXJjaGFwaSwxNzk3OTQ4NTU4-2.38488390.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-22T04:18:25Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "29e73d86b8cff112e2f7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.2834
     }
   ]
 }
