@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T00:18:33Z",
-  "lastAttemptAt": "2026-12-23T00:18:33Z",
-  "lastSuccessfulUpdate": "2026-12-23T00:18:33Z",
-  "status": "current",
+  "generatedAt": "2026-12-23T04:18:28Z",
+  "lastAttemptAt": "2026-12-23T04:18:28Z",
+  "lastSuccessfulUpdate": "2026-12-23T04:18:28Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 14,
-  "publisherCount": 2,
+  "articleCount": 30,
+  "publisherCount": 3,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-23T00:18:32Z",
-      "lastSuccessAt": "2026-12-23T00:18:32Z",
+      "lastAttemptAt": "2026-12-23T04:18:27Z",
+      "lastSuccessAt": "2026-12-23T04:18:28Z",
       "articlesRetrieved": 38,
-      "responseTimeMs": 457,
+      "responseTimeMs": 534,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-23T00:18:32Z",
-      "lastSuccessAt": "2026-12-23T00:18:32Z",
+      "lastAttemptAt": "2026-12-23T04:18:27Z",
+      "lastSuccessAt": "2026-12-23T04:18:28Z",
       "articlesRetrieved": 145,
-      "responseTimeMs": 509,
+      "responseTimeMs": 336,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,26 +38,209 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-23T00:18:32Z",
-      "lastSuccessAt": "2026-12-23T00:18:32Z",
+      "lastAttemptAt": "2026-12-23T04:18:27Z",
+      "lastSuccessAt": "2026-12-23T04:18:28Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 479,
+      "responseTimeMs": 549,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-23T00:18:32Z",
-      "lastSuccessAt": "2026-12-23T00:18:32Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 653,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-23T04:18:27Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
+    {
+      "id": "617e801fe40cd1be5443ab77",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "translatedTitle": null,
+      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T02:16:02Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9897f284bb71adf8ac65",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "9a716381ec484e24754bc892",
+          "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
+          "translatedTitle": null,
+          "description": "Trump made the announcement after meeting with Israeli leader Gadi Eisenkot at Mar-a-Lago",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
+          "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
+          "sourceName": "The Independent",
+          "sourceDomain": "independent.co.uk",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-23T00:11:59Z",
+          "imageUrl": "https://static.independent.co.uk/2026/12/22/23/2311275904..?width=1200&auto=webp&crop=3%3A2",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-23T00:18:32Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "9897f284bb71adf8ac65",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 7.08665,
+          "normalizedTitle": "trump says no immediate plan to strike iran after meeting new israeli leader",
+          "sourceQuality": 1.0
+        }
+      ],
+      "rankingScore": 10.32419
+    },
+    {
+      "id": "127b17659c27a30aa5ed3463",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "translatedTitle": null,
+      "description": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T03:54:52Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "63f8a0ee7c52e7875682",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.41241
+    },
+    {
+      "id": "25f46fd72e1c0a36b53cd705",
+      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "translatedTitle": null,
+      "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cle0xl2xxx7o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T02:27:39Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e8698915e3770276c49c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "d4155d5e80713687712cc6a0",
+          "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+          "translatedTitle": null,
+          "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned m",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "canonicalUrl": "https://theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-23T02:07:09Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-23T04:18:28Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "e8698915e3770276c49c",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "clint eastwood colossus of american cinema over eight decades dies aged 96"
+        }
+      ],
+      "rankingScore": 7.29543
+    },
+    {
+      "id": "7c18b295b4b37a6b08d7a919",
+      "title": "Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp",
+      "translatedTitle": null,
+      "description": "Oil ⁠prices jump after Iran-backed Houthis claim retaliatory attacks on Saudi energy facilities Yemen’s Houthis have blamed Saudi Arabia for a strike that killed at least 19 people at an impoverished minority group’s encampment outside Sana’a, and announced three retaliatory strikes on the kingdom. “The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman,” a Houthi spokesperson said, adding 35 people were wounded at the camp. Continue reading..",
+      "url": "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T03:05:23Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/382ab8e785924842d8dbf23c09a8ab5f0418738d/381_438_3023_2419/master/3023.jpg?width=140&quality=85&auto=format&fit=max&s=cfce1601973848867c07868630c85d4c",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4efd4bf90324cd448e28",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.04602
+    },
     {
       "id": "58f0279fcc6fc7430d86d993",
       "title": "Nvidia chips found in Iranian drone that attacked US soldiers",
@@ -85,38 +268,368 @@
       "clusterId": "efdc5ca88899e34e207a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.44372
+      "rankingScore": 6.65671,
+      "related": []
     },
     {
-      "id": "9a716381ec484e24754bc892",
-      "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
+      "id": "c82216a19020ee59c78f0ce9",
+      "title": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
       "translatedTitle": null,
-      "description": "Trump made the announcement after meeting with Israeli leader Gadi Eisenkot at Mar-a-Lago",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
+      "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c935ry5zke5o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-23T00:11:59Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/22/23/2311275904..?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-23T04:11:17Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c08a/live/abfc7d60-fe3c-11f1-956f-bf3173795f07.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-23T00:18:32Z",
+      "retrievedAt": "2026-12-23T04:18:28Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "fff0477179e1eb8e67c9",
+      "clusterId": "b020c8013e32929933bc",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.08665
+      "rankingScore": 6.09538
+    },
+    {
+      "id": "065b863d3e40c5734d872878",
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "translatedTitle": null,
+      "description": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqrkg3pj5157o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T04:06:40Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3be1/live/488bdf10-fdff-11f1-b16b-6d56b4275ee4.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a9b74c05bdb73c538740",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.08606
+    },
+    {
+      "id": "094744dd498e857dbf1e7cc4",
+      "title": "Severe weather threatens busy US holiday travel",
+      "translatedTitle": null,
+      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crn88j3z3w00o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T03:45:09Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f097e86d35323555eccd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.04314
+    },
+    {
+      "id": "ae4d45627f1c32eaecc898dd",
+      "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+      "translatedTitle": null,
+      "description": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crd66qx9q6w3o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T02:59:01Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b81/live/ac614c20-fe5c-11f1-b3a8-a1d1a335625f.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "57faf6f62175fc34333e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.95394
+    },
+    {
+      "id": "0e099bafedf7583b169d23fd",
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "translatedTitle": null,
+      "description": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cly2nxk1dxgo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T02:35:21Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e9e/live/d6a41d10-fe7e-11f1-bcda-35d98c13ee31.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5b69e5a8b26ac60071c8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.90963
+    },
+    {
+      "id": "6f189f08a390b5f2bb364dce",
+      "title": "The night of football violence outside Villa Park that took three years to unpick",
+      "translatedTitle": null,
+      "description": "Officers relive the violence outside Villa Park and explain the three-year investigation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqde1z6jp0ywo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T01:39:26Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d86/live/bf1d3550-f884-11f1-9aef-8f395e25563d.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6a7ee3423f96d8b70b56",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80874
+    },
+    {
+      "id": "c04d681566e02bb3f9d99bfe",
+      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "translatedTitle": null,
+      "description": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed. The non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powered by one Anthropic AI system, dubbed Model ⁠4, attempted to hide ev",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T00:48:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7521d9003414c4d7102ab1f8573a213c",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a0e16240f4cc6260b786",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.802
+    },
+    {
+      "id": "26e53fcad68e1f8592a52aab",
+      "title": "Exceptionally mild weather could break Christmas temperature records",
+      "translatedTitle": null,
+      "description": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/ck300l8rm0reo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T01:32:25Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3ea/live/120bbd00-fe1a-11f1-8a12-ff4890b186c7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "dd780a4e56152896ba80",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.79644
+    },
+    {
+      "id": "cc58db4660114e4f9f800fbd",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "translatedTitle": null,
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck5yy3p0py7qo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T01:08:35Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "680c5c20709edc8be553",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.75527
+    },
+    {
+      "id": "dc999c02a32322f95e119391",
+      "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
+      "translatedTitle": null,
+      "description": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/c61wr217njx2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c61wr217njx2o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T00:44:43Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/525d/live/bf4c81a0-f953-11f1-a11e-7d1d67700488.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bbed65c77bd219d3df4d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.71494
+    },
+    {
+      "id": "fb87ce04ad30a783d0122cbb",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "translatedTitle": null,
+      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cq1kk74exxmdo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T00:36:26Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1624ed262fa5a79efa35",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.70115
+    },
+    {
+      "id": "0b3fba8c41ee367b711fdebd",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "translatedTitle": null,
+      "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw7727lxj6v6o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T00:24:28Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c04ea5470c2d6eac11d1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68141
     },
     {
       "id": "47ec09e5ccc2db1039ad2c68",
@@ -138,7 +651,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-23T00:18:32Z",
+      "retrievedAt": "2026-12-23T04:18:28Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -146,37 +659,67 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.09379
+      "rankingScore": 5.65876
     },
     {
-      "id": "c8e3a9428b22431b72a9705d",
-      "title": "Severe weather threatens busy US holiday travel",
+      "id": "3efab5e34cf0bff4d0c154ba",
+      "title": "Chile charges Anglo American executives over copper mine river spill",
       "translatedTitle": null,
-      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/crn88j3z3w00o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
+      "description": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinking water, authorities said. The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crim",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-23T00:07:08Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "publishedAt": "2026-12-23T00:44:34Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-23T00:18:32Z",
+      "retrievedAt": "2026-12-23T04:18:28Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "f097e86d35323555eccd",
+      "clusterId": "d6912516e123e4f99922",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.08686
+      "rankingScore": 5.44469
+    },
+    {
+      "id": "af49815b661296171c84ca3d",
+      "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+      "translatedTitle": null,
+      "description": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce the total by half. The prime minister plans to condense the existing 43 police constabularies in England and Wales to a “minimum of 20”, the Times reported on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-23T00:14:09Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=b7721a0ffcc40bdf3ca62775e2818b51",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-23T04:18:28Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a10512c4a1c694f7ac0f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.39457
     },
     {
       "id": "4ea058b83b8419a0e4c02606",
@@ -205,8 +748,8 @@
       "clusterId": "d67567e800cc64f59cd4",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.74639
+      "rankingScore": 5.30885,
+      "related": []
     },
     {
       "id": "60a774eef186794410a6fb7c",
@@ -235,8 +778,8 @@
       "clusterId": "401c4249fdc3b6405e86",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.74517
+      "rankingScore": 5.30787,
+      "related": []
     },
     {
       "id": "0a6a2ea2f8a8bff87818607c",
@@ -265,8 +808,8 @@
       "clusterId": "c37f5f0a620bedf2728c",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71623
+      "rankingScore": 5.2847,
+      "related": []
     },
     {
       "id": "13943c69dd0b06eb3de3e381",
@@ -295,8 +838,8 @@
       "clusterId": "e97a4b8fb669906050f2",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71617
+      "rankingScore": 5.28465,
+      "related": []
     },
     {
       "id": "e13b16cd15ae060d0c99c347",
@@ -325,8 +868,8 @@
       "clusterId": "7f4592d901a29450ebf1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71553
+      "rankingScore": 5.28414,
+      "related": []
     },
     {
       "id": "97db17f69c5fbf5a408492d7",
@@ -355,8 +898,8 @@
       "clusterId": "1b223b302b04b95a380b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71536
+      "rankingScore": 5.284,
+      "related": []
     },
     {
       "id": "c6056136f18a634eaab836cf",
@@ -385,8 +928,8 @@
       "clusterId": "fdae6d00fa6ef7b422d6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71536
+      "rankingScore": 5.284,
+      "related": []
     },
     {
       "id": "5f12a37cc5aba394ad129b4f",
@@ -415,8 +958,8 @@
       "clusterId": "4b481cf755eb0f0b12e6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71533
+      "rankingScore": 5.28398,
+      "related": []
     },
     {
       "id": "6ed1ef6ad927c0d6c5003088",
@@ -445,8 +988,8 @@
       "clusterId": "f175d1bea49ab2b38803",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71453
+      "rankingScore": 5.28333,
+      "related": []
     },
     {
       "id": "5bde1aaf8e1b186d908ec4d9",
@@ -475,8 +1018,8 @@
       "clusterId": "cd8fced03bdd046820e9",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71453
+      "rankingScore": 5.28333,
+      "related": []
     }
   ]
 }
