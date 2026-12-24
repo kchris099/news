@@ -4,10 +4,10 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T12:18:26Z",
-  "lastAttemptAt": "2026-12-24T12:18:26Z",
-  "lastSuccessfulUpdate": "2026-12-24T12:18:26Z",
-  "status": "current",
+  "generatedAt": "2026-12-24T16:18:24Z",
+  "lastAttemptAt": "2026-12-24T16:18:24Z",
+  "lastSuccessfulUpdate": "2026-12-24T16:18:24Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,10 +16,10 @@
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-24T12:18:25Z",
-      "lastSuccessAt": "2026-12-24T12:18:25Z",
-      "articlesRetrieved": 39,
-      "responseTimeMs": 524,
+      "lastAttemptAt": "2026-12-24T16:18:23Z",
+      "lastSuccessAt": "2026-12-24T16:18:24Z",
+      "articlesRetrieved": 36,
+      "responseTimeMs": 558,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-24T12:18:25Z",
-      "lastSuccessAt": "2026-12-24T12:18:25Z",
-      "articlesRetrieved": 146,
-      "responseTimeMs": 350,
+      "lastAttemptAt": "2026-12-24T16:18:23Z",
+      "lastSuccessAt": "2026-12-24T16:18:23Z",
+      "articlesRetrieved": 144,
+      "responseTimeMs": 255,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-24T12:18:25Z",
-      "lastSuccessAt": "2026-12-24T12:18:25Z",
+      "lastAttemptAt": "2026-12-24T16:18:23Z",
+      "lastSuccessAt": "2026-12-24T16:18:23Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 552,
+      "responseTimeMs": 418,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-24T12:18:25Z",
-      "lastSuccessAt": "2026-12-24T12:18:25Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 593,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-24T16:18:23Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
@@ -62,7 +62,7 @@
       "id": "9b0ca3d6c4f6d206ee59a1c0",
       "title": "Russia summons former UK defence secretary Ben Wallace to military court",
       "translatedTitle": null,
-      "description": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponents UK politics live – latest updates Former defence secretary, Sir Ben Wallace, said he has been told he was scheduled to appear in a court in Moscow on Thursday, in what he described as a “desperate” tactic by Russia to try to intimidate its opponents. An email sent to him by a Russian lawyer informed the former Conservative MP that the court hearing was due to occur in the second w",
+      "description": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponents UK politics live – latest updates The former defence secretary Sir Ben Wallace said he had been told that he was scheduled to appear in a court in Moscow on Thursday, in what he described as a “desperate” tactic by Russia to try to intimidate its opponents. An email sent to him by a Russian lawyer informed the former Conservative MP that the court hearing was due to occur in the s",
       "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
       "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
       "sourceName": "The Guardian",
@@ -78,13 +78,14 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "86e225d902f65490716e",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 9.68292,
       "related": [
         {
           "id": "c9dd021c241053dcfd2862d0",
@@ -147,69 +148,7 @@
           "normalizedTitle": "sir ben wallace told he is set to appear in a russian court today sky news understands",
           "sourceQuality": 1.0
         }
-      ],
-      "rankingScore": 10.0667
-    },
-    {
-      "id": "55f588f0fcfb74573aa85a9f",
-      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-      "translatedTitle": null,
-      "description": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks despite claims from Moscow that Kyiv broke the first 48-hour truce by launching hundreds of drone and artillery attacks. The first of the three US-brokered ceasefires came into effect at 11",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T10:10:38Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=845d25b252622c10bf7e7eb0c184fdc1",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "63534f0f52db90c5feda",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "6b6360438cb2d4ed4c73b3af",
-          "title": "A US-brokered Christmas truce begins between Russia and Ukraine",
-          "translatedTitle": null,
-          "description": "Ukrainians are marking Christmas Eve under a two-day U.S. brokered ceasefire with Russia as cities recover from a deadly missile and drone attack hours before it began",
-          "url": "https://www.independent.co.uk/news/ukraine-russia-moscow-donald-trump-kyiv-b3108079.html",
-          "canonicalUrl": "https://independent.co.uk/news/ukraine-russia-moscow-donald-trump-kyiv-b3108079.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T10:23:03Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/24/10/Russia_Ukraine_War_54_3.jpg?width=1200&auto=webp&crop=3%3A2",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "63534f0f52db90c5feda",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "a us brokered christmas truce begins between russia and ukraine"
-        }
-      ],
-      "rankingScore": 9.69428
+      ]
     },
     {
       "id": "b4c0d9ee34eb8e75be39f315",
@@ -226,12 +165,12 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T12:04:53Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-24T12:52:12Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:24Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -271,218 +210,7 @@
           "sourceQuality": 1.0
         }
       ],
-      "rankingScore": 8.83234
-    },
-    {
-      "id": "ff3e0dd40568dac2c125900c",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "translatedTitle": null,
-      "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/ckgjj77x61neo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:15:33Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "608a74fa60f256dd0519",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.68535
-    },
-    {
-      "id": "d92797b7127553475eca20d6",
-      "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
-      "translatedTitle": null,
-      "description": "Humanitarian supplies reaching territory are far below agreed minimum thresholds Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory. That 20-point agreement the US president brokered in October 2025 specifies Israel must allow a minimum of 600 trucks of aid and commercial goods into the territory each day, or an average 4,200 trucks a week. Continue reading...",
-      "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
-      "canonicalUrl": "https://theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T10:28:57Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/c1da532ef7528780d67a6727b100da5977757b2a/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=6bf68d91323fc03fd664a83e20c0c603",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f8608c2332dabfb4b4d2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.3277
-    },
-    {
-      "id": "9aeae949df5ed77c251bfa16",
-      "title": "Christmas Eve TV: Miranda Hart’s games night is such fun",
-      "translatedTitle": null,
-      "description": "Tom Allen and Guz Khan join her for a Victorian knees-up. Plus: Martin Freeman stars in a spooky Dickens adaptation from Mark Gatiss. Here’s what to watch this evening 9.30pm, BBC One Miranda Hart playing parlour games with her celebrity friends? Such fun! The comedian invites Tom Allen, Katherine Ryan, Guz Khan, Kerry Godliman and former sitcom buddy Sarah Hadland to Victorian antics in her festive mansion. With the Rev Richard Coles by her side, it’s set to be a hoot. Hollie Richardson Continu",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
-      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T06:20:53Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/9302b2fe5d647840324de040aad3e2c3305e5151/357_0_3570_2856/master/3570.jpg?width=140&quality=85&auto=format&fit=max&s=c24891b457c3d79632722339362632da",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "df03af0ce19fa4cc8529",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 7.96978,
-      "related": [
-        {
-          "id": "3624e70565856a340a94f2a1",
-          "title": "The best TV shows to watch on Christmas Eve 2026",
-          "translatedTitle": null,
-          "description": null,
-          "url": "https://www.independent.co.uk/bulletin/culture/christmas-eve-2026-tv-guide-watch-b3108106.html",
-          "canonicalUrl": "https://independent.co.uk/bulletin/culture/christmas-eve-2026-tv-guide-watch-b3108106.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T12:07:06Z",
-          "imageUrl": "https://static.independent.co.uk/2026/11/23/15/39/581538.jpeg?width=1200&auto=webp&trim=0%2C8%2C97%2C0",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "df03af0ce19fa4cc8529",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "the best tv shows to watch on christmas eve 2026"
-        },
-        {
-          "id": "19f7bd429efa80dd257d5a16",
-          "title": "The best of the long read in 2026",
-          "translatedTitle": null,
-          "description": "Our 20 favourite pieces of in-depth reporting, essays and profiles from the year After his mother died, Otto became convinced he’d been wronged by the forensic investigators – and that one of them was a fraud. The truth was even stranger Continue reading...",
-          "url": "https://www.theguardian.com/news/2026/dec/24/the-best-of-the-long-read-in-2026",
-          "canonicalUrl": "https://theguardian.com/news/2026/dec/24/the-best-of-the-long-read-in-2026",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T05:00:52Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/8c88e0108aac10fb1c617599d6cb084378d0489e/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=90848328cea8b23a64198ebf81cc2ac9",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "df03af0ce19fa4cc8529",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "the best of the long read in 2026"
-        }
-      ]
-    },
-    {
-      "id": "b02c0edfe7da0258c070e865",
-      "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-      "translatedTitle": null,
-      "description": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis sparked by the Iran war intensifies. Four former Bank of England policymakers told the Guardian that consumers tightening their belts in response to the damage to their finances would drag down economic growth in the first half of 2027. Conti",
-      "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-      "canonicalUrl": "https://theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T06:00:53Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/d3d8d64d7eb06d025646776c89c30fa9fb5fdf20/22_0_2916_2333/master/2916.jpg?width=140&quality=85&auto=format&fit=max&s=b44875e3bf0ed460c7823d5f65d3da16",
-      "imageAlt": null,
-      "category": "Business",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "6045517ba592f11d6cfa",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 7.8908,
-      "related": []
-    },
-    {
-      "id": "39bb5ef97ebb158e7647d38f",
-      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-      "translatedTitle": null,
-      "description": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight listed oil companies – including Shell and the US giant ExxonMobil – are likely to report profits of $218bn for 2026, more than double the $104bn made in 2025 when oil markets recorded their steepest annual fall since the",
-      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "canonicalUrl": "https://theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T07:00:55Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/ae268c045247b0d1c7040c9df0ee085080baf8aa/909_196_4499_3601/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=825b8e25ab00675e80e2e5718ee06eee",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T08:18:24Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "7350edb6298a3b92b1c2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 7.88944,
-      "related": []
+      "rankingScore": 8.47754
     },
     {
       "id": "03580f79caa487aa84568abc",
@@ -504,14 +232,44 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:24Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "c4bc1d53475bdcb08dd8",
+      "clusterId": "1c4cf50f9fb69086889b",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
+        {
+          "id": "c779bd35efe7e03a3e94b135",
+          "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+          "translatedTitle": null,
+          "description": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis. Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson to",
+          "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+          "canonicalUrl": "https://theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-24T12:05:55Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=140&quality=85&auto=format&fit=max&s=d1d990541e811cadea23f0def36c4062",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-24T16:18:23Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "1c4cf50f9fb69086889b",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "norwich appoint tomasson until end of season after clement s cancer diagnosis"
+        },
         {
           "id": "a091b74b64445092282e891d",
           "title": "Jon Dahl Tomasson to fill in as Norwich boss during Philippe Clement cancer fight",
@@ -536,82 +294,82 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "c4bc1d53475bdcb08dd8",
+          "clusterId": "1c4cf50f9fb69086889b",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
           "normalizedTitle": "jon dahl tomasson to fill in as norwich boss during philippe clement cancer fight"
         }
       ],
-      "rankingScore": 7.47371
+      "rankingScore": 8.44272
     },
     {
-      "id": "4ff9d9103c802f9c8bf77613",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "id": "df6312f8baafb070c31f253d",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
       "translatedTitle": null,
-      "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cmvggevxrdzno?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
+      "description": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 Decem",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T12:14:10Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-24T13:52:43Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=845d25b252622c10bf7e7eb0c184fdc1",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "0f626bc57fd7be0a2cbd",
+      "clusterId": "7d72304a19c197a7d414",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.4511
+      "rankingScore": 8.26229,
+      "related": []
     },
     {
-      "id": "b574d3656d74bf4ae90798ca",
-      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "id": "b02c0edfe7da0258c070e865",
+      "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
       "translatedTitle": null,
-      "description": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c63rrxpgqpnro?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
+      "description": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis sparked by the Iran war intensifies. Four former Bank of England policymakers told the Guardian that consumers tightening their belts in response to the damage to their finances would drag down economic growth in the first half of 2027. Conti",
+      "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+      "canonicalUrl": "https://theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T10:45:26Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-24T06:00:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/d3d8d64d7eb06d025646776c89c30fa9fb5fdf20/22_0_2916_2333/master/2916.jpg?width=140&quality=85&auto=format&fit=max&s=b44875e3bf0ed460c7823d5f65d3da16",
       "imageAlt": null,
-      "category": "Domestic",
+      "category": "Business",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "3adb2dd2fc84bc0769d5",
+      "clusterId": "6045517ba592f11d6cfa",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.27827
+      "rankingScore": 7.93189,
+      "related": []
     },
     {
-      "id": "6f077bbcbf943eb408735f62",
-      "title": "UK could see one of its warmest Christmas Days on record",
+      "id": "457002d14caa61a97347b59e",
+      "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
       "translatedTitle": null,
-      "description": "The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.",
-      "url": "https://www.bbc.co.uk/news/videos/c3wyy5175qjro?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/videos/c3wyy5175qjro?at_campaign=rss&at_medium=RSS",
+      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6n839e57d0no?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -620,96 +378,66 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T10:01:05Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f69/live/59ef0750-ff80-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-24T01:26:32Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:24Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "3a8a610e20e4db37a570",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.19707
-    },
-    {
-      "id": "518b0c5ae0d27495b84da94a",
-      "title": "Warning for Christmas Day swims as large waves and high tides forecast",
-      "translatedTitle": null,
-      "description": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
-      "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/weather/articles/c6eqqngr533po?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T09:54:32Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490d/live/18ff9f20-fdf0-11f1-aeca-836e7cd560a6.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "6d6db35fd7b9475d8933",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.18536
-    },
-    {
-      "id": "bc09c36792fc58164b2db723",
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
-      "translatedTitle": null,
-      "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c39wwrknqlg8o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T09:11:03Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "6afa266e4dca2a12346e",
+      "clusterId": "8e846e86a15229dc1f16",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
         {
-          "id": "d6d5a786147e5d3fd7016565",
-          "title": "'Anti-drone zones' declared for more than 150 UK defence sites",
+          "id": "026e3fefbed665f96dd717fd",
+          "title": "When the US banned Christmas",
           "translatedTitle": null,
-          "description": "The UK has declared the airspace over three RAF bases used by US forces permanent no fly zones for drones along with dozens of other British military sites.",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064",
-          "canonicalUrl": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064",
-          "sourceName": "Sky News",
-          "sourceDomain": "news.sky.com",
+          "description": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful anti-Christmas campaign was waged by some very religious people. In 1659, the general court of the Massachusetts Bay Colony banned all Christmas observances, with a five-shilling fine as the penalty. The ban lasted",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+          "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
           "sourceCountry": "GB",
           "editionCountry": "GB",
           "coverageCountries": [
             "GB"
           ],
           "language": "en",
-          "publishedAt": "2026-12-24T00:01:00Z",
-          "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-defence_7440516.jpg?20261223124544",
+          "publishedAt": "2026-12-24T13:00:24Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/b1ff946cd2b0a58e21024c693de95e7b0c56714e/206_0_1412_1130/master/1412.jpg?width=140&quality=85&auto=format&fit=max&s=e8637321847c42928a639fe79a82751c",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-24T16:18:23Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8e846e86a15229dc1f16",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "when the us banned christmas"
+        },
+        {
+          "id": "6b6360438cb2d4ed4c73b3af",
+          "title": "A US-brokered Christmas truce begins between Russia and Ukraine",
+          "translatedTitle": null,
+          "description": "Ukrainians are marking Christmas Eve under a two-day U.S. brokered ceasefire with Russia as cities recover from a deadly missile and drone attack hours before it began",
+          "url": "https://www.independent.co.uk/news/ukraine-russia-moscow-donald-trump-kyiv-b3108079.html",
+          "canonicalUrl": "https://independent.co.uk/news/ukraine-russia-moscow-donald-trump-kyiv-b3108079.html",
+          "sourceName": "The Independent",
+          "sourceDomain": "independent.co.uk",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-24T10:23:03Z",
+          "imageUrl": "https://static.independent.co.uk/2026/12/24/10/Russia_Ukraine_War_54_3.jpg?width=1200&auto=webp&crop=3%3A2",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
@@ -717,104 +445,44 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "6afa266e4dca2a12346e",
+          "clusterId": "8e846e86a15229dc1f16",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "anti drone zones declared for more than 150 uk defence sites"
+          "sourceQuality": 1.0,
+          "normalizedTitle": "a us brokered christmas truce begins between russia and ukraine"
         }
       ],
-      "rankingScore": 7.15938
+      "rankingScore": 7.6733
     },
     {
-      "id": "5bfbf3ea9d1f6275451e39fc",
-      "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+      "id": "c85df1f8de2f07f7c608c691",
+      "title": "Traffic hotspots revealed - as more than 20 million cars hit the road on Christmas Eve",
       "translatedTitle": null,
-      "description": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive In the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny with prematurity, others yellow with extreme levels of jaundice. It is morning on the ward at al-Sahaba, one of the few operational neonatal intensive care units (Nicus) in Gaza, and already the queue is forming. The unit has nine incubators and just one ventila",
-      "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
-      "canonicalUrl": "https://theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
+      "description": "Motorists have been warned to expect major traffic congestion in city centres and retail parks as millions travel in the lead up to Christmas Day.",
+      "url": "https://news.sky.com/story/holiday-traffic-congestion-hotspots-revealed-as-22-million-cars-hit-the-road-on-christmas-eve-13627266",
+      "canonicalUrl": "https://news.sky.com/story/holiday-traffic-congestion-hotspots-revealed-as-22-million-cars-hit-the-road-on-christmas-eve-13627266",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T12:00:24Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/c6f1b7261600847447e5fc25d7cabb46f52a483f/257_0_3839_3072/master/3839.jpg?width=140&quality=85&auto=format&fit=max&s=e202195da4d94bd9fce2563d80cb5322",
+      "publishedAt": "2026-12-24T14:13:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-traffic-christmas-eve_7441032.jpg?20261224143716",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "067f0d89bc2107048a3a",
+      "clusterId": "0c30bbae90cc28a7e11b",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.15334
-    },
-    {
-      "id": "b713ecb9eadae6fb83fb17b4",
-      "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
-      "translatedTitle": null,
-      "description": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers in Boquillas del Carmen, a village of colourful stucco buildings with two restaurants, one bar and a medical clinic in northern Coahuila, Mexico. Lifelong resident and restaurant owner Ventura Falcón says many of the town’s 250 or so inhabi",
-      "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
-      "canonicalUrl": "https://theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T12:00:23Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/e9893b9a27b81f1f875f886496fbcec6cbf2deca/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=d51b0a2079ee938b66823d075d830ed5",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "586f524dd3e4fffc4a44",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.15331
-    },
-    {
-      "id": "cf572d29241ceaf4b7f33901",
-      "title": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
-      "translatedTitle": null,
-      "description": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and 1989. So reports Susannah Streeter, chief investment strategist at Wealth Club: The Santa rally has gathered pace on Christmas Eve, with the Footsie edging higher and adding fresh sparkle to a remarkable year for the blue-c",
-      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "canonicalUrl": "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:41:08Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/6c951da06f409d7a614af46410f602f9fa45485e/1328_0_6640_5312/master/6640.jpg?width=140&quality=85&auto=format&fit=max&s=aff5b71264737bf4f89a326ad3c90e82",
-      "imageAlt": null,
-      "category": "Business",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b3f34cbdef90b30ec867",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.11509
+      "rankingScore": 6.94874
     },
     {
       "id": "c5b512109e8bb346ee4babee",
@@ -843,8 +511,8 @@
       "clusterId": "af50cfc4022e119133ea",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.08553
+      "rankingScore": 6.65019,
+      "related": []
     },
     {
       "id": "901b777454fb66d7df0d29da",
@@ -873,8 +541,8 @@
       "clusterId": "faea733a4b23df5e97c7",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.08461
+      "rankingScore": 6.64946,
+      "related": []
     },
     {
       "id": "ffdfe6d1252ae544d1cfdd6c",
@@ -903,341 +571,8 @@
       "clusterId": "7fcd9d3db2904b71f288",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.05866
-    },
-    {
-      "id": "316d9f6597fa315fde687385",
-      "title": "The 100 best footballers of 2026: put your questions to our football team",
-      "translatedTitle": null,
-      "description": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 This year the Guardian once again gathered two impressive voting panels to name our best 100 male and female footballers in the world – and produce what we feel are the most accurate lists of all. You may not agr",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "canonicalUrl": "https://theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T10:37:56Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/e2a6a4eebf8bc0e0e7d5df3ba77c6057a2b80884/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=c748f6947a4ee196acedd5c09b308571",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "a380ea6ef62312f93aa5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "c0c0bd71bff0f4e703f873db",
-          "title": "The 5 best new podcasts of 2026",
-          "translatedTitle": null,
-          "description": "These are our top podcast picks.",
-          "url": "https://www.independent.co.uk/life-style/keke-palmer-omid-scobie-clara-amfo-conversations-alesha-dixon-b3108055.html",
-          "canonicalUrl": "https://independent.co.uk/life-style/keke-palmer-omid-scobie-clara-amfo-conversations-alesha-dixon-b3108055.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T09:30:13Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/24/09/22122521-6cdf982b-5597-4d7b-bcd0-d8d2e75e3b26.png?width=1200&auto=webp&crop=3%3A2",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "a380ea6ef62312f93aa5",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "the 5 best new podcasts of 2026"
-        },
-        {
-          "id": "048dba043a05cd5c0241e070",
-          "title": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
-          "translatedTitle": null,
-          "description": "Sunil Gupta’s shapshots of love, David Hockney’s farewell show, Michael Sorkin’s New York, Van Eyck’s Portraits and more – our critics look back on a brilliant year• More on the best culture of 2026 Continue reading...",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
-          "canonicalUrl": "https://theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T08:00:58Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/5b2607fbcf821a8dbd5807b30a9546f02f13e9f6/190_0_4109_3289/master/4109.jpg?width=140&quality=85&auto=format&fit=max&s=a56ff5fbe1fb0a731c3b616fc5d3400f",
-          "imageAlt": null,
-          "category": "Culture",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "a380ea6ef62312f93aa5",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "the best art photography and architecture of 2026 from the bayeux tapestry to tracey emin laid bare"
-        },
-        {
-          "id": "b093908df6fcc1d6e9ecf1f7",
-          "title": "The 100 best male footballers in the world 2026",
-          "translatedTitle": null,
-          "description": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-          "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-          "canonicalUrl": "https://theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T08:00:07Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/34a183eb8272dad9a716005ccdbf893f763de3cd/0_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=0d601283e89f5602cfbc6fb939649e0a",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "a380ea6ef62312f93aa5",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "the 100 best male footballers in the world 2026",
-          "rankingScore": 7.15302
-        },
-        {
-          "id": "96cfcd617d3233b2e53c48cc",
-          "title": "Best of 2026: The incredible science of the sleeping brain – podcast",
-          "translatedTitle": null,
-          "description": "It remains a fascinating mystery: is sleep’s purpose rest and relaxation, memory consolidation or cognitive processing? In the past 15 years, scientists identified another possible function – waste disposal. In 2012, the neuroscientist Maiken Nedergaard’s lab discovered that the brain has its waste-clearance mechanism, the glymphatic system, which clears away potentially harmful proteins and metabolic byproducts and appears to be particularly active during sleep. Since that breakthrough, we’ve l",
-          "url": "https://www.theguardian.com/science/audio/2026/dec/24/best-of-2026-the-incredible-science-of-the-sleeping-brain-podcast",
-          "canonicalUrl": "https://theguardian.com/science/audio/2026/dec/24/best-of-2026-the-incredible-science-of-the-sleeping-brain-podcast",
-          "sourceName": "The Guardian",
-          "sourceDomain": "theguardian.com",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-24T05:00:53Z",
-          "imageUrl": "https://i.guim.co.uk/img/media/13c870cfe7352ce3ff04ace4418813b4bfc053f8/63_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=2eb3df1ba5a565285a2eb4fc2747a953",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-24T12:18:25Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "a380ea6ef62312f93aa5",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "best of 2026 the incredible science of the sleeping brain podcast",
-          "rankingScore": 5.47226
-        }
-      ],
-      "rankingScore": 7.04431
-    },
-    {
-      "id": "bfe5312154d542f19da3c7bf",
-      "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-      "translatedTitle": null,
-      "description": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patently illegal” by watchdogs – and brought his son Eric Trump into focus. The proposed $25m sale of the Washington buildings, valued at more than $111m by the District of Columbia, hinges on the question of",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:00:05Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/00742e0f51ada34c61ef26d5e90566dc1c70a721/600_0_5801_4639/master/5801.jpg?width=140&quality=85&auto=format&fit=max&s=49d0bd89c4f9c060d4dcace5f2a86627",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "21f378b80aa46e7f52d4",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.03584
-    },
-    {
-      "id": "18b1030906bccfe37c79a501",
-      "title": "South Korean court increases prison sentence of Unification Church leader in political influence case",
-      "translatedTitle": null,
-      "description": "The 83-year-old was convicted over luxury gifts to former president Yoon Suk Yeol’s wife",
-      "url": "https://www.independent.co.uk/asia/east-asia/south-korea-han-hak-ja-unification-church-leader-prison-sentence-b3108047.html",
-      "canonicalUrl": "https://independent.co.uk/asia/east-asia/south-korea-han-hak-ja-unification-church-leader-prison-sentence-b3108047.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:41:16Z",
-      "imageUrl": "https://static.independent.co.uk/2026/08/31/11/2292335259..?width=1200&auto=webp&trim=0%2C75%2C0%2C75",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "30b5b70632f94b5ac4ba",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.02536
-    },
-    {
-      "id": "429107d71de9a078065c728f",
-      "title": "Argentina’s president pretends to cry as he mocks opposition lawmakers",
-      "translatedTitle": null,
-      "description": "Argentina’s president mocked opposition lawmakers, pretending to wipe away tears during a visit to Congress in Buenos Aires on Tuesday (22 December), after the lower house approved his 2027 budget.",
-      "url": "https://www.independent.co.uk/tv/news/argentina-javier-milei-crying-video-b3108105.html",
-      "canonicalUrl": "https://independent.co.uk/tv/news/argentina-javier-milei-crying-video-b3108105.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:38:11Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/24/11/44/download-(5).jpeg?width=1200&auto=webp&trim=0%2C142%2C0%2C32",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "65c8e0112cc9fb73d4df",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.0193
-    },
-    {
-      "id": "1617140a23551ec1682614e5",
-      "title": "Liverpool target new technical director after exodus of club hierarchy",
-      "translatedTitle": null,
-      "description": "Sporting director Julian Ward intends to work alongside a technical director",
-      "url": "https://www.independent.co.uk/sport/football/liverpool-manu-fajardo-real-betis-director-richard-hughes-b3108099.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/liverpool-manu-fajardo-real-betis-director-richard-hughes-b3108099.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:15:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/24/11/2309387332..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "972fa85900b5241df380",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.97429
-    },
-    {
-      "id": "8f5f89ac4af0e2cc5ce50e40",
-      "title": "NHS issues Christmas health warning as flu hospitalisations remain in thousands",
-      "translatedTitle": null,
-      "description": "Officials have urged people to wash their hands regularly and to keep their distance from vulnerable people",
-      "url": "https://www.independent.co.uk/news/uk/home-news/flu-2026-symptoms-uk-cases-nhs-england-b3108097.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/flu-2026-symptoms-uk-cases-nhs-england-b3108097.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T11:08:09Z",
-      "imageUrl": "https://static.independent.co.uk/2026/08/06/09/q0sjW34zeEd3IAmd7Coy5uE8d9qr30wcPCeUO4vWXbMlNf2pALkbkPOegDlLUV0hMn2fYA2dtRV-zQQ8obAWCke8Vm7mgRZjCSMW..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5e1c2503e6964b5fd717",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.96117
-    },
-    {
-      "id": "4253c2c4178b454c416ec13b",
-      "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
-      "translatedTitle": null,
-      "description": "Former minister Al Carns hits out at ‘scum of the earth’ criminals as Tory peer offers £50,000 reward The Labour MP and veteran Al Carns has said he hopes a £50,000 reward will mean that “justice will descend” on thieves who stole 11 medals awarded to him during his military career. The medals, marking more than 24 years of service in the Royal Navy, were stolen from his partner’s home in Dorset in what the former defence minister described as a “targeted” raid by “scum of the earth” thieves who",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
-      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T10:10:41Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/ab2122d73d2e5771aae9051f922353d4628b4d38/0_0_5906_4724/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=fbba4bf4a67ecbd33c29a196a9724369",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ffa249288dc3e039f320",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.94437
+      "rankingScore": 6.6466,
+      "related": []
     },
     {
       "id": "74af0259a3be90c1693a1f00",
@@ -1259,15 +594,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "c909b06a81a6e3e8f920",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.59132
+      "rankingScore": 5.20264,
+      "related": []
     },
     {
       "id": "651740299eeaa8d5a00c75fe",
@@ -1289,15 +624,645 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "c793f59f034916315518",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 5.11682,
+      "related": []
+    },
+    {
+      "id": "38c3a11a1b71d9aec032fc6b",
+      "title": "Race-fixers give greyhounds cocaine or tight jackets, documentary claims",
+      "translatedTitle": null,
+      "description": "MPs call for Gambling Commission inquiry after undercover footage obtained by animal rights charity Greyhounds have been given cocaine to make them run faster, or put in undersized jackets and forced to run on treadmills before races to slow them down as part of race-fixing, a new documentary claims. MPs have called for a Gambling Commission inquiry after undercover footage obtained by Animal Aid, an animal rights charity which campaigns against animal abuse, appeared to show a dog handler at To",
+      "url": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
+      "canonicalUrl": "https://theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T09:00:02Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/e5b59c140764cdff9b1a87d5141bcec8cc2435be/396_35_3641_2913/master/3641.jpg?width=140&quality=85&auto=format&fit=max&s=8cc95a9b5ca545df8359e29a35a6dadf",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9dec84bbed3cf8acd364",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.48416
+      "rankingScore": 5.10597
+    },
+    {
+      "id": "f92ab9147df93b3b144447e4",
+      "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+      "translatedTitle": null,
+      "description": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches When Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “In midwinter, the emperors huddle together so tightly against the cold that the group looks like one solid mass, and the chicks are tucked away under their parents, right in the middle. “You don’t see h",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T09:00:01Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/af74c1bc29dd8a43b11189cd7957eaa4a9853faa/73_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=030866817c85ff924ff667a6e823b700",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3f28d0cf7deafc81f3da",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.10595
+    },
+    {
+      "id": "d978d8c84822ff15e62b91e4",
+      "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
+      "translatedTitle": null,
+      "description": "Callum Oakes, from Darlington, describes ‘relief’ after 20-day detention but now faces 10-year ban from US A British table football champion who was detained in the US for 20 days under Donald Trump’s immigration crackdown said “a weight has lifted” after he was deported to the UK. Callum Oakes, from Darlington in County Durham, was held by six enforcement officers at Louis Armstrong New Orleans international airport on 2 December. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T08:00:57Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9f83bf70f92f334b954e5f996f123d3cb277491e/0_0_1206_965/master/1206.jpg?width=140&quality=85&auto=format&fit=max&s=4b17404ab6a314e76a77341d43f722c4",
+      "imageAlt": null,
+      "category": "Sports",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "99d41e502fa22762daa9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02792
+    },
+    {
+      "id": "3ef027378f03698358d3bf01",
+      "title": "Chess: Sick Carlsen faces World Rapid and World Blitz title tests in Istanbul",
+      "translatedTitle": null,
+      "description": "Norway’s World No 1 has been suffering from ‘a bug’ for a while, but will defend his global crowns in Turkey against a field of more than 200 players starting on Saturday An ill-looking Magnus Carlsen last week continued his preparations for this weekend’s World Rapid and Blitz Championships in Istanbul by narrowly defeating his training partner, Uzbekistan’s Nodirbek Abdusattorov, in the quarter-finals of the chess.com Speed Championship. This traditional tournament, in which several of the wor",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/chess-sick-carlsen-faces-world-rapid-and-world-blitz-title-tests-in-istanbul",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/24/chess-sick-carlsen-faces-world-rapid-and-world-blitz-title-tests-in-istanbul",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T08:00:57Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6478691dcffcdb72ead17784376f037088854d18/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=18cb30229138355bfa33c68762922eff",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "64fb5a38ab5c17950cee",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02792
+    },
+    {
+      "id": "d68c5d1f033f6207223c7d51",
+      "title": "You be the judge: My wife is a rector. Should she move her Christmas Day services to fit round our meals?",
+      "translatedTitle": null,
+      "description": "Michael has an optimum time for eating his festive salmon, but that doesn’t align with his wife Jane’s Christmas duties. You decide who’s got the biggest gravlax to grind • Find out how to get a disagreement settled or become a juror The morning services mean we eat our salmon gravlax late, which disrupts my whole day Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/should-rector-wife-move-christmas-day-services-to-fit-round-meals",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/24/should-rector-wife-move-christmas-day-services-to-fit-round-meals",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T08:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/a37ac2c572fb054718c128a28d4f2e280cff7d1d/0_0_1620_1297/master/1620.jpg?width=140&quality=85&auto=format&fit=max&s=1d3812b77fa0c60a320f77036899e4e9",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "504f029e84a7cd3a66e3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.0279
+    },
+    {
+      "id": "6433128953769071d95b5a19",
+      "title": "Christmas lights around the world – in pictures",
+      "translatedTitle": null,
+      "description": "Traditional Christmas markets originated in Germany in the late middle ages and their colourful lights are now ubiquitous across continents. From Costa Rica to Dubai and Kenya, the decorations and displays bring joy to children and adults alike Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/gallery/2026/dec/24/christmas-lights-around-the-world-in-pictures",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/gallery/2026/dec/24/christmas-lights-around-the-world-in-pictures",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T08:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/dffa5e141b7f68e0023c8e39c3939fd8e13329dc/0_0_4884_3907/master/4884.jpg?width=140&quality=85&auto=format&fit=max&s=cd688a021e8a054d2708d941321c50d9",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "96192d088cf6a9536268",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.0279
+    },
+    {
+      "id": "92e04de59f708b4bd931c239",
+      "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+      "translatedTitle": null,
+      "description": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief The UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones. Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear evidence that such chemicals, which have been manufactured on a massive scale, were having disastrou",
+      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T08:00:55Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ce7d4fa3c894488a4b62e8da3b0fc8b7bd5548fb/542_0_5658_4525/master/5658.jpg?width=140&quality=85&auto=format&fit=max&s=18fa0960be53ce3a073f0f280ad9e29b",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ebbefbe93eaf2b56ab7d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02788
+    },
+    {
+      "id": "e0d419395806fc229e92a99c",
+      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "translatedTitle": null,
+      "description": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalat",
+      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:55:50Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f2be95fd2a9225524bf5490a3d90ea70d774ce60/333_0_3334_2668/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=7ad73db5e41e7cefa5242e94f1ab3101",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "70f1f8efc742d775bb25",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.02136
+    },
+    {
+      "id": "5b921c43754df84a4cc9c7d9",
+      "title": "Watch: Santa takes to the slopes, seas and skies around the world",
+      "translatedTitle": null,
+      "description": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/videos/ck0jj8g2wd86o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T02:57:57Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3af1/live/5f034340-ff72-11f1-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:24Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b1fb7670fcb0d77fdd65",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95839
+    },
+    {
+      "id": "ec0476d56a80ae9f298fbd13",
+      "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
+      "translatedTitle": null,
+      "description": "My father turned down the chance to see Arab music’s eternal star Umm Kalthoum. My ragged, bruised, 59-year-old heart yearns for such a chance It is February 1959 in Cairo. A year that might have linked my family to an icon of Egyptian history and legend, if only a conversation between my father and his neighbour had gone differently. And so I must travel back in time to correct a monumental mistake. My father, Tareef, is 16. His high school friend and neighbour, Mumtaz, has just knocked on his",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:58Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/11a0dfb8c741d1561fbb598f5290ab14ccd0e284/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=65a71d11e228b0126c130d6598b30b27",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a67b64f05734d3b95e66",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95294
+    },
+    {
+      "id": "ea3fd58499d28ae11dba4f82",
+      "title": "Around the world in 50 cities: the big Christmas travel quiz",
+      "translatedTitle": null,
+      "description": "From the scenes of books, films and sporting milestones to ancient settlements and capital city trivia, put your international traveller credentials to the test Continue reading...",
+      "url": "https://www.theguardian.com/travel/2026/dec/24/christmas-travel-quiz-world-cities",
+      "canonicalUrl": "https://theguardian.com/travel/2026/dec/24/christmas-travel-quiz-world-cities",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:58Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/af108b1caae48960a47f044b54b1c7336b1790c9/0_0_2347_1878/master/2347.jpg?width=140&quality=85&auto=format&fit=max&s=c68d06260d28e1fbb0f7a6de2c516f4d",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8cfa2168aeb7c67290f1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95294
+    },
+    {
+      "id": "d08671fdf485ff303f8d7b89",
+      "title": "Fluffy beasts, megastars and tons of tutus: Tristram Kenton’s best theatre and dance shots of 2026",
+      "translatedTitle": null,
+      "description": "Studio Ghibli, Ian McKellen, Tilda Swinton and The Uncontainable Nausea of Alec Baldwin gave the Guardian photographer some of the year’s most unforgettable images• More on the best culture of 2026 Continue reading...",
+      "url": "https://www.theguardian.com/stage/gallery/2026/dec/24/tristram-kenton-theatre-and-dance-pics-of-2026",
+      "canonicalUrl": "https://theguardian.com/stage/gallery/2026/dec/24/tristram-kenton-theatre-and-dance-pics-of-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:57Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c7a7d615a4b3d6ad5cd9981d9684c5643a603b2e/273_0_3474_2778/master/3474.jpg?width=140&quality=85&auto=format&fit=max&s=aa86594a6e2a8292f1ffd485234e0cac",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ef86c73d6e5e51f9f08e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95292
+    },
+    {
+      "id": "b0850c3f321955c9e7e53cc2",
+      "title": "The Christmas I broke the rules: I was on holiday in Colombia – and my feet were covered in pus-filled bites",
+      "translatedTitle": null,
+      "description": "I wanted a change from frosty walks and roast turkey that year, and I got it in South America, with a one-pan dinner, feet the size of loaves and a lot of outdoor karaoke For someone who had never been away from my family for Christmas, it certainly made a change, at the age of 27, to spend it in a small family-owned Colombian resort in 2024. No more sipping pints in familiar pubs with the dreary cold outside the door; this festive season was all about swimming trunks, summer shirts and outdoor",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/the-christmas-i-broke-the-rules-i-was-on-holiday-in-colombia-and-my-feet-were-covered-in-pus-filled-bites",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/24/the-christmas-i-broke-the-rules-i-was-on-holiday-in-colombia-and-my-feet-were-covered-in-pus-filled-bites",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:57Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/8e2e926060657b5be6c7b31c85ab137443499cc6/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=68bcc34f686f2ccac87ecbedf3f7b701",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "87397c3142663359c6fa",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95292
+    },
+    {
+      "id": "c770620a97080a0a8d3f584b",
+      "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+      "translatedTitle": null,
+      "description": "The director brings us another joyously geeky novelistic interpretation of his alternative history of Hollywood’s 1970s underbelly He’s done it again. In 2021 Quentin Tarantino published a novelisation of his 2019 film Once Upon a Time … in Hollywood. Now he’s repeated the trick for the sequel, The Further Mis-Adventures of Cliff Booth, scripted by Tarantino but directed by David Fincher, and starring Brad Pitt reprising his Oscar-winning role as the laid-back charmer and now semi-retired Hollyw",
+      "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+      "canonicalUrl": "https://theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4f70b2b1955e439ef5b255471e2b4d857fe5d789/1118_14_1500_1201/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=bb1191f1bb4c62144ef058bfb3b3afdb",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7e573a3c1385cfdc28f0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.9529
+    },
+    {
+      "id": "4ccde8116ed422d3ca2a202c",
+      "title": "What to watch this Christmas, by Guardian culture experts | The Close Up",
+      "translatedTitle": null,
+      "description": "In this special festive episode, Carys and Lanre hear from their Guardian colleagues: what are the films, TV, books and music they come back to every Christmas? Some are properly cosy: It's a Wonderful Life, Wallace and Gromit, and Daphne du Maurier. Others are less so. There's a surprising amount of murder, a lot of political scheming and at least one vote for Eyes Wide Shut. Continue reading...",
+      "url": "https://www.theguardian.com/culture/video/2026/dec/24/what-to-watch-this-christmas-by-guardian-culture-experts-the-close-up",
+      "canonicalUrl": "https://theguardian.com/culture/video/2026/dec/24/what-to-watch-this-christmas-by-guardian-culture-experts-the-close-up",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:55Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/27fe1fe46ca495034d60692a1c798da9e8a623ff/295_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=89fe9ec2bff78c273e5c9403e271d721",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f4c5f1639054d6dd5b64",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95288
+    },
+    {
+      "id": "cd7d46e3bbadb002fded359f",
+      "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+      "translatedTitle": null,
+      "description": "From cult horror Obsession to You Can See Everything, NAZA to Once Upon a Time in Harlem, this year’s favourites spanned drama, documentaries and comedy• The 50 best films of 2026 in the UK• The 50 best films of 2026 in the US• Peter Bradshaw’s film picks of the year• The best culture of 2026 I was a little nervous about this adaptation, as a huge fan of Andy Weir’s book. But from Ryan Gosling’s brilliant performance to Rocky’s beautifully odd design, this film is a delight from start to finish.",
+      "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+      "canonicalUrl": "https://theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:55Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/69012995725c3fae3ea468784b807d8d528b487d/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab2ef7cfe5dcfbee6726f893748a09",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1b15abf6a0a9be1803ba",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.95288
+    },
+    {
+      "id": "54ce2a5caef9d9f56cccf47e",
+      "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
+      "translatedTitle": null,
+      "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c84gg2ew9rdgo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T02:24:17Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1eb0/live/3e3cab90-ffab-11f1-b462-6bbda1ac84cb.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:24Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ed6f1e5c345654563cdf",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.92621
+    },
+    {
+      "id": "2916804f5202ee1df0bf8e0d",
+      "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
+      "translatedTitle": null,
+      "description": "JK Rowling’s creation is now a cultural empire – but as HBO unveils its reboot, the author’s politics and the story’s liberal idealism cast a long shadow One of the creative liberties HBO’s new Harry Potter series will take is in the reimagining of real-life global pop icons as secretly being witches and wizards. Among them – with the permission of their estates – Dolly Parton, David Bowie and the staunch Jehovah’s Witness Prince. Producing director Mark Mylod and showrunner Francesca Gardiner s",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T06:00:55Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/1a476211c9d383a6cf57ec6fe49746a602275f9b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ae71cc440b50fa44d070706015f906bf",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bd745806958b9565e098",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.88193
+    },
+    {
+      "id": "7a33a98cbcd5c800afe78a38",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "translatedTitle": null,
+      "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting press",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T06:00:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
+      "imageAlt": null,
+      "category": "Business",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2682a5aefc236b867a1d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.88191
+    },
+    {
+      "id": "eff594446768867b113bb31c",
+      "title": "‘He just thinks he’s a monster’: Josh Finan on playing a tormented prison teacher, an addict and Gerry Adams",
+      "translatedTitle": null,
+      "description": "After Say Nothing and The Responder, the actor was astonishing in this year’s Waiting for the Out. With a Wes Anderson film and a role opposite Keira Knightley on the way, is the star really the outsider he thinks he is? Waiting for the Out is a vulnerable, open-hearted drama, hard to watch at times because the characters – Josh Finan’s especially – feel so raw. They are challenging to play for that exact reason, he says. “I’ve done jobs where I’ve worn fake beards and had a limp, but there was",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/josh-finan-waiting-for-the-out-interview",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/24/josh-finan-waiting-for-the-out-interview",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T06:00:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9513630c6f696455e7e2dfbc22aeec2013be4d4a/1196_39_3533_2826/master/3533.jpg?width=140&quality=85&auto=format&fit=max&s=27d9502987ac0fef876d6c7d54288399",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "92322389edddbec7d2db",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.88191
+    },
+    {
+      "id": "252cbb3a7f3f60c60bf50910",
+      "title": "Rachel Roddy’s recipe for roast rolled pork with rosemary and fennel seeds, Lazio-style | A kitchen in Rome",
+      "translatedTitle": null,
+      "description": "Whether you’re serving it for a celebration with potatoes, greens and apple sauce, or making an epic sandwich with the leftovers, this Italian classic always delivers For more than 20 years, my husband and I have driven from Rome to the Castelli Romani (Roman castles) to entrust our joints to the most symmetrical man I know, our osteopath. While his studio is in Frascati, the cluster of towns known as the Castelli Romani are like a relay race, with one becoming another with a passing sign, meani",
+      "url": "https://www.theguardian.com/food/2026/dec/24/roast-rolled-pork-porchetta-rosemary-fennel-seeds-recipe-rachel-roddy",
+      "canonicalUrl": "https://theguardian.com/food/2026/dec/24/roast-rolled-pork-porchetta-rosemary-fennel-seeds-recipe-rachel-roddy",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T06:00:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ec162953220942bd21f549f7f70b84748b8bf945/0_623_3024_2419/master/3024.jpg?width=140&quality=85&auto=format&fit=max&s=d866706841e3a220697a830b5c59f771",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9908eddd0c1cc882478a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.88189
     },
     {
       "id": "617be6a833132fcd366ef66f",
@@ -1319,23 +1284,23 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:23Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "f9072fecc8526059cb44",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.1881,
+      "rankingScore": 4.87973,
       "related": []
     },
     {
-      "id": "06ce3c270ab263f9216fb916",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "id": "96f5bbdd7d197b76f8839159",
+      "title": "Who died in 2026? Notable deaths of the year",
       "translatedTitle": null,
-      "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c84gg2ew9rdgo?at_campaign=rss&at_medium=RSS",
+      "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm1j6e1w00pko?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -1344,20 +1309,50 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T02:24:17Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
+      "publishedAt": "2026-12-24T00:09:06Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
+      "retrievedAt": "2026-12-24T16:18:24Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "d39f5c4bb36fcb19dbd7",
+      "clusterId": "175669084f6cae468be2",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.17898
+      "rankingScore": 4.80665
+    },
+    {
+      "id": "c009a8fd418e4bf840ab835c",
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "translatedTitle": null,
+      "description": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds after the incident late on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T04:17:18Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/d3f3daeea52e4bbda650dfb52619ea35c60fcdf9/0_0_3544_2837/master/3544.jpg?width=140&quality=85&auto=format&fit=max&s=0e329b3807e0e0927e364b31dc10b9dc",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-24T16:18:23Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cba7c3532601092ad6a6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 4.76832
     },
     {
       "id": "40daa2691b83c270e5d5db24",
@@ -1386,38 +1381,8 @@
       "clusterId": "8b2ace8b752b8d488c32",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.14829,
+      "rankingScore": 4.75785,
       "related": []
-    },
-    {
-      "id": "e4b01121fedb13112eda0c9e",
-      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-      "translatedTitle": null,
-      "description": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T01:50:32Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b50fa0bcdcef855995f3",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.13994
     },
     {
       "id": "b9f607b27846085f30beaa2e",
@@ -1446,8 +1411,8 @@
       "clusterId": "86aa490fd5dca367decd",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.13455
+      "rankingScore": 4.73924,
+      "related": []
     },
     {
       "id": "17b6cc02b8e0be8bcaed4c24",
@@ -1476,38 +1441,8 @@
       "clusterId": "292ebeed791fe1b72ff0",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.11723
-    },
-    {
-      "id": "457002d14caa61a97347b59e",
-      "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-      "translatedTitle": null,
-      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c6n839e57d0no?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T01:26:32Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "42409173bd64b2f1c247",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.11291
+      "rankingScore": 4.72537,
+      "related": []
     },
     {
       "id": "091d6fad43b94cc9054370d1",
@@ -1536,8 +1471,8 @@
       "clusterId": "07d3a484e471926d67db",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.07111
+      "rankingScore": 4.68845,
+      "related": []
     },
     {
       "id": "7ce72b5d0442b522f6d26d69",
@@ -1566,8 +1501,8 @@
       "clusterId": "c90ec469898931ca7446",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.06404
+      "rankingScore": 4.68278,
+      "related": []
     },
     {
       "id": "b4e02a7c8392de51f20c2b59",
@@ -1596,8 +1531,8 @@
       "clusterId": "02fb518d6924ee6ab9c8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.05215
+      "rankingScore": 4.67325,
+      "related": []
     },
     {
       "id": "d1e69c94436ef00a1f1aa19b",
@@ -1626,38 +1561,8 @@
       "clusterId": "6aed7ee38f331a0d4593",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.04132
-    },
-    {
-      "id": "96f5bbdd7d197b76f8839159",
-      "title": "Who died in 2026? Notable deaths of the year",
-      "translatedTitle": null,
-      "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm1j6e1w00pko?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T00:09:06Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "175669084f6cae468be2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.02968
+      "rankingScore": 4.66458,
+      "related": []
     },
     {
       "id": "49ece20e0127c852a0a46873",
@@ -1686,8 +1591,8 @@
       "clusterId": "06ee432025717f15d190",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.02388
+      "rankingScore": 4.65062,
+      "related": []
     },
     {
       "id": "3381a2dfe975dec5ba2063a4",
@@ -1716,68 +1621,8 @@
       "clusterId": "8221074ae62a90cd67b4",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.02221
-    },
-    {
-      "id": "ddf5a0f64219a28cde644f79",
-      "title": "Prince Harry set to stay in UK after updating Companies House paperwork",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/prince-harry-uk-residency-change-b3108043.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/prince-harry-uk-residency-change-b3108043.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T09:22:47Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/24/09/2308741679..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e2d12dbc882b284b7701",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.01958
-    },
-    {
-      "id": "a65fc78c40ccbdcc5fa62f6e",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "translatedTitle": null,
-      "description": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide has said. Despite facing a death sentence, Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, told AFP on Wednesday. Continue rea",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T02:00:38Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=140&quality=85&auto=format&fit=max&s=ff5272e82085e24b6fdf49ddc094a4e0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-24T12:18:25Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "08c66ceafe241a3eb834",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.88149
+      "rankingScore": 4.64928,
+      "related": []
     }
   ]
 }
