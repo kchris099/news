@@ -4,10 +4,10 @@
   "countryName": "India",
   "timeZone": "Asia/Kolkata",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T04:18:51Z",
-  "lastAttemptAt": "2026-12-25T04:18:51Z",
-  "lastSuccessfulUpdate": "2026-12-25T04:18:51Z",
-  "status": "current",
+  "generatedAt": "2026-12-25T08:18:31Z",
+  "lastAttemptAt": "2026-12-25T08:18:31Z",
+  "lastSuccessfulUpdate": "2026-12-25T08:18:31Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,32 +16,32 @@
       "sourceId": "the-hindu-national",
       "sourceName": "The Hindu",
       "status": "success",
-      "lastAttemptAt": "2026-12-25T04:18:50Z",
-      "lastSuccessAt": "2026-12-25T04:18:50Z",
+      "lastAttemptAt": "2026-12-25T08:18:28Z",
+      "lastSuccessAt": "2026-12-25T08:18:30Z",
       "articlesRetrieved": 60,
-      "responseTimeMs": 297,
+      "responseTimeMs": 1202,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "indian-express",
       "sourceName": "The Indian Express",
-      "status": "success",
-      "lastAttemptAt": "2026-12-25T04:18:50Z",
-      "lastSuccessAt": "2026-12-25T04:18:50Z",
-      "articlesRetrieved": 200,
-      "responseTimeMs": 207,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-25T08:18:28Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '403 Forbidden' for url 'https://indianexpress.com/section/india/feed/' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "sourceId": "hindustan-times-india",
       "sourceName": "Hindustan Times",
       "status": "success",
-      "lastAttemptAt": "2026-12-25T04:18:50Z",
-      "lastSuccessAt": "2026-12-25T04:18:50Z",
+      "lastAttemptAt": "2026-12-25T08:18:28Z",
+      "lastSuccessAt": "2026-12-25T08:18:30Z",
       "articlesRetrieved": 100,
-      "responseTimeMs": 308,
+      "responseTimeMs": 1376,
       "errorType": null,
       "errorMessage": null
     },
@@ -49,15 +49,197 @@
       "sourceId": "ndtv-top",
       "sourceName": "NDTV",
       "status": "success",
-      "lastAttemptAt": "2026-12-25T04:18:50Z",
-      "lastSuccessAt": "2026-12-25T04:18:50Z",
+      "lastAttemptAt": "2026-12-25T08:18:28Z",
+      "lastSuccessAt": "2026-12-25T08:18:30Z",
       "articlesRetrieved": 20,
-      "responseTimeMs": 424,
+      "responseTimeMs": 1534,
       "errorType": null,
       "errorMessage": null
     }
   ],
   "articles": [
+    {
+      "id": "36dfb2ced87ab923837060dd",
+      "title": "15 houseboats, sheds damaged in Dal Lake fire; no casualties",
+      "translatedTitle": null,
+      "description": "Multiple LPG cylinder explosions, coupled with inadequate fire separation gaps between adjoining houseboats and sheds, contributed to the rapid propagation of the blaze",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T06:50:44Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/n2rwlf/article71855789.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000014B.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3682d0bbca70eb68d167",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 10.34817,
+      "related": [
+        {
+          "id": "312b65d04c8013d4aba8a276",
+          "title": "Several houseboats, huts catch fire on Jammu and Kashmir's Dal Lake; no casualties",
+          "translatedTitle": null,
+          "description": "Multiple LPG cylinder explosions, coupled with inadequate fire separation gaps between adjoining houseboats and sheds, contributed to the blaze.",
+          "url": "https://www.hindustantimes.com/india-news/several-houseboats-huts-catch-fire-on-jammu-and-kashmirs-dal-lake-no-casualties-101798180936876.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/several-houseboats-huts-catch-fire-on-jammu-and-kashmirs-dal-lake-no-casualties-101798180936876.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-25T06:47:23Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Screenshot_2026-12-25_121557_1798181171548_QTnQ_1798181175472_WFlG_aa26c47a-4a54-4fa1-b551-833fb81b8741_tc05.png",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-25T08:18:30Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "3682d0bbca70eb68d167",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "several houseboats huts catch fire on jammu and kashmir s dal lake no casualties"
+        },
+        {
+          "id": "df245142af3786c185379e49",
+          "title": "Video: Massive Fire At Srinagar's Dal Lake, Several Houseboats Destroyed",
+          "translatedTitle": null,
+          "description": "Dal Lake Fire: Officials said the firefighting operation was challenging due to darkness.",
+          "url": "https://www.ndtv.com/india-news/video-massive-fire-at-srinagars-dal-lake-several-houseboats-destroyed-12511199",
+          "canonicalUrl": "https://ndtv.com/india-news/video-massive-fire-at-srinagars-dal-lake-several-houseboats-destroyed-12511199",
+          "sourceName": "NDTV",
+          "sourceDomain": "ndtv.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-25T06:12:18Z",
+          "imageUrl": "https://c.ndtvimg.com/2026-12/ihpe0n48n_dal-lake-fire_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-25T08:18:30Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "3682d0bbca70eb68d167",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "video massive fire at srinagar s dal lake several houseboats destroyed"
+        }
+      ]
+    },
+    {
+      "id": "b84b648a5da75223b69b96eb",
+      "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
+      "translatedTitle": null,
+      "description": "A case related to the removal of encroachments from a parcel of private land at Kolathur in Chennai snowballed into a major controversy after Justice V. Lakshminarayanan of the Madras High Court made an angry oral remark during the hearing, saying that he would invoke Article 356 of the Constitution due to a “complete breakdown of law and order” in the State.",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T07:16:18Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ohvhk5/article71855817.ece/alternates/LANDSCAPE_1200/DSC_1252.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a1cc7188d3493055524c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 8.59675
+    },
+    {
+      "id": "ef3a3d31bacdde7e0aa6cb28",
+      "title": "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
+      "translatedTitle": null,
+      "description": "The government observes his birth anniversary as Good Governance Day",
+      "url": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T05:01:38Z",
+      "imageUrl": "https://th-i.thgim.com/public/business/Economy/froj0x/article71855643.ece/alternates/LANDSCAPE_1200/PMModi.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "44406fefba5fbffdf8cc",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "b0aaeb42bc32400c40e09ed7",
+          "title": "'Took Indian democracy to new heights': PM Modi, President Murmu lead tributes on Atal Bihari Vajpayee's birth anniversary",
+          "translatedTitle": null,
+          "description": "President Murmu and PM Modi joined several BJP leaders and allies in paying floral tributes to Vajpayee at the Sadaiv Atal memorial in New Delhi.",
+          "url": "https://www.hindustantimes.com/india-news/pm-modi-president-murmu-lead-tributes-on-atal-bihari-vajpayees-birth-anniversary-good-governance-day-indian-democracy-101798176525959.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/pm-modi-president-murmu-lead-tributes-on-atal-bihari-vajpayees-birth-anniversary-good-governance-day-indian-democracy-101798176525959.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-25T06:00:00Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/PTI12-25-2026-000021B-0_1798176710323_fXDk_1798176730870_i2MR_96ffc27d-f68d-4b16-9a91-c472dd861336_DioJ.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-25T08:18:30Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "44406fefba5fbffdf8cc",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "took indian democracy to new heights pm modi president murmu lead tributes on atal bihari vajpayee s birth anniversary"
+        }
+      ],
+      "rankingScore": 8.40329
+    },
     {
       "id": "e5ac9aada79dc9613b1da517",
       "title": "4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported",
@@ -85,16 +267,16 @@
       "clusterId": "75d07d3119ccd072796d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.88591
+      "rankingScore": 7.86468,
+      "related": []
     },
     {
-      "id": "e34a5b291d4dc4dace7457f3",
-      "title": "Stalin questions CM Vijay’s ‘silence’ on issues concerning rights of Tamil Nadu",
+      "id": "b7f32476ce689176bec72691",
+      "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
       "translatedTitle": null,
-      "description": "The DMK president said the party would continue to fight and only his party would continue to set the agenda for Tamil Nadu politics, whether or not it was in power",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece",
+      "description": "Article 142 of the Constitution empowers the Supreme Court to pass any order necessary for doing \"complete justice\" in any cause pending before it to ensure justice",
+      "url": "https://www.thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -103,28 +285,28 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-25T03:41:12Z",
-      "imageUrl": "https://th-i.thgim.com/public/business/Economy/ge2wni/article71855555.ece/alternates/LANDSCAPE_1200/Stalin.jpg",
+      "publishedAt": "2026-12-25T08:08:11Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/o7281/article71629814.ece/alternates/LANDSCAPE_1200/NKV-SupremeCourt",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "28c4a5a1050fd3993c42",
+      "clusterId": "4efa41c9b7013a249769",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.29458
+      "rankingScore": 7.34896
     },
     {
-      "id": "09ffa0e124269caf89df2b49",
-      "title": "Several houseboats, huts catch fire on J&K’s Dal Lake; no casualties",
+      "id": "41097c8855f91433ed53f468",
+      "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
       "translatedTitle": null,
-      "description": "Multiple LPG cylinder explosions, coupled with inadequate fire separation gaps between adjoining houseboats and sheds, contributed to the rapid propagation of the blaze",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
+      "description": "Travel advisory says participation could be treated as a visa or immigration violation and lead to deportation",
+      "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+      "canonicalUrl": "https://thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -133,28 +315,58 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-25T03:41:09Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/d3vxqi/article71855557.ece/alternates/LANDSCAPE_1200/dal%20lake.jpg",
+      "publishedAt": "2026-12-25T08:06:01Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/3z0yew/article71855893.ece/alternates/LANDSCAPE_1200/iStock-1089930284.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "8f91a5271ebd6f4e5e1d",
+      "clusterId": "417cef92b8e1d8fce3e8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.34459,
+      "related": []
+    },
+    {
+      "id": "0e84b148ed1dae6e368728dc",
+      "title": "Maharashtra government must act on Jarange's demands amid rising tensions: NCP(SP) MP",
+      "translatedTitle": null,
+      "description": "The Beed MP visited the agitation site in Patoda around 1:00 a.m. to check on the activist, whose health is reportedly deteriorating, with the doctors warning that he may require Intensive Care Unit (ICU) admission",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-must-act-on-jaranges-demands-amid-rising-tensions-ncpsp-mp/article71855816.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/maharashtra/maharashtra-government-must-act-on-jaranges-demands-amid-rising-tensions-ncpsp-mp/article71855816.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T07:16:58Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/nwwdio/article71855828.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiG1NGNE97S.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "16c6ccf9d6e2d851159f",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.29448
+      "rankingScore": 7.24804
     },
     {
-      "id": "d10e2399ca9294061156238e",
-      "title": "Chhattisgarh LoP writes to Speaker, seeks special Assembly special session to discuss tribal issues",
+      "id": "440625965d58262a7aa33e7f",
+      "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
       "translatedTitle": null,
-      "description": "Charan Das Mahant said that all political parties should deliberate on the issue and find a way forward to prevent a recurrence",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-lop-writes-to-speaker-seeks-special-assembly-special-session-to-discuss-tribal-issues/article71853636.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/chhattisgarh/chhattisgarh-lop-writes-to-speaker-seeks-special-assembly-special-session-to-discuss-tribal-issues/article71853636.ece",
+      "description": "According to the IMD, the Safdarjung observatory recorded a minimum temperature of 12.1 degrees Celsius at 8.30 a.m.",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece",
+      "canonicalUrl": "https://thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -163,89 +375,59 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-25T03:16:28Z",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/6so997/article71855464.ece/alternates/LANDSCAPE_1200/CharanDasMahand.jpg",
+      "publishedAt": "2026-12-25T06:31:48Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/8ltdlb/article71855765.ece/alternates/LANDSCAPE_1200/20261224647L.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "19c9a2e0f916febeb2d9",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.24647
-    },
-    {
-      "id": "a6980dc7e73994d087fb0fa1",
-      "title": "Goa’s Scheduled Tribes population pegged at 1.33 lakh as Centre notifies 2001 Census figures",
-      "translatedTitle": null,
-      "description": "According to the notification, Goa had a total population of 13,47,668 (13.47 lakh) in the 2001 Census, of which 1,33,156 (1.33 lakh) belonged to Scheduled Tribes",
-      "url": "https://www.thehindu.com/news/national/goa/centre-notifies-2001-census-figures-of-scheduled-tribes-in-goa-at-99-of-total-population/article71855440.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/goa/centre-notifies-2001-census-figures-of-scheduled-tribes-in-goa-at-99-of-total-population/article71855440.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-25T02:46:35Z",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/ko81b0/article71855451.ece/alternates/LANDSCAPE_1200/Goa1.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "84b68ba42fb9383d6b70",
+      "clusterId": "a5f2efde786c5c1e50b2",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
         {
-          "id": "cd0f58ae014882fb29d4e163",
-          "title": "India news Live Updates, 25 December 2026: Centre notifies Goa’s 2001 Census ST population at 1.33 lakh ahead of 2027 Assembly polls",
+          "id": "c8f7999f26f8a78bc2cc588b",
+          "title": "Delhi sees blanket of fog on Christmas morning, AQI remains ‘very poor’",
           "translatedTitle": null,
-          "description": null,
-          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434/",
-          "canonicalUrl": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434",
-          "sourceName": "The Indian Express",
-          "sourceDomain": "indianexpress.com",
+          "description": "According to the India Meteorological Department (IMD), visibility at Safdarjung deteriorated through the night, falling to 300 metres at 8am.",
+          "url": "https://www.hindustantimes.com/india-news/delhi-sees-blanket-of-fog-on-christmas-morning-aqi-remains-very-poor-weather-aqi-imd-101798170842642.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/delhi-sees-blanket-of-fog-on-christmas-morning-aqi-remains-very-poor-weather-aqi-imd-101798170842642.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
           "sourceCountry": "IN",
           "editionCountry": "IN",
           "coverageCountries": [
             "IN"
           ],
           "language": "en",
-          "publishedAt": "2026-12-25T03:22:44Z",
-          "imageUrl": "https://images.indianexpress.com/2026/12/goa-5.jpg",
+          "publishedAt": "2026-12-25T04:05:16Z",
+          "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Weather-39_1798110568422_BGol_1798110584690_TVps_3_1798171302635_vdb0_1798171302782_vSja_eeabed4b-625d-4f8b-8d96-8f549cf84003_IAJK.jpg",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-25T04:18:50Z",
+          "retrievedAt": "2026-12-25T08:18:30Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "84b68ba42fb9383d6b70",
+          "clusterId": "a5f2efde786c5c1e50b2",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "india news live updates 25 december 2026 centre notifies goa s 2001 census st population at 1 33 lakh ahead of 2027 assembly polls"
+          "sourceQuality": 1.0,
+          "normalizedTitle": "delhi sees blanket of fog on christmas morning aqi remains very poor"
         }
       ],
-      "rankingScore": 7.23981
+      "rankingScore": 7.21292
     },
     {
-      "id": "05c927116b2c6cc2df697dd2",
-      "title": "Hyderabad: A city soaring skywards, its farmers kept grounded",
+      "id": "c886d6768a0432a2ee9f1445",
+      "title": "MGNREGA left in disarray in Uttar Pradesh, CM must answer: Congress",
       "translatedTitle": null,
-      "description": "As Hyderabad’s real-estate boom sends land prices soaring, an estimated 50,000 farmers across 700 villages remain unable to build on or fully exploit their properties, thanks to conservation-zone restrictions under HMDA’s 2013 Master Plan. V. Geetanath highlights their struggle to unlock the value of land worth crores, the alleged disparity in development permissions and their demand for a review of zoning rules",
-      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-a-city-soaring-skywards-its-farmers-kept-grounded/article71852450.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/telangana/hyderabad-a-city-soaring-skywards-its-farmers-kept-grounded/article71852450.ece",
+      "description": "Poor labourers do not need empty propaganda but require the right to work, and demanded that Chief Minister Yogi Adityanath answer these questions raised in the CAG report, says Congress",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -254,118 +436,28 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-25T02:00:03Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/25iwhy/article71854434.ece/alternates/LANDSCAPE_1200/Nehru%20Outer%20Ring%20Road%20village%20showing%20their%20agricultural%20land%2005.jpg",
+      "publishedAt": "2026-12-25T06:45:36Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/kc6sue/article71855782.ece/alternates/LANDSCAPE_1200/TH15-Sobhana-VBGGBGHJ9RD.3.jpg.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "883be1d1de8c62c3efb6",
+      "clusterId": "68b6fd6cb278d93f629c",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.10463
+      "rankingScore": 7.18855
     },
     {
-      "id": "e7ba0985dc822e8e0b5f43c8",
-      "title": "BJP banks on Yogi Adityanath’s clean image and policies for a third term in Uttar Pradesh",
+      "id": "75c4fe6e358261ce6afcc675",
+      "title": "Army jawan stabbed to death following road rage incident in Bihar",
       "translatedTitle": null,
-      "description": "The BJP also believes friction between the Samajwadi Party and Congress over seat-sharing, and the Congress’s campaign weaknesses, work in its favor.",
-      "url": "https://www.hindustantimes.com/india-news/bjp-banks-on-yogi-adityanath-s-clean-image-and-policies-for-a-third-term-in-uttar-pradesh-101798171242410.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/bjp-banks-on-yogi-adityanath-s-clean-image-and-policies-for-a-third-term-in-uttar-pradesh-101798171242410.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-25T04:08:08Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Chief-minister-Yogi-Adityanath-addresses-the--Samr_1798171546085_nSZx_1798171546305_YJEj_94d76bc4-7915-4b65-98d6-b56f6f3cf32c_xzsp.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e8f63f04927eddf8a496",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.07823
-    },
-    {
-      "id": "cc523faf035be7fcb3551069",
-      "title": "In Thar wilderness, young Great Indian Bustards brave human perils",
-      "translatedTitle": null,
-      "description": "The captive-bred chicks were destined to be pioneers. Their trajectory beyond the sanctuary would works towards recasting the future of the endangered species.",
-      "url": "https://www.hindustantimes.com/india-news/in-thar-wilderness-young-great-indian-bustards-brave-human-perils-rajasthan-jaisalmer-101798166289994.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/in-thar-wilderness-young-great-indian-bustards-brave-human-perils-rajasthan-jaisalmer-101798166289994.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-25T03:33:37Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/PTI11-21-2026-000026B-0_1798166451780_1krZ_1798166468874_6ar0_231e3129-dcbd-4df4-9f1c-bb44cd3f92de_EGqI.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b57f7e6c1b6a42b14cfd",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.00971
-    },
-    {
-      "id": "87def854fbf200cbcab608a2",
-      "title": "\"Can Deport\": Canada Warns Citizens Against Joining Anti-Government Protests In India",
-      "translatedTitle": null,
-      "description": "The update follows the Indian central government's recent move to tighten immigration rules.",
-      "url": "https://www.ndtv.com/world-news/can-deport-canada-warns-citizens-against-joining-anti-government-protests-in-india-12510555",
-      "canonicalUrl": "https://ndtv.com/world-news/can-deport-canada-warns-citizens-against-joining-anti-government-protests-in-india-12510555",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-25T02:12:31Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/t2k4y6s5v_india-canada-flag_625x300_24_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "7c401743213c7d9d98e9",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.85709
-    },
-    {
-      "id": "7356913f5ef677f78a7de192",
-      "title": "Between temple bells and election drums",
-      "translatedTitle": null,
-      "description": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. But beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and livelihoods, reports Ishita Mishra",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+      "description": "The 27-year-old, posted with the Aviation Corps in Assam, was allegedly attacked along with his brothers; three persons detained",
+      "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-following-road-rage-incident-in-bihar/article71852698.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-following-road-rage-incident-in-bihar/article71852698.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -374,109 +466,19 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T23:20:15Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/ncknq1/article71850181.ece/alternates/LANDSCAPE_1200/SKH_2084A.jpg",
+      "publishedAt": "2026-12-25T05:58:18Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/9dvtjb/article71855734.ece/alternates/LANDSCAPE_1200/iStock-523699180.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "542c13cdc277a58569e0",
+      "clusterId": "f27a4c04ea04b61d8931",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.83854,
-      "related": []
-    },
-    {
-      "id": "8b0a6886ceed9a242b11f1cf",
-      "title": "115 Killed, Over 5,600 Affected As Heavy Floods Hit Congo",
-      "translatedTitle": null,
-      "description": "Heavy rains are expected until at least February.",
-      "url": "https://www.ndtv.com/world-news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-12510547",
-      "canonicalUrl": "https://ndtv.com/world-news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-12510547",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-25T01:59:19Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/aveinej2d_congo-flood_625x300_25_December_26.jpeg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "85a5bd3c41a10369ca37",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.83331
-    },
-    {
-      "id": "3646a19318ad5b9db95d9238",
-      "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
-      "translatedTitle": null,
-      "description": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress.",
-      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T22:20:21Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/6gmva9/article71854610.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000197A.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0b5392efdabe977f70ca",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.74852,
-      "related": []
-    },
-    {
-      "id": "9a24904358cf9c04aedb012d",
-      "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
-      "translatedTitle": null,
-      "description": "The deceased, identified as Pradyuman Kumar, was a resident of neighbouring Bhimpur village",
-      "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T21:13:04Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/4p1jqd/article71852129.ece/alternates/LANDSCAPE_1200/iStock-1507362796.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "9a6d0139176ed3742e5f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.70318,
+      "rankingScore": 7.15205,
       "related": [
         {
           "id": "22d3c6c8b23aa7dba2b8d629",
@@ -502,7 +504,7 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "9a6d0139176ed3742e5f",
+          "clusterId": "f27a4c04ea04b61d8931",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
@@ -511,12 +513,12 @@
       ]
     },
     {
-      "id": "f0279652a1e1f6bac2375869",
-      "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+      "id": "753d12a4e598d7d637bb94b5",
+      "title": "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
       "translatedTitle": null,
-      "description": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
-      "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+      "description": "Union Budget should announce revised wages, say leaders",
+      "url": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -525,28 +527,58 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T21:22:37Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/f53et9/article71854444.ece/alternates/LANDSCAPE_1200/TH16-Snehal-MarGARGHQP11.3.jpg.jpg",
+      "publishedAt": "2026-12-25T06:19:37Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/s9d0tn/article71855746.ece/alternates/LANDSCAPE_1200/Years-of-servicG4HGVQ3PB.3.jpg.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "3fc0388766aaea563b33",
+      "clusterId": "0533a4fe1d0e570d1fa8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.66636,
+      "related": [],
+      "rankingScore": 7.14057
+    },
+    {
+      "id": "fcb9549965f6d81ec401632f",
+      "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+      "translatedTitle": null,
+      "description": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress",
+      "url": "https://www.thehindu.com/news/national/haryana/haryana-congress-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71853507.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/haryana/haryana-congress-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71853507.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T06:16:27Z",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0b5392efdabe977f70ca",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.1348,
       "related": []
     },
     {
-      "id": "5433e8ec8607292902f29a0e",
-      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "id": "eff58e6fcfaa109ca1c7461c",
+      "title": "Christmas rush: Traffic curbs in central Delhi, diversions around churches",
       "translatedTitle": null,
-      "description": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-      "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "description": "Those heading to India Gate and Central Vista have been advised to factor in extra travel time, park only in designated parking lots and avoid stopping vehicles on the approach roads",
+      "url": "https://www.thehindu.com/news/cities/Delhi/christmas-rush-traffic-curbs-in-central-delhi-diversions-around-churches/article71855673.ece",
+      "canonicalUrl": "https://thehindu.com/news/cities/Delhi/christmas-rush-traffic-curbs-in-central-delhi-diversions-around-churches/article71855673.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -555,59 +587,90 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T20:45:20Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
+      "publishedAt": "2026-12-25T05:28:01Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/yuf6te/article71855687.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000493B.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "3d374c06561905965c92",
+      "clusterId": "8ead3bced63e0ab11290",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.66558,
       "related": [
         {
-          "id": "57fc33f4b6a9b865bd69e714",
-          "title": "After phone call with Nepal PM, Modi says committed to take friendship to new heights",
+          "id": "7c830345ff5484b9f7fe000d",
+          "title": "Traffic Restrictions In Central Delhi For Christmas Celebrations",
           "translatedTitle": null,
-          "description": null,
-          "url": "https://indianexpress.com/article/india/after-phone-call-with-nepal-pm-modi-says-committed-to-take-friendship-to-new-heights-11020210/",
-          "canonicalUrl": "https://indianexpress.com/article/india/after-phone-call-with-nepal-pm-modi-says-committed-to-take-friendship-to-new-heights-11020210",
-          "sourceName": "The Indian Express",
-          "sourceDomain": "indianexpress.com",
+          "description": "Police have advised motorists against unnecessary travel around the C-Hexagon.",
+          "url": "https://www.ndtv.com/delhi-news/traffic-restrictions-in-central-delhi-for-christmas-celebrations-12510442",
+          "canonicalUrl": "https://ndtv.com/delhi-news/traffic-restrictions-in-central-delhi-for-christmas-celebrations-12510442",
+          "sourceName": "NDTV",
+          "sourceDomain": "ndtv.com",
           "sourceCountry": "IN",
           "editionCountry": "IN",
           "coverageCountries": [
             "IN"
           ],
           "language": "en",
-          "publishedAt": "2026-12-24T18:47:34Z",
-          "imageUrl": "https://images.indianexpress.com/2026/12/nodal-modibalen-3col.jpg",
+          "publishedAt": "2026-12-24T19:47:12Z",
+          "imageUrl": "https://c.ndtvimg.com/2026-11/bahe4cg8_delhi-traffic_625x300_23_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-25T04:18:50Z",
+          "retrievedAt": "2026-12-25T00:18:35Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "3d374c06561905965c92",
+          "clusterId": "8ead3bced63e0ab11290",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "after phone call with nepal pm modi says committed to take friendship to new heights"
+          "rankingScore": 4.91983,
+          "normalizedTitle": "traffic restrictions in central delhi for christmas celebrations",
+          "sourceQuality": 1.0
         }
-      ]
+      ],
+      "rankingScore": 7.09863
     },
     {
-      "id": "336e5d18c2cb9da54c56450e",
-      "title": "President Murmu Meets Nallamala Forest Chenchus From Amrabad Tiger Reserve",
+      "id": "3e835d79d107ca5043d259f5",
+      "title": "Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad",
       "translatedTitle": null,
-      "description": "President Murmu met with a small group of Chenchus from the Amrabad Tiger Reserve on Thursday.",
-      "url": "https://www.ndtv.com/india-news/president-droupadi-murmu-meets-nallamala-forest-chenchus-from-amrabad-tiger-reserve-12510593",
-      "canonicalUrl": "https://ndtv.com/india-news/president-droupadi-murmu-meets-nallamala-forest-chenchus-from-amrabad-tiger-reserve-12510593",
+      "description": "BJP, Congress spar over funding for water projects in Hubballi-Dharwad",
+      "url": "https://www.thehindu.com/news/national/karnataka/civic-body-to-extend-footpath-encroachment-drive-to-all-12-zones-in-hubballi-dharwad/article71852771.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/karnataka/civic-body-to-extend-footpath-encroachment-drive-to-all-12-zones-in-hubballi-dharwad/article71852771.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T05:53:38Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/8ybvig/article71855718.ece/alternates/LANDSCAPE_1200/IMG_IMG_24hbhubballinGT9_2_1_VS9Q9TDB.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d83bc3bcade91dd825d5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.09372
+    },
+    {
+      "id": "b30ead0ea0f11e1a9120647f",
+      "title": "Delhi Celebrates Warm Christmas, Weather Body Warns Of Change Soon",
+      "translatedTitle": null,
+      "description": "The IMD projects daytime highs on Christmas between 22 degrees Celsius and 24 degrees Celsius.",
+      "url": "https://www.ndtv.com/india-news/delhi-celebrates-warm-christmas-weather-body-warns-of-change-soon-imd-12511485",
+      "canonicalUrl": "https://ndtv.com/india-news/delhi-celebrates-warm-christmas-weather-body-warns-of-change-soon-imd-12511485",
       "sourceName": "NDTV",
       "sourceDomain": "ndtv.com",
       "sourceCountry": "IN",
@@ -616,28 +679,118 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-25T00:09:33Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/huk49keqb_president-meets-chenchus_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-25T07:57:23Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/vw0sa2pdf_delhi-fog_625x300_25_December_26.jpeg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "407ecdc2b85540070935",
+      "clusterId": "af35c2b9f405f6cee5c8",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.64648
+      "rankingScore": 7.05727
     },
     {
-      "id": "eb86464311ded87e6536ddf1",
-      "title": "Bank of India temporarily suspends digital services amid cyberattack attempts; SBI Life reports incident",
+      "id": "4113f8b60440ea082938c05f",
+      "title": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
       "translatedTitle": null,
-      "description": "Bank of India suspended its retail and corporate internet banking services until further notice, without specifying a restoration timeline.",
-      "url": "https://www.hindustantimes.com/india-news/bank-of-india-suspends-digital-services-amid-cyberattack-attempts-sbi-life-reports-incident-101798159425560.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/bank-of-india-suspends-digital-services-amid-cyberattack-attempts-sbi-life-reports-incident-101798159425560.html",
+      "description": "While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
+      "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T05:16:37Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/hden97/article71852485.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000336B.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "40a306fe90b9c6eec5c8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.02891
+    },
+    {
+      "id": "e7807948ce407d87787545d0",
+      "title": "Samajwadi, Congress Face-Off Over 'Mohabbat Ki Dukaan' After \"Traitor\" Jibes",
+      "translatedTitle": null,
+      "description": "Rahul Gandhi and Akhilesh Yadav (file)",
+      "url": "https://www.ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360",
+      "canonicalUrl": "https://ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360",
+      "sourceName": "NDTV",
+      "sourceDomain": "ndtv.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T07:30:57Z",
+      "imageUrl": "https://i.ndtvimg.com/i/2017-02/rahul-gandhi-akhilesh-yadav-pti_650x400_61486484095.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "aa3ab81fb43ac62064c7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.00512
+    },
+    {
+      "id": "fa7559ea27747e25c097cb8d",
+      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+      "translatedTitle": null,
+      "description": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance...",
+      "url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T04:53:52Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/6rysb7/article68645196.ece/alternates/LANDSCAPE_1200/thvli%20hammer%20law%20Lok%20Adalat%20legal%20-%20Reuters.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "18db4ef9c4f68348fb31",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.99016
+    },
+    {
+      "id": "4ce5f073976e7c72523eca32",
+      "title": "‘Only the poor suffer’: High court moots full village consent for Uttarakhand stone crushers",
+      "translatedTitle": null,
+      "description": "Citing Supreme Court rulings, the bench said the right to life under Article 21 of the Constitution included the right to a pollution-free environment.",
+      "url": "https://www.hindustantimes.com/india-news/only-the-poor-suffer-high-court-moots-full-village-consent-for-uttarakhand-stone-crushers-101798180672721.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/only-the-poor-suffer-high-court-moots-full-village-consent-for-uttarakhand-stone-crushers-101798180672721.html",
       "sourceName": "Hindustan Times",
       "sourceDomain": "hindustantimes.com",
       "sourceCountry": "IN",
@@ -646,20 +799,141 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-25T01:07:18Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/Bank-of-India-logo-768x432_1798160457873_2A3J_1798160465486_NtDq_2b38e5e2-5ec5-44d5-9ca2-c6a3c01fb487_ZDCE.png",
+      "publishedAt": "2026-12-25T07:17:31Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/photo-1659257931067-b838948526f1_1798182918865_CKBz_1798182937069_Z34T_c8f4e642-235d-4eb9-add0-c4bebddfe3a8_bJ32.jpg",
       "imageAlt": null,
-      "category": "Business",
+      "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "a408b012a160302c5e78",
+      "clusterId": "6e96cebd67dbe544446e",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.74241
+      "rankingScore": 6.97909
+    },
+    {
+      "id": "8c75f30c0f69758e6d772e8a",
+      "title": "Video: All Flights Cancelled At Srinagar Airport Amid Heavy Snowfall",
+      "translatedTitle": null,
+      "description": "The runway at Srinagar airport",
+      "url": "https://www.ndtv.com/india-news/video-all-flights-cancelled-at-srinagar-airport-amid-heavy-snowfall-12511144",
+      "canonicalUrl": "https://ndtv.com/india-news/video-all-flights-cancelled-at-srinagar-airport-amid-heavy-snowfall-12511144",
+      "sourceName": "NDTV",
+      "sourceDomain": "ndtv.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T06:15:27Z",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/vzi2nxzn1_srinagar-airport_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8b0b1a1846ddb7ea3167",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "14f551835f70a91345bd1ddc",
+          "title": "Video: Srinagar airport operations suspended after heavy snowfall",
+          "translatedTitle": null,
+          "description": "IndiGo issued a travel advisory, warning passengers that “unfavourable weather conditions” in Srinagar had affected flight schedules.",
+          "url": "https://www.hindustantimes.com/india-news/srinagar-airport-operations-suspended-after-heavy-snowfall-akasa-air-flight-diverted-to-mumbai-101798171264622.html",
+          "canonicalUrl": "https://hindustantimes.com/india-news/srinagar-airport-operations-suspended-after-heavy-snowfall-akasa-air-flight-diverted-to-mumbai-101798171264622.html",
+          "sourceName": "Hindustan Times",
+          "sourceDomain": "hindustantimes.com",
+          "sourceCountry": "IN",
+          "editionCountry": "IN",
+          "coverageCountries": [
+            "IN"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-25T04:42:04Z",
+          "imageUrl": null,
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-25T08:18:30Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8b0b1a1846ddb7ea3167",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "video srinagar airport operations suspended after heavy snowfall"
+        }
+      ],
+      "rankingScore": 6.91298
+    },
+    {
+      "id": "b5a839ba2358f8a35e939fe9",
+      "title": "Youth Congress targets Owaisi, Stalin in attack over delimitation row in 'All India Gaddar' campaign",
+      "translatedTitle": null,
+      "description": "The Youth Congress named five Opposition leaders who either voted for the three delimitation-linked bills in Parliament or abstained from it as “traitors”.",
+      "url": "https://www.hindustantimes.com/india-news/gaddareazam-youth-congress-targets-opposition-leaders-owaisi-stalin-kanimozhi-traitor-remark-row-delimitation-bjp-rahul-gandhi-101798172641802.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/gaddareazam-youth-congress-targets-opposition-leaders-owaisi-stalin-kanimozhi-traitor-remark-row-delimitation-bjp-rahul-gandhi-101798172641802.html",
+      "sourceName": "Hindustan Times",
+      "sourceDomain": "hindustantimes.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T05:09:12Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/PTI12-21-2026-000317A-0_1798173015703_AbT0_1798173041388_c8rx_f8758261-e216-41b8-ab98-a22a97df050f_Gs8N.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "26604ab3ae16d0ab3b9c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.74618
+    },
+    {
+      "id": "c6797bd4872f612f7a45396e",
+      "title": "Court rejects CBI closure report in NEET aspirant’s death case in Patna",
+      "translatedTitle": null,
+      "description": "The girl's family had alleged that she was sexually assaulted, accusing authorities of attempting a cover-up.",
+      "url": "https://www.hindustantimes.com/india-news/court-rejects-cbi-closure-report-in-neet-aspirant-s-death-case-in-patna-101798171779142.html",
+      "canonicalUrl": "https://hindustantimes.com/india-news/court-rejects-cbi-closure-report-in-neet-aspirant-s-death-case-in-patna-101798171779142.html",
+      "sourceName": "Hindustan Times",
+      "sourceDomain": "hindustantimes.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-25T04:13:36Z",
+      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/CBI_1798171901337_jNuq_1798171901461_h7Gv_7d4999d8-843d-42dc-b381-ecc2358e5565_V6HY.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T08:18:30Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "fbb4acaf3fe9028171d1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.65354
     },
     {
       "id": "3480fe00b2f9548e570a9a6d",
@@ -688,8 +962,8 @@
       "clusterId": "c0038ce858b55feab1f8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.66361
+      "rankingScore": 5.17085,
+      "related": []
     },
     {
       "id": "48d2e3ebe5cce975123eafd3",
@@ -718,8 +992,8 @@
       "clusterId": "9d799ada166d17377c9d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.25601
+      "rankingScore": 4.76476,
+      "related": []
     },
     {
       "id": "f24bdaea1e77fb97bbeb3e49",
@@ -748,217 +1022,7 @@
       "clusterId": "e696d00911858c60e46f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.11314
-    },
-    {
-      "id": "2f61a63e5ce5d36f1cb6c045",
-      "title": "IndiGo Extends Riyadh Flight Suspension Till January 15",
-      "translatedTitle": null,
-      "description": "IndiGo announced on Thursday that it has extended the suspension of its flights to and from Riyadh.",
-      "url": "https://www.ndtv.com/india-news/indigo-extends-saudi-arabia-flight-suspension-till-january-15-12510543",
-      "canonicalUrl": "https://ndtv.com/india-news/indigo-extends-saudi-arabia-flight-suspension-till-january-15-12510543",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T22:07:49Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/plff4lvyl_indigo-photo-indigo-on-x_625x300_14_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T00:18:35Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0f675428a5777e316765",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.11031,
-      "related": []
-    },
-    {
-      "id": "bfc388a763d4b673e7e99707",
-      "title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
-      "translatedTitle": null,
-      "description": "He also lauded the approval of the six-laning of a highway between Hyderabad and Vijayawada, and said it will facilitate faster and more convenient travel between the two cities",
-      "url": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T18:41:12Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/dozq23/article71854370.ece/alternates/LANDSCAPE_1200/20261224023L.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e7b8eb6e762b24f35836",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.10862,
-      "related": []
-    },
-    {
-      "id": "d5f5e76af94e2c9d38fc897f",
-      "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi",
-      "translatedTitle": null,
-      "description": "From an interactive, Dadaist-inspired show to a brush with history and an artist’s retrospective, here are three exhibitions in Kochi that deserve a spot on your must-see list",
-      "url": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
-      "canonicalUrl": "https://thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T18:37:11Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/dx7o3y/article71853468.ece/alternates/LANDSCAPE_1200/Harssimran.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1aeda9d7b3a97e6797c2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.10384,
-      "related": []
-    },
-    {
-      "id": "a3887808fc82b79fee09f295",
-      "title": "Bangladesh Signs $2.3 Billion Deal To Acquire 20 Chinese J-10CE Fighter Jets",
-      "translatedTitle": null,
-      "description": "The deal, estimated by local media to be worth $2.3 billion, was signed on Thursday.",
-      "url": "https://www.ndtv.com/world-news/bangladesh-signs-2-3-billion-deal-to-acquire-20-chinese-j-10ce-fighter-jets-12510486",
-      "canonicalUrl": "https://ndtv.com/world-news/bangladesh-signs-2-3-billion-deal-to-acquire-20-chinese-j-10ce-fighter-jets-12510486",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T20:41:37Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/cq88fznvz_j10ce-multirole-combat-aircraft_625x300_25_December_26.jpeg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T00:18:35Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "47bdccfbddc7cde06b0b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.99061,
-      "related": []
-    },
-    {
-      "id": "e7aca2f411d6347baec63e30",
-      "title": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
-      "translatedTitle": null,
-      "description": "Swathi's severed head is yet to be recovered",
-      "url": "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327",
-      "canonicalUrl": "https://ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T20:07:48Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-12/ezpgrjckk_coimbatore-beheading_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T00:18:35Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "db8380fccb6875683db0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.9462,
-      "related": []
-    },
-    {
-      "id": "7d659b66844c09ef07cffa04",
-      "title": "UP minister Sanjay Nishad renews pressure on reservation issue, threatens to reconsider alliance with BJP",
-      "translatedTitle": null,
-      "description": "Sanjay Nishad says he will lead the riverine community’s march from Lucknow to 18 divisions of the state to highlight the party’s demand.",
-      "url": "https://www.hindustantimes.com/india-news/up-minister-sanjay-nishad-renews-pressure-on-reservation-issue-threatens-to-reconsider-alliance-with-bjp-101798142716309.html",
-      "canonicalUrl": "https://hindustantimes.com/india-news/up-minister-sanjay-nishad-renews-pressure-on-reservation-issue-threatens-to-reconsider-alliance-with-bjp-101798142716309.html",
-      "sourceName": "Hindustan Times",
-      "sourceDomain": "hindustantimes.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T20:05:15Z",
-      "imageUrl": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/Uttar-Pradesh-minister-Sanjay-Nishad-during-his-pa_1798142712797_y23c.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "23a77d008ff9f389f599",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.94291
-    },
-    {
-      "id": "7c830345ff5484b9f7fe000d",
-      "title": "Traffic Restrictions In Central Delhi For Christmas Celebrations",
-      "translatedTitle": null,
-      "description": "Police have advised motorists against unnecessary travel around the C-Hexagon.",
-      "url": "https://www.ndtv.com/delhi-news/traffic-restrictions-in-central-delhi-for-christmas-celebrations-12510442",
-      "canonicalUrl": "https://ndtv.com/delhi-news/traffic-restrictions-in-central-delhi-for-christmas-celebrations-12510442",
-      "sourceName": "NDTV",
-      "sourceDomain": "ndtv.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T19:47:12Z",
-      "imageUrl": "https://c.ndtvimg.com/2026-11/bahe4cg8_delhi-traffic_625x300_23_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T00:18:35Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "99d05e693dc87148f97e",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.91983,
+      "rankingScore": 4.65033,
       "related": []
     },
     {
@@ -988,37 +1052,7 @@
       "clusterId": "d984a69d0f2f6efbd7df",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.89113,
-      "related": []
-    },
-    {
-      "id": "8f2a5c2294c311b42e535303",
-      "title": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T20:58:53Z",
-      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "a3730bc4d9125a8dcbba",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.88383,
+      "rankingScore": 4.6242,
       "related": []
     },
     {
@@ -1048,38 +1082,8 @@
       "clusterId": "9540a25fadb6532c61a6",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.8783,
+      "rankingScore": 4.61392,
       "related": []
-    },
-    {
-      "id": "47f2b7e1cf74f69bd2b6a565",
-      "title": "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.thehindu.com/news/national/kerala/bus-drivers-licence-suspended-for-six-months-over-infopark-employees-death-in-keralams-kochi/article71853865.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/kerala/bus-drivers-licence-suspended-for-six-months-over-infopark-employees-death-in-keralams-kochi/article71853865.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T20:54:27Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/gsvp5e/article71854301.ece/alternates/LANDSCAPE_1200/High-level-meetGLRGSQKM6.3.jpg.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "8bc6a0fb194186d46086",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.87783
     },
     {
       "id": "162765426eb7c1bc7ba56f27",
@@ -1108,7 +1112,7 @@
       "clusterId": "38aa4b24271131401c95",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.87682,
+      "rankingScore": 4.61274,
       "related": []
     },
     {
@@ -1138,7 +1142,7 @@
       "clusterId": "570867755405f994988c",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.86496,
+      "rankingScore": 4.60324,
       "related": []
     },
     {
@@ -1168,7 +1172,7 @@
       "clusterId": "a894f697d8589d3cad74",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.86165,
+      "rankingScore": 4.60059,
       "related": []
     },
     {
@@ -1198,7 +1202,7 @@
       "clusterId": "c2e2d42aa15788b9bac1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.86123,
+      "rankingScore": 4.60025,
       "related": []
     },
     {
@@ -1221,33 +1225,33 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
+      "retrievedAt": "2026-12-25T08:18:30Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "dd0942d3e8c77d57bc73",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.85674
+      "rankingScore": 4.59666,
+      "related": []
     },
     {
-      "id": "1c3ada772a747cceaf974c77",
-      "title": "Amid Siang protests, government looks at back-up options for dam project",
+      "id": "bfc388a763d4b673e7e99707",
+      "title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
       "translatedTitle": null,
-      "description": null,
-      "url": "https://indianexpress.com/article/india/amid-siang-protests-government-back-up-options-dam-project-11020241/",
-      "canonicalUrl": "https://indianexpress.com/article/india/amid-siang-protests-government-back-up-options-dam-project-11020241",
-      "sourceName": "The Indian Express",
-      "sourceDomain": "indianexpress.com",
+      "description": "He also lauded the approval of the six-laning of a highway between Hyderabad and Vijayawada, and said it will facilitate faster and more convenient travel between the two cities",
+      "url": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
       "editionCountry": "IN",
       "coverageCountries": [
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T22:30:20Z",
-      "imageUrl": "https://images.indianexpress.com/2026/12/nodal-Siang-3col_20261127111725_20261224201530.jpg",
+      "publishedAt": "2026-12-24T18:41:12Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/dozq23/article71854370.ece/alternates/LANDSCAPE_1200/20261224023L.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
@@ -1255,11 +1259,41 @@
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "8dae5e3273be80fcb04b",
+      "clusterId": "e7b8eb6e762b24f35836",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.83318
+      "rankingScore": 4.58214,
+      "related": []
+    },
+    {
+      "id": "d5f5e76af94e2c9d38fc897f",
+      "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi",
+      "translatedTitle": null,
+      "description": "From an interactive, Dadaist-inspired show to a brush with history and an artist’s retrospective, here are three exhibitions in Kochi that deserve a spot on your must-see list",
+      "url": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
+      "canonicalUrl": "https://thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T18:37:11Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/dx7o3y/article71853468.ece/alternates/LANDSCAPE_1200/Harssimran.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T04:18:50Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1aeda9d7b3a97e6797c2",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.57831,
+      "related": []
     },
     {
       "id": "449630bc2af00b231ede644e",
@@ -1288,7 +1322,37 @@
       "clusterId": "dd293fb50617519ba2a7",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.82824,
+      "rankingScore": 4.57383,
+      "related": []
+    },
+    {
+      "id": "1c3ada772a747cceaf974c77",
+      "title": "Amid Siang protests, government looks at back-up options for dam project",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://indianexpress.com/article/india/amid-siang-protests-government-back-up-options-dam-project-11020241/",
+      "canonicalUrl": "https://indianexpress.com/article/india/amid-siang-protests-government-back-up-options-dam-project-11020241",
+      "sourceName": "The Indian Express",
+      "sourceDomain": "indianexpress.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T22:30:20Z",
+      "imageUrl": "https://images.indianexpress.com/2026/12/nodal-Siang-3col_20261127111725_20261224201530.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T04:18:50Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8dae5e3273be80fcb04b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.42609,
       "related": []
     },
     {
@@ -1318,37 +1382,7 @@
       "clusterId": "46268dcca0a80867e815",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.8176
-    },
-    {
-      "id": "66e62956f5f2df735b32e53a",
-      "title": "Christmas Eve brings families together at Madurai churches",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
-      "sourceName": "The Hindu",
-      "sourceDomain": "thehindu.com",
-      "sourceCountry": "IN",
-      "editionCountry": "IN",
-      "coverageCountries": [
-        "IN"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-24T19:32:34Z",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/ea3lf3/article71854377.ece/alternates/LANDSCAPE_1200/9864_25_12_2026_0_1_43_2_IMG_20261224_235932.JPG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-25T04:18:50Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "8489f9019d14d3a4430d",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 4.77139,
+      "rankingScore": 4.41361,
       "related": []
     },
     {
@@ -1378,8 +1412,8 @@
       "clusterId": "a37907f093ff80e325e8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.74834
+      "rankingScore": 4.35813,
+      "related": []
     },
     {
       "id": "e44dcdfc149f9f9e9a8ff367",
@@ -1408,16 +1442,16 @@
       "clusterId": "4e67bd20bec3988ec90e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.74346
+      "rankingScore": 4.35423,
+      "related": []
     },
     {
-      "id": "2c327e40610f69f9c0a15abf",
-      "title": "T.N. govt. reshuffles IAS officers",
+      "id": "8f2a5c2294c311b42e535303",
+      "title": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
       "translatedTitle": null,
       "description": null,
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
-      "canonicalUrl": "https://thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
       "sourceName": "The Hindu",
       "sourceDomain": "thehindu.com",
       "sourceCountry": "IN",
@@ -1426,7 +1460,7 @@
         "IN"
       ],
       "language": "en",
-      "publishedAt": "2026-12-24T18:48:37Z",
+      "publishedAt": "2026-12-24T20:58:53Z",
       "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
       "imageAlt": null,
       "category": "Domestic",
@@ -1435,10 +1469,40 @@
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "e91e6b3a7a9103b34a37",
+      "clusterId": "a3730bc4d9125a8dcbba",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 4.7175,
+      "rankingScore": 4.32248,
+      "related": []
+    },
+    {
+      "id": "47f2b7e1cf74f69bd2b6a565",
+      "title": "Bus driver’s licence suspended for six months over Infopark employee’s death in Keralam’s Kochi",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.thehindu.com/news/national/kerala/bus-drivers-licence-suspended-for-six-months-over-infopark-employees-death-in-keralams-kochi/article71853865.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/kerala/bus-drivers-licence-suspended-for-six-months-over-infopark-employees-death-in-keralams-kochi/article71853865.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T20:54:27Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/gsvp5e/article71854301.ece/alternates/LANDSCAPE_1200/High-level-meetGLRGSQKM6.3.jpg.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T04:18:50Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8bc6a0fb194186d46086",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.31768,
       "related": []
     },
     {
@@ -1468,8 +1532,38 @@
       "clusterId": "f268d63262f02b68a3fc",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.61973
+      "rankingScore": 4.25512,
+      "related": []
+    },
+    {
+      "id": "66e62956f5f2df735b32e53a",
+      "title": "Christmas Eve brings families together at Madurai churches",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T19:32:34Z",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ea3lf3/article71854377.ece/alternates/LANDSCAPE_1200/9864_25_12_2026_0_1_43_2_IMG_20261224_235932.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T04:18:50Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8489f9019d14d3a4430d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.23242,
+      "related": []
     },
     {
       "id": "1787b4d069abe258f2730549",
@@ -1498,8 +1592,38 @@
       "clusterId": "fb0b23bd52d734ebf80d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 4.53854
+      "rankingScore": 4.19009,
+      "related": []
+    },
+    {
+      "id": "2c327e40610f69f9c0a15abf",
+      "title": "T.N. govt. reshuffles IAS officers",
+      "translatedTitle": null,
+      "description": null,
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
+      "canonicalUrl": "https://thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
+      "sourceName": "The Hindu",
+      "sourceDomain": "thehindu.com",
+      "sourceCountry": "IN",
+      "editionCountry": "IN",
+      "coverageCountries": [
+        "IN"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-24T18:48:37Z",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-25T04:18:50Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e91e6b3a7a9103b34a37",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 4.18926,
+      "related": []
     }
   ]
 }
