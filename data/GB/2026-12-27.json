@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:18:01Z",
-  "lastAttemptAt": "2026-12-27T04:18:01Z",
-  "lastSuccessfulUpdate": "2026-12-27T04:18:01Z",
-  "status": "current",
+  "generatedAt": "2026-12-27T08:18:15Z",
+  "lastAttemptAt": "2026-12-27T08:18:15Z",
+  "lastSuccessfulUpdate": "2026-12-27T08:18:15Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 19,
+  "articleCount": 45,
   "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-27T04:18:00Z",
-      "lastSuccessAt": "2026-12-27T04:18:00Z",
-      "articlesRetrieved": 30,
-      "responseTimeMs": 386,
+      "lastAttemptAt": "2026-12-27T08:18:14Z",
+      "lastSuccessAt": "2026-12-27T08:18:14Z",
+      "articlesRetrieved": 32,
+      "responseTimeMs": 341,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-27T04:18:00Z",
-      "lastSuccessAt": "2026-12-27T04:18:00Z",
-      "articlesRetrieved": 142,
-      "responseTimeMs": 262,
+      "lastAttemptAt": "2026-12-27T08:18:14Z",
+      "lastSuccessAt": "2026-12-27T08:18:14Z",
+      "articlesRetrieved": 144,
+      "responseTimeMs": 245,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-27T04:18:00Z",
-      "lastSuccessAt": "2026-12-27T04:18:00Z",
+      "lastAttemptAt": "2026-12-27T08:18:14Z",
+      "lastSuccessAt": "2026-12-27T08:18:14Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 474,
+      "responseTimeMs": 415,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-27T04:18:00Z",
-      "lastSuccessAt": "2026-12-27T04:18:00Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 406,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-27T08:18:14Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
@@ -85,8 +85,368 @@
       "clusterId": "7be638e639c5c81d8bfa",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 8.22517,
+      "related": []
+    },
+    {
+      "id": "784048e626fda5410b4f0c49",
+      "title": "Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture",
+      "translatedTitle": null,
+      "description": "Unesco added Iceland’s swimming pool culture to its list of intangible cultural heritage in December 2025. Photographer Jonathan Browning documented how this looks in reality at public pools, tourist lagoons and a natural spring in the hills At half past six on an October morning, Vesturbæjarlaug in Reykjavík is already thick with steam and small talk. A group of regulars are first through the doors at opening time. They swim lengths or simply float in the warm water, then at 7.30am on the dot t",
+      "url": "https://www.theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:00:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/cef60270c09d0e17f0519ca525543f2d63efb2f5/402_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=086d58bca10de1eaaa3aff4c6e21d4a4",
+      "imageAlt": null,
+      "category": "Culture",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "645da0fffdc492f29152",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 8.72004
+      "rankingScore": 7.50466
+    },
+    {
+      "id": "f02a21b971f0a426533aa96a",
+      "title": "Demonstrators clash with police at Tel Aviv protest",
+      "translatedTitle": null,
+      "description": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/videos/cqvgge7yl0x4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:58:57Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a6275c76cabb5fcf95ca",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.42102
+    },
+    {
+      "id": "3c33d8db4b17eea7971d9ed0",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "translatedTitle": null,
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c50mmvep8xwzo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:45:52Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "957df0f33f04a7e4ba09",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.395
+    },
+    {
+      "id": "8b807afc93ec9b24704214fd",
+      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "translatedTitle": null,
+      "description": "A first look at what is dominating Sunday's front page headlines.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6x22ywwq58eo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:13:09Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "b53712dc82255455a7e5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.3313
+    },
+    {
+      "id": "25dde165f5c43b27f0537f50",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "translatedTitle": null,
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw5yy4l24873o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:48:17Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4082c395d55172c25291",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.28415
+    },
+    {
+      "id": "c80da3633ac45984876370cb",
+      "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+      "translatedTitle": null,
+      "description": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preserved Hundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise towers and vantage points, according to enthusiasts, who warn that the dormant devices could be lost for ever if they are not preserved. Radio buffs say that equipment stuffed in chimneys, bolted to rooftops and hidden in trees across London should b",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:00:47Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/5a16f720d821d1a4029ea54f36a374a83c1bfb89/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=682a91b244892c7b644618d12b889d45",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "92d9553092f91d570078",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.15469
+    },
+    {
+      "id": "8f3cf2a59639ded76b4bf551",
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "translatedTitle": null,
+      "description": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India,",
+      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:15:17Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "955359fe5da09d8f9ac0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.06539
+    },
+    {
+      "id": "79f89779328cca5dac03c60b",
+      "title": "Coming to America v Culinary Class Wars: the perfect Betwixtmas watch? | The Close Up Culture Swap",
+      "translatedTitle": null,
+      "description": "It's that odd time between Christmas and new year: nobody knows what day it is, the whole family is on the sofa and someone has to choose what to watch. Carys and Lanre each bring a contender, and Lanre has three rules for getting it right. First up is Coming to America, the 1988 comedy starring Eddie Murphy and Arsenio Hall. Is it peak Murphy? And has it aged well? Then, Lanre tries Korean reality TV for the first time with Netflix's Culinary Class Wars – and it's a long way from the gentle Bri",
+      "url": "https://www.theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap",
+      "canonicalUrl": "https://theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b1c1b6cb359faf043731dbbc54297e2ca5b07306/285_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=d70f2a755f11d3cf60904eb55bfaf8f6",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d00d0d8699e1774b5f68",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.03768
+    },
+    {
+      "id": "dea80801422fdf70a747e5fb",
+      "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+      "translatedTitle": null,
+      "description": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending A heavily pregnant woman was being told off by a judge. She was in court for stealing hundreds of pounds’ worth of wine from a shop in Bristol, the sort of offence she had committed on a string of previous occasions – and been jailed for. But the district judge Joanna Dickens said the mother-to-be would not go to prison immediately. Dickens told her this particular court “bent over backwards” no",
+      "url": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+      "canonicalUrl": "https://theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:44Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/d1b2d90396cd27edcb9d433ce0bb45d93a89b0f7/771_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=984e0a25f0be10f48db9aae2c822d751",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "273671067209f81882dc",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.03762
+    },
+    {
+      "id": "46d5884375e890d1612c38af",
+      "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+      "translatedTitle": null,
+      "description": "From Mike Tyson to Melania Trump, Larry David in a powdered wig and Claudia Winkleman’s ill-fated chatshow, here are the biggest TV turkeys of 2026 We all know what a talented writer and performer Larry David is. That made this historical sketch show all the more disappointing. It’s basically the comedy aesthetic of Curb Your Enthusiasm (excruciating embarrassment, boredom and awkwardness), only dressed in breeches and a powdered wig, twiddling its thumbs and assuming that coasting on reputation",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:44Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/7fd44ca3585d37356f2bcd6f445bc7b84db6fc6b/159_0_1602_1281/master/1602.jpg?width=140&quality=85&auto=format&fit=max&s=c1050b5648e80cce06f825c598ad90c2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "01b69d882b23e1f941f4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.03762
+    },
+    {
+      "id": "1f87888b7d1244439237693e",
+      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "translatedTitle": null,
+      "description": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful by saying: “Stop quoting laws to men with swords.” Majid al-Ansar",
+      "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+      "canonicalUrl": "https://theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:00:43Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c1e0104960e21e19fced291a0d4778a99dce2267/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=1da637f901f3fc57b4343baa3011d986",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9470088cd1b535058fb1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.92693
+    },
+    {
+      "id": "6f4e868c90c149ed7402d5cf",
+      "title": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
+      "translatedTitle": null,
+      "description": "Nadiia Nehra reveals that Russian soldiers dressed as women to evade drones and describes her dramatic evacuation During the early months of occupation, Nadiia Nehra remembers the Russian soldiers who arrived in her town of Oleshky as polite. They would queue up in the supermarket. When residents waved yellow and blue Ukrainian flags in the main square, shortly after Vladimir Putin’s invasion, they did not open fire. Mostly, they hid in cottages. Over time, however, the occupiers became increasi",
+      "url": "https://www.theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:00:43Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/bb3c86f826fe39ddeac4dbaf8ae0a9dddf2ebce6/943_0_4839_3870/master/4839.jpg?width=140&quality=85&auto=format&fit=max&s=ffab01eed1d82a4e1702a3e057ca05fe",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "805e5bbb146c170f0808",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.92693
     },
     {
       "id": "581e8fa148cf2870640ffa06",
@@ -115,98 +475,38 @@
       "clusterId": "3ccd6e6e315abf5223f5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.09342
+      "rankingScore": 6.65597,
+      "related": []
     },
     {
-      "id": "3c33d8db4b17eea7971d9ed0",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "id": "ce14ca4dacd66630d2b19639",
+      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
       "translatedTitle": null,
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c50mmvep8xwzo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
+      "description": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-27T00:40:13Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "publishedAt": "2026-12-27T01:52:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=cf1fbc48b02e4247e92c945a438c94a4",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
+      "retrievedAt": "2026-12-27T08:18:14Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "957df0f33f04a7e4ba09",
+      "clusterId": "e2c77133401b2005312d",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.0582
-    },
-    {
-      "id": "8e9666ad24a0dc0fa54c85ae",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "translatedTitle": null,
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cw5yy4l24873o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T00:38:41Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e0a96739e506fded7f86",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.05565
-    },
-    {
-      "id": "8b807afc93ec9b24704214fd",
-      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-      "translatedTitle": null,
-      "description": "A first look at what is dominating Sunday's front page headlines.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c6x22ywwq58eo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T00:30:37Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b53712dc82255455a7e5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.04229
+      "rankingScore": 6.52977,
+      "related": []
     },
     {
       "id": "4088fb35494c606268a68fe8",
@@ -235,38 +535,8 @@
       "clusterId": "70f0d9a70b393d10e153",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.91873
-    },
-    {
-      "id": "ce14ca4dacd66630d2b19639",
-      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
-      "translatedTitle": null,
-      "description": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T01:52:53Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=cf1fbc48b02e4247e92c945a438c94a4",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e2c77133401b2005312d",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.91336
+      "rankingScore": 6.51612,
+      "related": []
     },
     {
       "id": "377ab5bf32b0a0c00eda9dd4",
@@ -295,8 +565,8 @@
       "clusterId": "502e8fed8899bcc145c2",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.84363
+      "rankingScore": 6.38394,
+      "related": []
     },
     {
       "id": "7074ac6565bcbbc00c60ddef",
@@ -325,8 +595,668 @@
       "clusterId": "90b89aeb21bda4bf0539",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.28843,
+      "related": []
+    },
+    {
+      "id": "936bc3b9824ea28990defabf",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "translatedTitle": null,
+      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cv5yye85lrrro?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:26:19Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f3d2476b4cd714195db4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.63432
+      "rankingScore": 6.0067
+    },
+    {
+      "id": "f86a6ad11c7e62c9fbe7daa0",
+      "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+      "translatedTitle": null,
+      "description": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c5n44x07mrx8o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:25:52Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf51/live/5497fb00-01c8-11f2-9e32-c3993facf4d4.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "5ac45dbdf9ac37506178",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 6.00583
+    },
+    {
+      "id": "26d0c653e2b07fe44109eedf",
+      "title": "'She's world class' - Greaves' stock continues to rise",
+      "translatedTitle": null,
+      "description": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:23:46Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "12494bf348bbbc0cb5d5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.88872
+    },
+    {
+      "id": "a3ec32c3df8fd2b32cdd73ac",
+      "title": "The basketball player who has a whole tribe watching him",
+      "translatedTitle": null,
+      "description": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:16:51Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
+      "imageAlt": null,
+      "category": "Sports",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "992c4ce0039382798754",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.87609
+    },
+    {
+      "id": "ce7e335d7dc90309562b32b2",
+      "title": "South Africa v England: second Test, day two – live",
+      "translatedTitle": null,
+      "description": "Second Test over-by-over updates from 8am GMT You can email James with your thoughts 5th over: England 11-0 (Duckett 6, Gay 5) It’s a big day for Rabada too, another so-so performance and England could have stolen the series without him firing up. Gay guides the first ball of the day past point for a couple, that’ll settle the nerves a little. He then picks up a single with a compact drive into the off side. Ooooft! There’s the spot for KG – Duckett beaten all ends up by a beauty that shapes awa",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+      "canonicalUrl": "https://theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:11:06Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/627570e811af89726a010482139e89637a9a69ce/0_0_4549_3640/master/4549.jpg?width=140&quality=85&auto=format&fit=max&s=45382a20d8b3c18e0f3143c2a6daee77",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6294d43cf1a7b178a4bd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.82547
+    },
+    {
+      "id": "fcc30fd0a030db59a6a60dec",
+      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+      "translatedTitle": null,
+      "description": "⚽ Latest news and interviews ahead of the action⚽ Get in touch | Premier League table | Top scorers Arsenal travel to Crystal Palace as league leaders, though there are defensive worries for Mikel Arteta. It turns out he’s an unlikely cavalier. “[I would prefer] If I know that I’m going to win it, 3-2. Because I really enjoy the beautiful goals that we score and some of the plays that we have had over the last few months. But you want to score three and concede nothing and be in total control,”",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+      "canonicalUrl": "https://theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:10:36Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=42c376b0285630f34f94246f75fe1a98",
+      "imageAlt": null,
+      "category": "Sports",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7f1d67caa05d6c745133",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.82446
+    },
+    {
+      "id": "0f105c2abe47b71f483aeda9",
+      "title": "Australia’s bowlers fight back against New Zealand to leave Boxing Day Test up for grabs",
+      "translatedTitle": null,
+      "description": "Late wickets give home side hope in compelling day two at MCG Cummins scores brave half-century as Ravindra takes four with ball Australia’s bowlers and a fighting Pat Cummins have given the home side hope in the Boxing Day Test against a stoic New Zealand on a rollercoaster day two at the MCG. Dismissed for 228, Australia were staring at a disastrous day as New Zealand’s batters calmly saw off the new ball on Sunday afternoon. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:05:37Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/00fdb99cf9a568c9833b88a0d98d95ba887f4174/531_0_3654_2925/master/3654.jpg?width=140&quality=85&auto=format&fit=max&s=dee5a27fddc125ab4c262defa7f1a12b",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f065b3d7bddf3c45ee19",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.8144
+    },
+    {
+      "id": "18a06a1d00904d33e84e7378",
+      "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+      "translatedTitle": null,
+      "description": "Cinematographers and colourists explain how changing technology, visual fashions and a desire for realism have shaped what we see on screen When the first trailer for HBO’s new Harry Potter series was released, viewers were quick to point out one thing: how much gloomier the series appeared to be than the original films. The series’ arrival this Christmas comes amid growing scrutiny of the way films and television shows look. Audiences watching everything from The Devil Wears Prada 2 to Practica",
+      "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+      "canonicalUrl": "https://theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:00:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/041b69c324e01a7d2b0c15d416c95057c3f54200/361_0_3593_2875/master/3593.jpg?width=140&quality=85&auto=format&fit=max&s=fafebddb8540b44021a28ef21e0e1ce0",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7390d662d46d6ab31e9d",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80466
+    },
+    {
+      "id": "6f321b4c92620cd404adc515",
+      "title": "Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor",
+      "translatedTitle": null,
+      "description": "The drugs, the organised crime gangs that operate with impunity: I saw it all. The prison service really needs to give society and inmates some hope Charlie Taylor is the outgoing chief inspector of prisons for England and Wales “Have you ever seen what a kilo of weed looks like?” the head of security asked, showing me into a storeroom where the prison kept confiscated contraband. From the back he produced a huge bale of cannabis leaf that despite the clingfilm wrapping gave out its distinctive,",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:00:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/fc9c5990fe39f5aa17b8509f2d728cd49e80a981/625_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3a20d345964f3e662820833f8458f76b",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6db67e6ca21f576207f9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80466
+    },
+    {
+      "id": "ea6eaecec7c71de6b2d2fc3a",
+      "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+      "translatedTitle": null,
+      "description": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors Lined up in a depot in east London are members of Eurostar’s original and newer fleet; more or less the same to the untrained eye, but chalk and cheese to the engineering staff. Some are in for a long-term overhaul. But for most trains visits should be “like a Formula One pit stop – in for a bit of maintenance at 12.30am and out by 5.30am,” says the head of the depot, Dann",
+      "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:00:45Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4640c160f2282b57db248c2717cbba4689da4604/1297_522_3888_3110/master/3888.jpg?width=140&quality=85&auto=format&fit=max&s=d8e06ba6972163475e79fab3be344de4",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "08a06e3aace2a716d5f1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80463
+    },
+    {
+      "id": "0c59c6f2cb7a85b472282b18",
+      "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "translatedTitle": null,
+      "description": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in the mid-1950s and putting it on track to overtake the number of CDs sold for the first time since the 1980s. When the final numbers are officially released in the new year the volume of vinyl sales is likely to have hit about 8.3m, as much",
+      "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "canonicalUrl": "https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T08:00:45Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=01cf1723129420b841ef920dc621216b",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9f938819590ac15b24c4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80463
+    },
+    {
+      "id": "5dd660ff6cd721cbd278bfdd",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "translatedTitle": null,
+      "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmwyy8yg24pxo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T05:08:33Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1164dfb0a551c5b7ecc7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.7556
+    },
+    {
+      "id": "e0075ab3ed92842ad218049e",
+      "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+      "translatedTitle": null,
+      "description": "NPCC wants evidential drug testing at the scene, allowing officers to charge motorists immediately Drug-driving has a high price – but rollout of roadside tests offers hope Police chiefs are calling for extra powers to temporarily seize the licences of drivers caught under the influence of drugs, as figures reveal the colossal scale of drug-driving in the UK, which far outweighs drink-driving. A total of 2,976 drug-drivers have been caught and arrested between 1 December and Christmas Eve, more",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/2cb9c50e9113f88d80e71d2265e85336dcd459f3/0_0_2915_2332/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=5b5c8eca861f049ef30894de1306bc68",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "17c9acf6f3523ad38222",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68768
+    },
+    {
+      "id": "6e851113ecd6d61347e1f89a",
+      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "translatedTitle": null,
+      "description": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed in early December he would table long-awaited draft legislation on pig welfare in",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:46Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/e23cc3017669985fd6ed8947a4928dfd731e4da6/0_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=078a83551992851b57a3b4ef55d70213",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4b67e06d5d6a2fd7849a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68768
+    },
+    {
+      "id": "53b434d71444aeed70e95cdd",
+      "title": "The best year: Taskmaster, Peep Show, David Cameron piggate? It’s no contest – 2015 was the funniest year of all | Sara Pascoe",
+      "translatedTitle": null,
+      "description": "Granted, I couldn’t care less about comedy that happened before I was born. But you can’t beat a year that also brought Catastrophe, Chewing Gum and Ladhood Humans have existed in their modernish form for about 300,000 years. Have we always laughed for roughly the same proportion of our days? Are we evolving to become funnier? Would cavemen have learned to control their brutishness if they’d had a woman on every panel show? I’m afraid there’s no time to investigate any of this – instead, we must",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/27/the-best-year-2015-taskmaster-peep-show-chewing-gum-sara-pascoe",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/27/the-best-year-2015-taskmaster-peep-show-chewing-gum-sara-pascoe",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:45Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/355af75fa2dc80ecdc83782ba0c5e2eb3a0105fa/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=de8d9ee4809a6ddecec03e65f5ccc4c4",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2125bc03c2602b77a719",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68765
+    },
+    {
+      "id": "a65df6c404a51ab2a85dafe3",
+      "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+      "translatedTitle": null,
+      "description": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon”, driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:45Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=140&quality=85&auto=format&fit=max&s=98d6dcf26f44d0b435400fc0744458ad",
+      "imageAlt": null,
+      "category": "Technology",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "bcc2e84007fdac753639",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68765
+    },
+    {
+      "id": "46797824a894a79713193da7",
+      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+      "translatedTitle": null,
+      "description": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and self-described “most disliked man” in Britain, said there was no guarantee against repeats of the events that had disrupted the flights of hundr",
+      "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:44Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/aabff4f853458f35bcd456433f2861b31ec61b31/0_61_4616_3693/master/4616.jpg?width=140&quality=85&auto=format&fit=max&s=d8c56bff9a04c248d3e9c368d1bf948a",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "383434ef8a050087ef07",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68762
+    },
+    {
+      "id": "144995c85d034469bf94cf92",
+      "title": "What happened in Türkiye? Picking through the wreckage of Cop31",
+      "translatedTitle": null,
+      "description": "The fallout from a fractious summit and the fight over climate action • Don’t get Down to Earth delivered to your inbox? Sign up here By the time the gavel finally came down on Cop31 at 7.33pm on Sunday in Türkiye, the blame game for its failure had already begun. What happened in the final session of the two-week meeting, which overran by nearly 50 hours, was probably the most dramatic end yet to a UN climate “conference of the parties”. In a full account coming this weekend, I will delve into",
+      "url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+      "canonicalUrl": "https://theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T07:00:43Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ae9ed9a8ec666bcfb5d1242b8e3492dea325639c/909_0_5949_4760/master/5949.jpg?width=140&quality=85&auto=format&fit=max&s=fa52d566e2df8bf58cb9b71775705abd",
+      "imageAlt": null,
+      "category": "Science & Health",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3f38d0d2402dcbb2859e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68759
+    },
+    {
+      "id": "d751fac17dfa2a8d404d4136",
+      "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+      "translatedTitle": null,
+      "description": "A tale of revenge and revolutionary fervour in London and Paris. Plus, Dynamo returns with a terrifying tribute to Houdini. Here’s what to watch this evening 9pm, BBC One Mirren Mack is the spirited heart of a four part adaptation of Dickens’s story of love and revolution which equips the beloved source material with modern thriller energy. She plays Lucie Manette, a woman who has survived on her wits in London after witnessing her father’s assumed death as a child. When news from Paris suggests",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+      "canonicalUrl": "https://theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:15:42Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f71b0602ac25345b5485377acf0573f4e285a835/528_0_3833_3067/master/3833.jpg?width=140&quality=85&auto=format&fit=max&s=ae21819fe8f33f4b0b1a019122e31706",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "73f71b50cb465df8b642",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.60399
+    },
+    {
+      "id": "83454737cb87721d2cbe62c5",
+      "title": "My libido is high, but I feel my wife sees sex as something to cross off her to-do list | Ask Annalisa Barbieri",
+      "translatedTitle": null,
+      "description": "Couples’ therapy would help you to look at this together, and it may also be useful to explore your difficult adolescence I’m a 44-year-old man, married for 16 years to a woman I met 18 years ago. She is 39. We are childless by choice and live an interesting life filled with shared interests and mutual love. After all these years, we still have a lot to tell each other every day; and I desire her more than ever. The one place where we’ve had serious issues is our sex life. I’ve got a high libido",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:00:43Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3c967e9db66946ed0bf7a09256ccfc1e371489a0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ca57af8cb33a3617401707052ce023bf",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "dc4b6f977124d2ddda20",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57693
+    },
+    {
+      "id": "e5ba17ee58caddab1b196295",
+      "title": "‘Twelve restaurants from 2026 that shine fluorescently in my mind’ | Grace Dent on restaurants",
+      "translatedTitle": null,
+      "description": "It must come as a relief to chefs that they usually see me only once. There are, however, some places I’d return to in an instant To every restaurateur’s great relief, they usually see me only once. After I’ve visited, eaten their food and scribbled a few notes, I rarely darken their doors again; deadlines are tight, new openings endless. Nights off? They lend themselves to buttonless trousers and lemon curd on toast with a grisly six-part Netflix murder. That said, here are 12 restaurants from",
+      "url": "https://www.theguardian.com/food/2026/dec/27/12-best-restaurants-from-2026-grace-dent-reviews",
+      "canonicalUrl": "https://theguardian.com/food/2026/dec/27/12-best-restaurants-from-2026-grace-dent-reviews",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T06:00:42Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/880354a0e5ac1eb4fdcf01418db542c46dde3536/759_128_3730_2983/master/3730.jpg?width=140&quality=85&auto=format&fit=max&s=f1242f9e53137f713e048c298bd6bd2b",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "2f43bda5303ab529be00",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.5769
+    },
+    {
+      "id": "f83db3f39780ee6b62f161f8",
+      "title": "The party that went wrong: I was 16, my parents were away – and drinking was only my first mistake",
+      "translatedTitle": null,
+      "description": "The day after the house party, my phone, laptop and wallet were missing. Also, our television. Time for a regretful trip to the police station There are many reasons my mother still refers to my mid-teens as my “troubled years”, but a primary offence was certainly the party I held just before I turned 17. It was the summer holidays, and my parents were away with my elder brother at the coast, granting me the run of our house in Melbourne for a full, blissful week. There was no way I wouldn’t cap",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-i-was-16-my-parents-were-away-and-drinking-was-only-my-first-mistake",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-i-was-16-my-parents-were-away-and-drinking-was-only-my-first-mistake",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T05:00:41Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/afedae48abc61c79aab4fd4c9a63c61cff7592c5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2c2474c2eabf0d2741accfe84d6eacab",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "627667ef388fe5841b48",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.4722
     },
     {
       "id": "26bdbc160bb8a6b628f146f2",
@@ -348,7 +1278,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
+      "retrievedAt": "2026-12-27T08:18:14Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -356,7 +1286,37 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.85884
+      "rankingScore": 5.47017
+    },
+    {
+      "id": "f91638b2cc4fa47275e3c516",
+      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+      "translatedTitle": null,
+      "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simpl",
+      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-27T04:00:40Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=140&quality=85&auto=format&fit=max&s=39c534282160dd1ef6d9b348137c9d1a",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-27T08:18:14Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "68957b8f4fc318023e93",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 5.37316,
+      "related": []
     },
     {
       "id": "1843508e9968d0410d18cdd8",
@@ -385,38 +1345,8 @@
       "clusterId": "42375f570c329b21f78f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 5.82994,
+      "rankingScore": 5.30318,
       "related": []
-    },
-    {
-      "id": "f91638b2cc4fa47275e3c516",
-      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "translatedTitle": null,
-      "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simpl",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "canonicalUrl": "https://theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T04:00:40Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=140&quality=85&auto=format&fit=max&s=39c534282160dd1ef6d9b348137c9d1a",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "68957b8f4fc318023e93",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80494
     },
     {
       "id": "8b60f90bf4c789ed2948487c",
@@ -438,7 +1368,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
+      "retrievedAt": "2026-12-27T08:18:14Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -446,7 +1376,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.64737
+      "rankingScore": 5.30088
     },
     {
       "id": "6aeaf74f03566a9851424dcc",
@@ -468,165 +1398,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
+      "retrievedAt": "2026-12-27T08:18:14Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "f539f1b7a4d09ac0dd98",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.55232
-    },
-    {
-      "id": "538134e30ea6cf420a4c1f10",
-      "title": "Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’",
-      "translatedTitle": null,
-      "description": "The Manchester City goalkeeper gifted an equaliser for Newcastle after a poor throw out of the box",
-      "url": "https://www.independent.co.uk/sport/football/gianluigi-donnarumma-man-city-goal-newcastle-gary-neville-b3108722.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/gianluigi-donnarumma-man-city-goal-newcastle-gary-neville-b3108722.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T01:17:45Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/26/21/2026-12-26T210546Z_289276648_UP1EMCQ1MLKUT_RTRMADP_3_SOCCER-ENGLAND-NEW-MCI.JPG?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "a0a1f8e8fb82efc66cc2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.4118
-    },
-    {
-      "id": "7dcd5bbfc12aec1551a1fa95",
-      "title": "Three children are among four killed in stabbing at apartment in Florida",
-      "translatedTitle": null,
-      "description": "A man attempted to kill his family and himself on Saturday morning before calling 911, police said A man fatally stabbed a woman and three children in a Florida apartment Saturday morning and then tried to kill himself, police said. Two other children were seriously injured. Police identified the suspect as Jonathan Gilmore Haight, 38, who had self-inflicted stab wounds and was in intensive care in critical condition. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
-      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
-      "sourceName": "The Guardian",
-      "sourceDomain": "theguardian.com",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T00:11:41Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/a47f37d2a695d1d59a6db039b38544ae09895243/421_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=bf5cef6feb3c0ad09e32bfc5986c3412",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "12a4418e803e2f1115ab",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.39132
-    },
-    {
-      "id": "b101c21717924f898c2950b6",
-      "title": "Record amounts of credit card debt to be shifted as cost of living crisis spirals",
-      "translatedTitle": null,
-      "description": "Borrowers will need to bear in mind any balance transfer fees and the date when the 0 per cent offer ends",
-      "url": "https://www.independent.co.uk/news/uk/home-news/credit-card-interest-debt-christmas-b3108735.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/credit-card-interest-debt-christmas-b3108735.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T00:01:22Z",
-      "imageUrl": "https://static.independent.co.uk/2026/08/18/15/cy7lnhcqxljv-PHH1kQIs_sm0-Oz8FdFKxuOrWoOvJxkINbD5m5zFvjAJA6afIRictlWojt0HeJ4gzSPMx2XOIZZgH7wgcV8HqTx..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "7d3893fd34da0c2998e5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.28467
-    },
-    {
-      "id": "946b9499160a904cf457842d",
-      "title": "Couples in the dark about how much is in their partner’s pension pot – survey",
-      "translatedTitle": null,
-      "description": "Pensions are the ‘backbone’ of people’s longer-term finances, Scottish Widows said.",
-      "url": "https://www.independent.co.uk/money/scottish-widows-yougov-b3108743.html",
-      "canonicalUrl": "https://independent.co.uk/money/scottish-widows-yougov-b3108743.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T00:01:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/27/00/15152503-ef7041ff-b6db-4857-9ffb-493659bd8ede.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "80551f199e1af1f97fd9",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.28408
-    },
-    {
-      "id": "f01f36bed18a1f9630c500d4",
-      "title": "Monday January 4 expected to see £36.5m of credit card balances transferred",
-      "translatedTitle": null,
-      "description": "Experian said more than £217 million in balances is expected to be transferred over the first week of January as consumers seek a better deal.",
-      "url": "https://www.independent.co.uk/money/experian-consumers-ireland-b3108742.html",
-      "canonicalUrl": "https://independent.co.uk/money/experian-consumers-ireland-b3108742.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-27T00:01:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/27/00/bb8e3f465d7ae6e87bd0b66176bc2b14Y29udGVudHNlYXJjaGFwaSwxNzk4MTE5Mjg5-2.37631277.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-27T04:18:00Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "fc0bfed66a1048521069",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.28408
+      "rankingScore": 5.17093,
+      "related": []
     }
   ]
 }
