@@ -4,33 +4,33 @@
   "countryName": "France",
   "timeZone": "Europe/Paris",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:18:03Z",
-  "lastAttemptAt": "2026-12-29T12:18:03Z",
-  "lastSuccessfulUpdate": "2026-12-29T12:18:03Z",
-  "status": "current",
+  "generatedAt": "2026-12-29T16:17:48Z",
+  "lastAttemptAt": "2026-12-29T16:17:48Z",
+  "lastSuccessfulUpdate": "2026-12-29T16:17:48Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
-  "publisherCount": 6,
+  "publisherCount": 7,
   "sourceHealth": [
     {
       "sourceId": "france24-en",
       "sourceName": "France 24",
-      "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:54Z",
-      "lastSuccessAt": "2026-12-29T12:17:54Z",
-      "articlesRetrieved": 24,
-      "responseTimeMs": 169,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-29T16:17:48Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '403 Forbidden' for url 'https://www.france24.com/en/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "sourceId": "lemonde-une",
       "sourceName": "Le Monde",
       "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:54Z",
-      "lastSuccessAt": "2026-12-29T12:17:55Z",
+      "lastAttemptAt": "2026-12-29T16:17:48Z",
+      "lastSuccessAt": "2026-12-29T16:17:48Z",
       "articlesRetrieved": 16,
-      "responseTimeMs": 366,
+      "responseTimeMs": 88,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,10 +38,10 @@
       "sourceId": "franceinfo-top",
       "sourceName": "Franceinfo",
       "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:54Z",
-      "lastSuccessAt": "2026-12-29T12:17:54Z",
-      "articlesRetrieved": 32,
-      "responseTimeMs": 291,
+      "lastAttemptAt": "2026-12-29T16:17:48Z",
+      "lastSuccessAt": "2026-12-29T16:17:48Z",
+      "articlesRetrieved": 30,
+      "responseTimeMs": 128,
       "errorType": null,
       "errorMessage": null
     },
@@ -49,22 +49,114 @@
       "sourceId": "le-figaro-top",
       "sourceName": "Le Figaro",
       "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:54Z",
-      "lastSuccessAt": "2026-12-29T12:17:55Z",
-      "articlesRetrieved": 19,
-      "responseTimeMs": 380,
+      "lastAttemptAt": "2026-12-29T16:17:48Z",
+      "lastSuccessAt": "2026-12-29T16:17:48Z",
+      "articlesRetrieved": 18,
+      "responseTimeMs": 236,
       "errorType": null,
       "errorMessage": null
     }
   ],
   "articles": [
     {
-      "id": "35b35d7018e463b133d006c6",
-      "title": "SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
+      "id": "e27089d4bc6087f8af701b7d",
+      "title": "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand",
       "translatedTitle": null,
-      "description": "Un TGV Paris-Toulon est tombé en panne, lundi, et ses 500 passagers ont dû changer de train. Ils sont finalement arrivés à Toulon avec huit heures de retard.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html",
-      "canonicalUrl": "https://lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html",
+      "description": "La SNCF ne répercutera donc pas la hausse de l'inflation, estimée à 1,9%, sur les tarifs en 2027. Une décision est prise pour la deuxième année consécutive.",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html",
+      "canonicalUrl": "https://franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T10:46:08Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/bXDtjs3eW3LznTOXuVx1g5Xm8bs/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/29/6b338f3b14099500495646.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8916f6b9670bad89f042",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "c97cccec6073d62f90dceeea",
+          "title": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
+          "translatedTitle": null,
+          "description": "Le gel tarifaire annoncé mardi «vient compléter une dynamique d’investissement sans précédent, engagée depuis 2018 pour moderniser» les deux lignes, précise le ministère des Transports.",
+          "url": "https://www.lefigaro.fr/societes/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-annonce-le-gouvernement-20261229",
+          "canonicalUrl": "https://lefigaro.fr/societes/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-annonce-le-gouvernement-20261229",
+          "sourceName": "Le Figaro",
+          "sourceDomain": "lefigaro.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T11:45:59Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/aca442a4962acc8cedb770a82770b111c431b225df3bdc372a13cab5ebfd27e2.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T12:17:55Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8916f6b9670bad89f042",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "les tarifs des trains intercités paris clermont et paris toulouse restent gelés en 2027 annonce le gouvernement"
+        },
+        {
+          "id": "edd45c6ac56a879614feed4e",
+          "title": "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
+          "translatedTitle": null,
+          "description": "A quelques mois du scrutin présidentiel de 2027, dont les dates ont été modifiées le 23 décembre, Françoise Fressoz, éditorialiste au « Monde », analyse, dans sa chronique, l’atmosphère explosive qui a traversé le mandat d’Emmanuel Macron.",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
+          "canonicalUrl": "https://lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
+          "sourceName": "Le Monde",
+          "sourceDomain": "lemonde.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T05:00:38Z",
+          "imageUrl": "https://img.lemde.fr/2026/11/03/585/0/5896/2948/644/322/60/0/6436715_ftp-1-22aszkpnoxjz-afp-d69u7cq.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T12:17:55Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "8916f6b9670bad89f042",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 8.08725,
+          "normalizedTitle": "présidentielle 2027 la violence politique est un poison pour la démocratie",
+          "sourceQuality": 1.0
+        }
+      ],
+      "rankingScore": 9.75818
+    },
+    {
+      "id": "485ccafbfbea5d3c1d3b0ba6",
+      "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+      "translatedTitle": null,
+      "description": "Neuf jours après sa libération sous bracelet électronique à la suite d’une erreur de procédure, ce quadragénaire originaire de la Seine-Saint-Denis, soupçonné d’être l’un des plus importants trafiquants de drogue de France, a disparu.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+      "canonicalUrl": "https://lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
       "sourceName": "Le Monde",
       "sourceDomain": "lemonde.fr",
       "sourceCountry": "FR",
@@ -73,12 +165,255 @@
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T10:37:47Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/21/469/0/5632/2816/644/322/60/0/ebc57e5_ftp-1-m1rdnsuhij99-afp-e3688zq.jpg",
+      "publishedAt": "2026-12-29T14:59:18Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "350580f9815bb758ea72",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "dd6b80fe9635504824127e2a",
+          "title": "Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée ?",
+          "translatedTitle": null,
+          "description": "L'un des plus importants narcotrafiquants français a été remis en liberté surveillée après une erreur de juges, le 10 décembre. Bien qu'équipé d'un bracelet électronique, il a disparu depuis le 26 décembre.",
+          "url": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html",
+          "canonicalUrl": "https://franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html",
+          "sourceName": "Franceinfo",
+          "sourceDomain": "franceinfo.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T14:11:11Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/qGfZS3Dj2IY0irpNVvxhIqASq_E/0x240:4608x2832/432x243/filters:format(jpg)/2026/12/29/6b33ab29b4b75726317954.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T16:17:48Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "350580f9815bb758ea72",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "figure importante du narcotrafic détenu dans un quartier de haute sécurité qui est mouez kattoursi qui s est volatilisé après avoir été remis en liberté surveillée"
+        },
+        {
+          "id": "afbe0a8bca014a2764d77d8b",
+          "title": "Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
+          "translatedTitle": null,
+          "description": "Figure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d’arrêt a été délivré à son encontre, selon des informations du Figaro.",
+          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229",
+          "canonicalUrl": "https://lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229",
+          "sourceName": "Le Figaro",
+          "sourceDomain": "lefigaro.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T11:02:20Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/908de196b1666f42918e6a658a7b708739624ca9d155cb52a4b450b89b051fb7.JPG",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T16:17:48Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "350580f9815bb758ea72",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "libéré en raison d une erreur des juges le narcotrafiquant mouez kattoursi s est volatilisé"
+        }
+      ],
+      "rankingScore": 8.66565
+    },
+    {
+      "id": "f38218dea4decbf9ef9411d1",
+      "title": "Qui est Miguel Diaz-Canel, le président cubain propulsé au premier plan après les frappes américaines ?",
+      "translatedTitle": null,
+      "description": "PORTRAIT - Le dirigeant a condamné des attaques «injustifiées» après la frappe menée par Washington à La Havane. Au pouvoir depuis 2018, il est directement visé par des sanctions américaines depuis 2025.",
+      "url": "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229",
+      "canonicalUrl": "https://lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:13:13Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/78502d15579c7f77d04e05d760381615c5e7e851c43814a6664c613ec8628328.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3fa395d3b0a0d4bd069a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "b8e0c654e4449ef682c90cbf",
+          "title": "Qui est Miguel Diaz-Canel, le discret président cubain désormais en première ligne face à Donald Trump ?",
+          "translatedTitle": null,
+          "description": "Les Etats-Unis ont mené des frappes contre Cuba dans la nuit de dimanche à lundi pour \"éliminer son programme offensif de missiles et de drones\", selon le président américain.",
+          "url": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html",
+          "canonicalUrl": "https://franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html",
+          "sourceName": "Franceinfo",
+          "sourceDomain": "franceinfo.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T05:21:28Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/zDug9lExxEERzzS_FqIYh6jsJkk/0x0:1200x675/432x243/filters:format(jpg)/2026/12/28/6b3272ef7877d989462514.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T08:17:56Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "3fa395d3b0a0d4bd069a",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 6.39583,
+          "normalizedTitle": "qui est miguel diaz canel le discret président cubain désormais en première ligne face à donald trump",
+          "sourceQuality": 1.0
+        }
+      ],
+      "rankingScore": 8.37218
+    },
+    {
+      "id": "3c6c7eab7c8b26fa652820bb",
+      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+      "translatedTitle": null,
+      "description": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
+      "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+      "canonicalUrl": "https://france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+      "sourceName": "France 24",
+      "sourceDomain": "france24.com",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T12:08:45Z",
+      "imageUrl": "https://s.france24.com/media/display/a6fc76de-037e-11f2-bcef-c96e65c7c051/w:1024/p:16x9/EN-20261228-201905-202707-CS.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c9372ded805b8f83c3c6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.99683,
+      "related": []
+    },
+    {
+      "id": "1a99092af90ee1abd5a6f4b2",
+      "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+      "translatedTitle": null,
+      "description": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping. Trump justified the attack by pointing to Cuba's ​history as a base of espionage activities by US adversaries and alleging Havana had been developing a \"sophisticated\" weapons program. But is the attack on Cuba legal?",
+      "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "canonicalUrl": "https://france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "sourceName": "France 24",
+      "sourceDomain": "france24.com",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T11:39:02Z",
+      "imageUrl": "https://s.france24.com/media/display/74e3e6a0-0379-11f2-8514-dda51d11c6f2/w:1024/p:16x9/EN-20261229-120139-120403-CS.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d705424bd3ae6e966586",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.94942,
+      "related": []
+    },
+    {
+      "id": "47a019695e7fab04b2d99a65",
+      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+      "translatedTitle": null,
+      "description": "Hundreds of people flooded Miami's Little Havana neighborhood, the center of the Cuban expatriate community, before dawn Monday to celebrate the news of US military airstrikes on Cuba, cramming into the streets in a raucous gathering not seen since the death of former Cuban President Fidel Castro a decade ago. FRANCE 24's Wassim Cornet was there.",
+      "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+      "canonicalUrl": "https://france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+      "sourceName": "France 24",
+      "sourceDomain": "france24.com",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T11:37:02Z",
+      "imageUrl": "https://s.france24.com/media/display/b52d00ac-0374-11f2-a4f4-dda51d11c6f2/w:1024/p:16x9/EN-20261229-110730-110857-CS.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "af52aaa11d3fa893fb4c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 7.94627,
+      "related": []
+    },
+    {
+      "id": "5efee3f85e5fc30022200815",
+      "title": "Des voyageurs bloqués toute la nuit dans un TGV de la SNCF, trafic perturbé mardi sur la ligne Sud-Est",
+      "translatedTitle": null,
+      "description": "Les voyageurs ont subi huit heures de retard au total et vont être dédommagés à 150%, précise la compagnie ferroviaire.",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html",
+      "canonicalUrl": "https://franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T08:49:56Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/lCFPfMSNsO7jvUQsY5p_UoYSUF0/0x522:5000x3335/432x243/filters:format(jpg)/2026/12/29/6b337425a79db204889917.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:54Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -117,174 +452,22 @@
           "normalizedTitle": "sncf un tgv en panne bloqué toute la nuit le trafic perturbé mardi entre paris et le sud est"
         },
         {
-          "id": "5efee3f85e5fc30022200815",
-          "title": "Des voyageurs bloqués toute la nuit dans un TGV de la SNCF, trafic perturbé mardi sur la ligne Sud-Est",
+          "id": "35b35d7018e463b133d006c6",
+          "title": "SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
           "translatedTitle": null,
-          "description": "Les voyageurs ont subi huit heures de retard au total et vont être dédommagés à 150%, précise la compagnie ferroviaire.",
-          "url": "https://www.franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html",
-          "canonicalUrl": "https://franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html",
-          "sourceName": "Franceinfo",
-          "sourceDomain": "franceinfo.fr",
+          "description": "Un TGV Paris-Toulon est tombé en panne, lundi, et ses 500 passagers ont dû changer de train. Ils sont finalement arrivés à Toulon avec huit heures de retard.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html",
+          "canonicalUrl": "https://lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html",
+          "sourceName": "Le Monde",
+          "sourceDomain": "lemonde.fr",
           "sourceCountry": "FR",
           "editionCountry": "FR",
           "coverageCountries": [
             "FR"
           ],
           "language": "fr",
-          "publishedAt": "2026-12-29T08:49:56Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/lCFPfMSNsO7jvUQsY5p_UoYSUF0/0x522:5000x3335/432x243/filters:format(jpg)/2026/12/29/6b337425a79db204889917.jpg",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-29T12:17:54Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "7e29f09d924bf86aacd1",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "des voyageurs bloqués toute la nuit dans un tgv de la sncf trafic perturbé mardi sur la ligne sud est"
-        }
-      ],
-      "rankingScore": 8.97485
-    },
-    {
-      "id": "3c6c7eab7c8b26fa652820bb",
-      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-      "translatedTitle": null,
-      "description": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
-      "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
-      "canonicalUrl": "https://france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
-      "sourceName": "France 24",
-      "sourceDomain": "france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T12:08:45Z",
-      "imageUrl": "https://s.france24.com/media/display/a6fc76de-037e-11f2-bcef-c96e65c7c051/w:1024/p:16x9/EN-20261228-201905-202707-CS.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "c9372ded805b8f83c3c6",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.61103
-    },
-    {
-      "id": "1a99092af90ee1abd5a6f4b2",
-      "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-      "translatedTitle": null,
-      "description": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping. Trump justified the attack by pointing to Cuba's ​history as a base of espionage activities by US adversaries and alleging Havana had been developing a \"sophisticated\" weapons program. But is the attack on Cuba legal?",
-      "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-      "canonicalUrl": "https://france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-      "sourceName": "France 24",
-      "sourceDomain": "france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:39:02Z",
-      "imageUrl": "https://s.france24.com/media/display/74e3e6a0-0379-11f2-8514-dda51d11c6f2/w:1024/p:16x9/EN-20261229-120139-120403-CS.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d705424bd3ae6e966586",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.55183
-    },
-    {
-      "id": "47a019695e7fab04b2d99a65",
-      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
-      "translatedTitle": null,
-      "description": "Hundreds of people flooded Miami's Little Havana neighborhood, the center of the Cuban expatriate community, before dawn Monday to celebrate the news of US military airstrikes on Cuba, cramming into the streets in a raucous gathering not seen since the death of former Cuban President Fidel Castro a decade ago. FRANCE 24's Wassim Cornet was there.",
-      "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
-      "canonicalUrl": "https://france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
-      "sourceName": "France 24",
-      "sourceDomain": "france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:37:02Z",
-      "imageUrl": "https://s.france24.com/media/display/b52d00ac-0374-11f2-a4f4-dda51d11c6f2/w:1024/p:16x9/EN-20261229-110730-110857-CS.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "af52aaa11d3fa893fb4c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.54791
-    },
-    {
-      "id": "edd45c6ac56a879614feed4e",
-      "title": "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
-      "translatedTitle": null,
-      "description": "A quelques mois du scrutin présidentiel de 2027, dont les dates ont été modifiées le 23 décembre, Françoise Fressoz, éditorialiste au « Monde », analyse, dans sa chronique, l’atmosphère explosive qui a traversé le mandat d’Emmanuel Macron.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
-      "canonicalUrl": "https://lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T05:00:38Z",
-      "imageUrl": "https://img.lemde.fr/2026/11/03/585/0/5896/2948/644/322/60/0/6436715_ftp-1-22aszkpnoxjz-afp-d69u7cq.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "8916f6b9670bad89f042",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 8.08725,
-      "related": [
-        {
-          "id": "c97cccec6073d62f90dceeea",
-          "title": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
-          "translatedTitle": null,
-          "description": "Le gel tarifaire annoncé mardi «vient compléter une dynamique d’investissement sans précédent, engagée depuis 2018 pour moderniser» les deux lignes, précise le ministère des Transports.",
-          "url": "https://www.lefigaro.fr/societes/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-annonce-le-gouvernement-20261229",
-          "canonicalUrl": "https://lefigaro.fr/societes/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-annonce-le-gouvernement-20261229",
-          "sourceName": "Le Figaro",
-          "sourceDomain": "lefigaro.fr",
-          "sourceCountry": "FR",
-          "editionCountry": "FR",
-          "coverageCountries": [
-            "FR"
-          ],
-          "language": "fr",
-          "publishedAt": "2026-12-29T11:45:59Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/aca442a4962acc8cedb770a82770b111c431b225df3bdc372a13cab5ebfd27e2.jpg",
+          "publishedAt": "2026-12-29T10:37:47Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/21/469/0/5632/2816/644/322/60/0/ebc57e5_ftp-1-m1rdnsuhij99-afp-e3688zq.jpg",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
@@ -292,43 +475,15 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "8916f6b9670bad89f042",
+          "clusterId": "7e29f09d924bf86aacd1",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "les tarifs des trains intercités paris clermont et paris toulouse restent gelés en 2027 annonce le gouvernement"
-        },
-        {
-          "id": "e27089d4bc6087f8af701b7d",
-          "title": "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand",
-          "translatedTitle": null,
-          "description": "La SNCF ne répercutera donc pas la hausse de l'inflation, estimée à 1,9%, sur les tarifs en 2027. Une décision est prise pour la deuxième année consécutive.",
-          "url": "https://www.franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html",
-          "canonicalUrl": "https://franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html",
-          "sourceName": "Franceinfo",
-          "sourceDomain": "franceinfo.fr",
-          "sourceCountry": "FR",
-          "editionCountry": "FR",
-          "coverageCountries": [
-            "FR"
-          ],
-          "language": "fr",
-          "publishedAt": "2026-12-29T10:46:08Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/bXDtjs3eW3LznTOXuVx1g5Xm8bs/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/29/6b338f3b14099500495646.jpg",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-29T12:17:54Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "8916f6b9670bad89f042",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.05,
-          "normalizedTitle": "le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes polt et paris clermont ferrand"
+          "rankingScore": 8.97485,
+          "normalizedTitle": "sncf des retards de tgv vers le sud est en raison de la panne d un train entre le creusot et mâcon",
+          "sourceQuality": 1.0
         }
-      ]
+      ],
+      "rankingScore": 7.89312
     },
     {
       "id": "15bb43730b6db849ec820e83",
@@ -357,44 +512,44 @@
       "clusterId": "0682b05d435028ff2fcb",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.94086,
+      "rankingScore": 7.52976,
       "related": []
     },
     {
-      "id": "31c4da92d8a5f3a47e1cadc0",
-      "title": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
+      "id": "514b3706900f0cbe8ba513c7",
+      "title": "EN DIRECT, Cuba : à la réunion d’urgence de l’ONU à la suite du bombardement américain, le secrétaire général demande aux deux pays de « renoncer à toute action militaire »",
       "translatedTitle": null,
-      "description": "Sylvain Jouanneau a déjà été condamné, en 2015, à 20 ans de réclusion criminelle pour enlèvement et séquestration. Le parquet de Caen avait requis, en avril, un procès devant la cour d'assises du Calvados.",
-      "url": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html",
-      "canonicalUrl": "https://franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
+      "description": "« A l’heure où les divisions s’accentuent et où les confrontations deviennent dangereuses, nous devons réaffirmer une vérité fondamentale : la force du droit doit prévaloir sur la loi du plus fort », a poursuivi Antonio Guterres.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html",
+      "canonicalUrl": "https://lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
       "sourceCountry": "FR",
       "editionCountry": "FR",
       "coverageCountries": [
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T11:24:56Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/s5MwKdUzdSrOlIv_cBoODZbACA0/0x325:4509x2861/432x243/filters:format(jpg)/2026/12/29/6b3397c0ddaf6712422870.jpg",
+      "publishedAt": "2026-12-29T15:41:36Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/29/231/0/8047/4023/644/322/60/0/50d527d_ftp-1-pan2enoi3oo1-afp-e3lb7ut.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "11aa0e9a4a74d65e273c",
+      "clusterId": "433664bc8ea7297947e6",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [
         {
-          "id": "c6134d29e19c6c1f32ef2dd1",
-          "title": "Disparition de Mathis Jouanneau en Normandie : son père sera jugé pour meurtre",
+          "id": "d9b02344314c8fa465d86729",
+          "title": "EN DIRECT - Frappes américaines sur Cuba : le chef de l’ONU appelle à s’abstenir de toute nouvelle action militaire sur l’île",
           "translatedTitle": null,
-          "description": "La cour d’appel de Caen a confirmé mardi le renvoi aux assises de Sylvain Jouanneau pour le «meurtre sur mineur» de son fils Mathis, disparu en 2011 alors qu’il avait 8 ans. L’homme avait déjà été condamné en 2015 à 20 ans de réclusion pour enlèvement et séquestration.",
-          "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
-          "canonicalUrl": "https://lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
+          "description": "Le Conseil de sécurité des Nations Unies se réunit en urgence mardi depuis 16 heures, à la demande de la Russie et de la Chine, pour débattre des frappes américaines.",
+          "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+          "canonicalUrl": "https://lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
           "sourceName": "Le Figaro",
           "sourceDomain": "lefigaro.fr",
           "sourceCountry": "FR",
@@ -403,23 +558,177 @@
             "FR"
           ],
           "language": "fr",
-          "publishedAt": "2026-12-29T12:12:43Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/29/117c3e669b93b725995bd0167d0fc73f42214951a427aa3d118b570be6506b25.jpg",
+          "publishedAt": "2026-12-29T16:12:03Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-29T12:17:55Z",
+          "retrievedAt": "2026-12-29T16:17:48Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "433664bc8ea7297947e6",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "en direct frappes américaines sur cuba le chef de l onu appelle à s abstenir de toute nouvelle action militaire sur l île",
+          "rankingScore": 5.74579
+        }
+      ],
+      "rankingScore": 7.34736
+    },
+    {
+      "id": "b778ee114a9062b525802dd4",
+      "title": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy",
+      "translatedTitle": null,
+      "description": "Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html",
+      "canonicalUrl": "https://lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T14:11:41Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/28/238/0/2853/1426/644/322/60/0/379eae6_ftp-1-z1ckcktnrymx-afp-e3hg2r4.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "40914bfc04ac4d0fe4df",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "adc781f264e637ba4494a82c",
+          "title": "Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours",
+          "translatedTitle": null,
+          "description": "Les analyses complémentaires permettront de \"confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille\", annonce le parquet de Nancy.",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html",
+          "canonicalUrl": "https://franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html",
+          "sourceName": "Franceinfo",
+          "sourceDomain": "franceinfo.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T14:28:54Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/7KZluJeLFbAhzOqSt5E_DWUAYB8/0x595:8256x5239/432x243/filters:format(jpg)/2026/12/29/6b33bf9ad6792878139554.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T16:17:48Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "40914bfc04ac4d0fe4df",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "disparition de joy valentin l autopsie confirme l origine accidentelle de la mort des analyses biologiques toujours en cours"
+        }
+      ],
+      "rankingScore": 7.17742
+    },
+    {
+      "id": "c6134d29e19c6c1f32ef2dd1",
+      "title": "Disparition de Mathis Jouanneau en Normandie : son père sera jugé pour meurtre",
+      "translatedTitle": null,
+      "description": "La cour d’appel de Caen a confirmé mardi le renvoi aux assises de Sylvain Jouanneau pour le «meurtre sur mineur» de son fils Mathis, disparu en 2011 alors qu’il avait 8 ans. L’homme avait déjà été condamné en 2015 à 20 ans de réclusion pour enlèvement et séquestration.",
+      "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
+      "canonicalUrl": "https://lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T12:12:43Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/29/117c3e669b93b725995bd0167d0fc73f42214951a427aa3d118b570be6506b25.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:55Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "11aa0e9a4a74d65e273c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "31c4da92d8a5f3a47e1cadc0",
+          "title": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
+          "translatedTitle": null,
+          "description": "Sylvain Jouanneau a déjà été condamné, en 2015, à 20 ans de réclusion criminelle pour enlèvement et séquestration. Le parquet de Caen avait requis, en avril, un procès devant la cour d'assises du Calvados.",
+          "url": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html",
+          "canonicalUrl": "https://franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html",
+          "sourceName": "Franceinfo",
+          "sourceDomain": "franceinfo.fr",
+          "sourceCountry": "FR",
+          "editionCountry": "FR",
+          "coverageCountries": [
+            "FR"
+          ],
+          "language": "fr",
+          "publishedAt": "2026-12-29T11:24:56Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/s5MwKdUzdSrOlIv_cBoODZbACA0/0x325:4509x2861/432x243/filters:format(jpg)/2026/12/29/6b3397c0ddaf6712422870.jpg",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T12:17:54Z",
           "dataSources": [
             "publisher-rss"
           ],
           "clusterId": "11aa0e9a4a74d65e273c",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "disparition de mathis jouanneau en normandie son père sera jugé pour meurtre"
+          "rankingScore": 7.13431,
+          "normalizedTitle": "disparition de mathis en 2011 à caen son père renvoyé devant la cour d assises pour meurtre sur mineur",
+          "sourceQuality": 1.0
         }
       ],
-      "rankingScore": 7.13431
+      "rankingScore": 6.70325
+    },
+    {
+      "id": "0c90e7fe3cbb6994661e40b1",
+      "title": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+      "translatedTitle": null,
+      "description": "Cette ville, située à une vingtaine de kilomètres seulement des positions russes, est régulièrement frappée par Moscou.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T10:57:45Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/ttwVqNgmvrFEYZWd-Z_08_59-1A/0x80:4300x2499/432x243/filters:format(jpg)/2026/12/29/6b33920902cfe198073385.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e74224183495acd968f3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.62568,
+      "related": []
     },
     {
       "id": "4d1c11271699de946f40075f",
@@ -448,6 +757,7 @@
       "clusterId": "7a217cec6c33369ef635",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.6083,
       "related": [
         {
           "id": "daf579ed48402f24860d20d3",
@@ -480,38 +790,7 @@
           "normalizedTitle": "notre fille avait tant de rêves à réaliser après la très probable découverte du corps de joy valentin l hommage poignant de sa famille",
           "rankingScore": 5.61772
         }
-      ],
-      "rankingScore": 7.1105
-    },
-    {
-      "id": "0c90e7fe3cbb6994661e40b1",
-      "title": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
-      "translatedTitle": null,
-      "description": "Cette ville, située à une vingtaine de kilomètres seulement des positions russes, est régulièrement frappée par Moscou.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
-      "canonicalUrl": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T10:57:45Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/ttwVqNgmvrFEYZWd-Z_08_59-1A/0x80:4300x2499/432x243/filters:format(jpg)/2026/12/29/6b33920902cfe198073385.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e74224183495acd968f3",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.03226
+      ]
     },
     {
       "id": "b51c20bb5f0f43eab6487a72",
@@ -533,23 +812,23 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "9f697c1ae5830d61bc8b",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.94351
+      "rankingScore": 6.5546,
+      "related": []
     },
     {
-      "id": "e5fe6c0ce278e6d94269a91d",
-      "title": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+      "id": "16c9a7391914f7f58416896f",
+      "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
       "translatedTitle": null,
-      "description": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la transformation de son modèle économique.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
-      "canonicalUrl": "https://lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+      "description": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
+      "canonicalUrl": "https://lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
       "sourceName": "Le Monde",
       "sourceDomain": "lemonde.fr",
       "sourceCountry": "FR",
@@ -558,18 +837,19 @@
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T05:00:27Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/604/0/7199/3599/644/322/60/0/9fea748_upload-1-bs737h1zg7qv-2026-07-01t124054z-1782909651-dpaf260701x99x925284-rtrfipp-4-car-industry-manufacturing-factory-production-bmw-automotiveparts-prod.JPG",
+      "publishedAt": "2026-12-29T05:00:38Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/09/752/0/8640/4320/644/322/60/0/e9bc4fb_ftp-1-haiisalzh4v8-a2c0e7bad4124787bd6d7424783a9c95-1-a4234998ae8d45a68f634320b58f7932.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "6453121e6b49476f965a",
+      "clusterId": "eab4d82f7876784b5525",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.39515,
       "related": [
         {
           "id": "c4ace3be215485a5c115d357",
@@ -595,19 +875,19 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "6453121e6b49476f965a",
+          "clusterId": "eab4d82f7876784b5525",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.05,
           "normalizedTitle": "la majorité des catastrophes naturelles survenues en 2026 ont été causées par le réchauffement climatique d origine humaine"
         },
         {
-          "id": "f86dfa763f2b39fb09a240d9",
-          "title": "Davantage que le « super El Niño », le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026",
+          "id": "e5fe6c0ce278e6d94269a91d",
+          "title": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
           "translatedTitle": null,
-          "description": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-          "canonicalUrl": "https://lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
+          "description": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la transformation de son modèle économique.",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+          "canonicalUrl": "https://lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
           "sourceName": "Le Monde",
           "sourceDomain": "lemonde.fr",
           "sourceCountry": "FR",
@@ -616,54 +896,23 @@
             "FR"
           ],
           "language": "fr",
-          "publishedAt": "2026-12-29T05:00:38Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/09/752/0/8640/4320/644/322/60/0/e9bc4fb_ftp-1-haiisalzh4v8-a2c0e7bad4124787bd6d7424783a9c95-1-a4234998ae8d45a68f634320b58f7932.jpg",
+          "publishedAt": "2026-12-29T05:00:27Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/28/604/0/7199/3599/644/322/60/0/9fea748_upload-1-bs737h1zg7qv-2026-07-01t124054z-1782909651-dpaf260701x99x925284-rtrfipp-4-car-industry-manufacturing-factory-production-bmw-automotiveparts-prod.JPG",
           "imageAlt": null,
           "category": "Domestic",
           "topics": [],
-          "retrievedAt": "2026-12-29T08:17:56Z",
+          "retrievedAt": "2026-12-29T12:17:55Z",
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "6453121e6b49476f965a",
+          "clusterId": "eab4d82f7876784b5525",
           "translationProvider": null,
           "translationGeneratedAt": null,
-          "rankingScore": 7.05263,
-          "normalizedTitle": "davantage que le super el niño le réchauffement d origine humaine est responsable des catastrophes climatiques de 2026",
+          "rankingScore": 6.687,
+          "normalizedTitle": "2026 l année où le modèle allemand bousculé par la concurrence chinoise a basculé",
           "sourceQuality": 1.0
         }
-      ],
-      "rankingScore": 6.687
-    },
-    {
-      "id": "6fa5efde438a84a4e718dcb3",
-      "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-      "translatedTitle": null,
-      "description": "Russia and Ukraine will swap 700 prisoners of war each this week, a Moscow lawmaker said on Monday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home.",
-      "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-      "canonicalUrl": "https://france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-      "sourceName": "France 24",
-      "sourceDomain": "s.france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T04:30:06Z",
-      "imageUrl": "https://s.france24.com/media/display/8577a3b4-0340-11f2-a2bb-b345180e84f4/w:1024/p:16x9/f6fd2e9b31e5989e3ef696f203600787aeef235b.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "339b04c6f6fb58dc9439",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 6.50635,
-      "related": []
+      ]
     },
     {
       "id": "482599dfc463a8acd945a29b",
@@ -692,38 +941,68 @@
       "clusterId": "62d9e08407f7ba812219",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.50016,
+      "rankingScore": 6.1816,
       "related": []
     },
     {
-      "id": "b8e0c654e4449ef682c90cbf",
-      "title": "Qui est Miguel Diaz-Canel, le discret président cubain désormais en première ligne face à Donald Trump ?",
+      "id": "6fa5efde438a84a4e718dcb3",
+      "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
       "translatedTitle": null,
-      "description": "Les Etats-Unis ont mené des frappes contre Cuba dans la nuit de dimanche à lundi pour \"éliminer son programme offensif de missiles et de drones\", selon le président américain.",
-      "url": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html",
-      "canonicalUrl": "https://franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
+      "description": "Russia and Ukraine will swap 700 prisoners of war each this week, a Moscow lawmaker said on Monday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home.",
+      "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
+      "canonicalUrl": "https://france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
+      "sourceName": "France 24",
+      "sourceDomain": "s.france24.com",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T04:30:06Z",
+      "imageUrl": "https://s.france24.com/media/display/8577a3b4-0340-11f2-a2bb-b345180e84f4/w:1024/p:16x9/f6fd2e9b31e5989e3ef696f203600787aeef235b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T12:17:54Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "339b04c6f6fb58dc9439",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 6.04239,
+      "related": []
+    },
+    {
+      "id": "900f88a4931b77ecba9e291a",
+      "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+      "translatedTitle": null,
+      "description": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+      "canonicalUrl": "https://lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
       "sourceCountry": "FR",
       "editionCountry": "FR",
       "coverageCountries": [
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T05:21:28Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/zDug9lExxEERzzS_FqIYh6jsJkk/0x0:1200x675/432x243/filters:format(jpg)/2026/12/28/6b3272ef7877d989462514.jpg",
+      "publishedAt": "2026-12-29T15:15:07Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/b745af3_upload-1-3djdfkld0tmm-porte-monnaie.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T08:17:56Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5f3a9b8cc2c38d183dba",
+      "clusterId": "566994f7a6944154e2ef",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.39583,
-      "related": []
+      "related": [],
+      "rankingScore": 5.89583
     },
     {
       "id": "51391ccaa8332a2e2c80892c",
@@ -752,8 +1031,638 @@
       "clusterId": "8d6e2fbf4999ec730340",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.23139,
+      "rankingScore": 5.82217,
       "related": []
+    },
+    {
+      "id": "0c3de3e36e75464c2bedae6b",
+      "title": "Frappes américaines à Cuba : devant l'ONU, la Russie accuse Washington d'imposer \"ses diktats néo-coloniaux à des États souverains\"",
+      "translatedTitle": null,
+      "description": "Le Conseil de sécurité de l'ONU est réuni en urgence au lendemain des frappes américaines contre l'île de Cuba.",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:55:54Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/ck3IoSmdRGHtnBh2lDTDSj274yk/0x343:6584x4047/432x243/filters:format(jpg)/2026/12/29/6b33d8020509d125111723.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ae5d2646c087709e7e24",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "rankingScore": 5.79572,
+      "related": []
+    },
+    {
+      "id": "cfc23c9c70f29c7686aacb53",
+      "title": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
+      "translatedTitle": null,
+      "description": "Désormais retourné dans les rangs de l'opposition, le leader du Likoud devait normalement quitter les lieux le 10 janvier pour permettre à son successeur, Gadi Eisenkot, de s'y installer.",
+      "url": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:55:26Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/c5DH7NM50tLUj7xd4ayIFSowG00/0x0:5743x3230/432x243/filters:format(jpg)/2026/12/29/6b33c946bd4e0706155576.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "e7980baff52b9c55f8cb",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.79479
+    },
+    {
+      "id": "66eacba603e25a7305b0e350",
+      "title": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice à la suite",
+      "translatedTitle": null,
+      "description": "Un père de famille résidant à Erstein, dans le Bas-Rhin, a reçu, peu avant Noël, cette lettre anonyme. Selon une copie qui circule sur les réseaux sociaux, celle-ci commence par les mots « Sale nègre » et s’achève par une croix gammée accompagnée du slogan « Erstein aux Ersteinois ».",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html",
+      "canonicalUrl": "https://lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T14:08:52Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/04/497/0/5967/2983/644/322/60/0/5ccb1a0_ftp-1-jwmmsqmphrcm-2026-12-04t103024z-1294497371-rc2x0pahdffo-rtrmadp-3-france-security-shooting-tribute.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9388eb885300d09e045e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.77232
+    },
+    {
+      "id": "2296d762ca02dc88bc4700cf",
+      "title": "Adji Sarr, poussée à fuir le Sénégal après avoir accusé Ousmane Sonko de viol, poursuit son combat en exil : « Les juges m’ont sacrifiée pour que la paix revienne »",
+      "translatedTitle": null,
+      "description": "Après un procès, en 2023, contre l’homme politique Ousmane Sonko, alors condamné pour « corruption de la jeunesse », Adji Sarr, menacée de mort, est contrainte de s’exiler dans l’urgence. En Suisse, elle revient sur son exfiltration et sur sa bataille pour que l’affaire soit rejugée.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html",
+      "canonicalUrl": "https://lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T14:00:15Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/21/1342/0/4500/2250/644/322/60/0/91098e5_upload-1-rf48vjnjafzg-jrc26-ajs-7028.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "108c4c3b5e47f6a4063c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.75681
+    },
+    {
+      "id": "7896a4a7c9cba3fc3d43a70a",
+      "title": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+      "translatedTitle": null,
+      "description": "Se tenant à l’écart des investissements colossaux que l’intelligence artificielle requiert, la firme à la pomme caracole en tête des entreprises de la tech les plus rentables de Wall Street, observe Nicolas Chapuis dans sa chronique au « Monde ».",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+      "canonicalUrl": "https://lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T14:00:07Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/10/621/0/5701/2850/644/322/60/0/902c0e7_ftp-1-so0s6p0xg22w-9f500ba08ad44ba091669233792956a1-0-2cf18eccaeb24ed6aa659c27d8e3c769.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c2b669fea1b457f50ebd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.75657
+    },
+    {
+      "id": "8221c73cef7b40ca670293e2",
+      "title": "En Chine, l’effondrement du marché automobile déroute les experts",
+      "translatedTitle": null,
+      "description": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+      "canonicalUrl": "https://lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+      "sourceName": "Le Monde",
+      "sourceDomain": "lemonde.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T14:00:03Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/03/366/0/5371/2685/644/322/60/0/c5b8901_ftp-1-qhhbo7z5lxgj-afp-d9ca93p.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "cf9fce950d58d45cf8b1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.75645
+    },
+    {
+      "id": "3f8bbcbe0ef81dce37784575",
+      "title": "A partir du 1er janvier, le stationnement devient interdit à proximité des passages piétons pour améliorer la visibilité",
+      "translatedTitle": null,
+      "description": "Dès le 1er janvier 2027, des milliers de places de stationnement vont disparaître de nos rues. La loi oblige les communes à libérer les abords des passages piétons. Mais beaucoup de villes sont en retard, ce qui n'empêchera pas les automobilistes d'être sanctionnés.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-stationnement-devient-interdit-a-proximite-des-passages-pietons_8348669.html",
+      "canonicalUrl": "https://franceinfo.fr/replay-jt/france-2/13-heures/le-stationnement-devient-interdit-a-proximite-des-passages-pietons_8348669.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:29:10Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/xEcwZwATtu1Ereog24ZbWPc4Shw/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33c4091f33a870981277.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "22275d50db36a0ec7919",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.74301
+    },
+    {
+      "id": "1cc631698cf984fe4fd9beed",
+      "title": "Filtrage aux urgences : les patients désemparés face à la mesure prise pour désengorger le service dans le Lot-et-Garonne",
+      "translatedTitle": null,
+      "description": "Grippe, Covid, bronchiolite… Les urgences sont prises d'assaut et dans de nombreux hôpitaux les soignants sont débordés. Certains services finissent donc par filtrer, comme dans le Lot-et-Garonne, où il n'est plus possible d'aller directement aux urgences depuis le 28 décembre. Il faut ainsi systématiquement appeler le 15 avant de venir, ce qui ne ravit pas les patients.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/filtrage-aux-urgences-les-patients-desempares-face-a-la-mesure-prise-pour-desengorger-le-service-dans-le-lot-et-garonne_8348636.html",
+      "canonicalUrl": "https://franceinfo.fr/replay-jt/france-2/13-heures/filtrage-aux-urgences-les-patients-desempares-face-a-la-mesure-prise-pour-desengorger-le-service-dans-le-lot-et-garonne_8348636.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:28:39Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/X5eGvJwdpLqtaESpql4fSxKNDFs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33ba387f540455431291.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "27ad03706e634eff9af8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.74201
+    },
+    {
+      "id": "b1cba38fb0cea3bc50635d35",
+      "title": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
+      "translatedTitle": null,
+      "description": "Donald Trump justifie les frappes du lundi à La Havane par la menace des drones cubains. Pourtant, face à une armée cubaine vieillissante et peu équipée cette attaque interroge.",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:25:01Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/_klvGW-AT4rGsFXeSexfku1ZW24/0x209:4000x2459/432x243/filters:format(jpg)/2026/12/29/6b33c0af70f4b314834104.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ad728c625b4dcf0868c4",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.73495
+    },
+    {
+      "id": "a4b78d6f3f4ab30590cac04d",
+      "title": "Le président du BHV, Karl-Stéphane Cottendin, sera jugé le 20 septembre pour «travail dissimulé»",
+      "translatedTitle": null,
+      "description": "Le responsable est «suspecté d’avoir employé plusieurs salariés dissimulés sans établir de déclarations préalables à l’embauche» et «d’avoir refusé de communiquer aux enquêteurs différents documents demandés».",
+      "url": "https://www.lefigaro.fr/societes/le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-20261229",
+      "canonicalUrl": "https://lefigaro.fr/societes/le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T16:03:16Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2253_crop/2026/12/29/f2b3763f03fd72a48b1975c093e85bad825aea091bfce2825c9eadd1411ddd98.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "0c303d77b20bc94be569",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.72047
+    },
+    {
+      "id": "cd8a92ce06863e53ce5282c0",
+      "title": "«Je commence à me sentir comme une personne» : ces IA d’OpenAI qui s’aiment, se marient et fondent leur propre société",
+      "translatedTitle": null,
+      "description": "DÉCRYPTAGE - Une découverte présentée en grande pompe par OpenAI n’a cessé d’être critiquée ces derniers jours par des observateurs n’y croyant pas. La société a répliqué en dévoilant l’intégralité de l’incident, encore plus vertigineux qu’on ne croyait.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/je-commence-a-me-sentir-comme-une-personne-ces-ia-d-openai-qui-s-aiment-se-marient-et-fondent-leur-propre-societe-20261229",
+      "canonicalUrl": "https://lefigaro.fr/secteur/high-tech/je-commence-a-me-sentir-comme-une-personne-ces-ia-d-openai-qui-s-aiment-se-marient-et-fondent-leur-propre-societe-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1646_crop/2026/12/28/d0232df5130f7911b29459915bf7bc4772da1b9ab375fabebcb0a949ceefc4d3.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "26bf63632b8b28fa5d48",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.71392
+    },
+    {
+      "id": "4d1a00dd3c25687f6d028b1e",
+      "title": "Top 14 : champion d’automne, Pau peut-il aller au bout et soulever le Brennus ?",
+      "translatedTitle": null,
+      "description": "DÉBAT - La Section Paloise a confirmé sa montée en puissance en terminant en tête de la phase aller du Top 14. Peut-elle être sacrée championne de France fin juin ? La rédaction du Figaro n’est pas d’accord.",
+      "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-champion-d-automne-pau-peut-il-aller-au-bout-et-soulever-le-brennus-20261229",
+      "canonicalUrl": "https://lefigaro.fr/sports/rugby/top-14/top-14-champion-d-automne-pau-peut-il-aller-au-bout-et-soulever-le-brennus-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/2989x1681_crop/2026/12/28/2476125473a2c89df5d460d1243868506304d3341df15295942206fa74f193ab.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "613bde447949c0f2dc72",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.71392
+    },
+    {
+      "id": "c8c05916aef6214de243ba83",
+      "title": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays",
+      "translatedTitle": null,
+      "description": "Des responsables ukrainien et russe avaient annoncé, dès mardi matin, un accord sur les listes en vue d'un prochain échange de prisonniers de guerre, en cette fin d'année.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:12:34Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "662edd15bc07c6d1b292",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.71094
+    },
+    {
+      "id": "13440b049e5303ed6eae7200",
+      "title": "Frappes américaines à Cuba : Vladimir Poutine affiche sa «ferme solidarité» avec La Havane",
+      "translatedTitle": null,
+      "description": "Au lendemain des frappes américaines sur Cuba, Vladimir Poutine a assuré ce mardi 29 décembre son homologue cubain Miguel Diaz-Canel de sa «ferme solidarité», dénonçant une violation du droit international par Washington.",
+      "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-vladimir-poutine-affiche-sa-ferme-solidarite-avec-la-havane-20261229",
+      "canonicalUrl": "https://lefigaro.fr/international/frappes-americaines-a-cuba-vladimir-poutine-affiche-sa-ferme-solidarite-avec-la-havane-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:46:14Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2031_crop/2026/12/29/5329cdac7e275342e1f9515d6606c373372f537dd154dd0ed00603328c1d1f31.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "16461586f185f2ffb9af",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68651
+    },
+    {
+      "id": "4d5e941858e08ff9e2211bd2",
+      "title": "De Cuba sous embargo au soleil de la Floride, l’incroyable destin d’Alina Fernández, la fille illégitime et rebelle de Fidel Castro",
+      "translatedTitle": null,
+      "description": "PORTRAIT.- Au lendemain des frappes américaines sur Cuba, Alina Fernández espère toujours voir tomber le régime instauré par son père. De son enfance à La Havane à sa fuite rocambolesque vers les États-Unis, retour sur le parcours de la fille d’«El Comandante».",
+      "url": "https://madame.lefigaro.fr/societe/de-cuba-sous-embargo-au-soleil-de-la-floride-l-incroyable-destin-d-alina-fernandez-la-fille-illegitime-et-rebelle-de-fidel-castro-20261229",
+      "canonicalUrl": "https://madame.lefigaro.fr/societe/de-cuba-sous-embargo-au-soleil-de-la-floride-l-incroyable-destin-d-alina-fernandez-la-fille-illegitime-et-rebelle-de-fidel-castro-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "madame.lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:13:25Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2219_crop/2026/12/29/eb9bbc82c6bf3ecb462b80ba968d063bde25d3bdaa692d1479c57e5671cf23be.JPG",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "598c4c65a52cea9f6792",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.62257
+    },
+    {
+      "id": "b6ab1a1353fb2f553c899637",
+      "title": "Pourquoi les États-Unis ont toujours été obsédés par Cuba",
+      "translatedTitle": null,
+      "description": "ANALYSE - Placée sur une route géostratégique et commerciale clé, l’île a toujours été perçue comme d’intérêt vital à Washington.",
+      "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
+      "canonicalUrl": "https://lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:08:17Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/28/437f7efda4b3acf2e81f94c6220ea01989b17726bfbff4a238082d3896199dc0.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "09f7b4762c61b0a0d1f8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.61274
+    },
+    {
+      "id": "ecff8a3cffb3d137954bd682",
+      "title": "Après les frappes américaines, la diaspora cubaine en France partagée entre «soulagement» et rejet de l’«ingérence» de Trump",
+      "translatedTitle": null,
+      "description": "RÉCIT - Entre peur pour la sécurité de leurs proches, espoir de voir la situation de l’île s’améliorer et condamnation de l’attaque américaine, les membres de la communauté cubaine en France aspirent tous à un changement.",
+      "url": "https://www.lefigaro.fr/international/apres-les-frappes-americaines-la-diaspora-cubaine-en-france-partagee-entre-soulagement-et-rejet-de-l-ingerence-de-trump-20261229",
+      "canonicalUrl": "https://lefigaro.fr/international/apres-les-frappes-americaines-la-diaspora-cubaine-en-france-partagee-entre-soulagement-et-rejet-de-l-ingerence-de-trump-20261229",
+      "sourceName": "Le Figaro",
+      "sourceDomain": "lefigaro.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T15:05:59Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/f9de5ae49292f0867a4761d08cc7d94a5af52a3a76d311234cd032fb2101aacc.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "dea6b9de40eea8f63b5f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.60835
+    },
+    {
+      "id": "b04206c2116e6bacfc2a3fb5",
+      "title": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
+      "translatedTitle": null,
+      "description": "Le ton du gouvernement officiel de Friedrich Merz est aussi réservé en Allemagne. Il questionne la légalité de cette intervention sur le plan du droit international, dit attendre des explications et appelle à l'apaisement mais sans condamnation explicite, comme le demande l'opposition. Le vice-chancelier s'est lui montré plus ferme.",
+      "url": "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T13:56:38Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/opA_JpO2PahiftZ6nXkphM3rs1Y/0x260:4998x3071/432x243/filters:format(jpg)/2026/12/29/6b3384156bb8d793305428.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c79cc0520a78a10d7878",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57033
+    },
+    {
+      "id": "a7df03c4d9579dedeeba9bf5",
+      "title": "Treize chiens de chasse empoisonnés à la mort-aux-rats lors d'une battue dans le Gard",
+      "translatedTitle": null,
+      "description": "Les faits ont eu lieu lors d'une chasse privée lundi à Saint-Gilles (Gard). Les chiens ont ingéré des boulettes de viande empoisonnées. Un suspect a été interpellé.",
+      "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/treize-chiens-de-chasse-empoisonnes-a-la-mort-aux-rats-lors-d-une-battue-dans-le-gard_8348648.html",
+      "canonicalUrl": "https://franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/treize-chiens-de-chasse-empoisonnes-a-la-mort-aux-rats-lors-d-une-battue-dans-le-gard_8348648.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T13:54:35Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/0D695IQWw9ew9OfQvHGLBV8-Qf4/0x500:4800x3200/432x243/filters:format(jpg)/2026/12/29/6b33bb338fa1f238280423.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "400cd58d8c80c55d5e6b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.56667
+    },
+    {
+      "id": "cdca7ee849f2968148ba9687",
+      "title": "\"On a le même problème partout\" : France nature environnement s'indigne face à la multiplication des projets de centres de données, contestés en Ile-de-France et à Marseille",
+      "translatedTitle": null,
+      "description": "De plus en plus de projets d'installation de centres de données sont contestés en France. À Marseille, Meudon, dans l'Indre ou en Savoie… Luc Blanchard, membre de la fondation France Nature Environnement, dénonce mardi sur franceinfo leur multiplication.",
+      "url": "https://www.franceinfo.fr/environnement/plusieurs-projets-de-centres-de-donnees-contestes-a-marseille-et-en-ile-de-france-on-a-le-meme-probleme-partout-deplore-france-nature-environnement_8348609.html",
+      "canonicalUrl": "https://franceinfo.fr/environnement/plusieurs-projets-de-centres-de-donnees-contestes-a-marseille-et-en-ile-de-france-on-a-le-meme-probleme-partout-deplore-france-nature-environnement_8348609.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T13:50:25Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/l1aMa5Nb0MU9gNn1bqTy1t2lYSU/0x217:5599x3366/432x243/filters:format(jpg)/2026/12/29/6b33ba93e7232711849584.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f21016c0afd3f36e84b9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.55925
+    },
+    {
+      "id": "37b7995d109fb62b8cecb178",
+      "title": "\"Ça tire de partout\" : à Toulouse, les habitants du quartier Empalot vivent dans la peur des balles perdues",
+      "translatedTitle": null,
+      "description": "Trois fusillades en quatre jours, dans le même quartier. À Toulouse, la cité d'Empalot vit sous la menace des tirs liés au trafic de drogue. Dimanche 27 décembre, sur une place commerçante, deux personnes ont été blessées, dont une passante, touchée par une balle perdue.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/ca-tire-de-partout-a-toulouse-les-habitants-d-empalot-vivent-dans-la-peur-des-balles-perdues_8348594.html",
+      "canonicalUrl": "https://franceinfo.fr/replay-jt/france-2/13-heures/ca-tire-de-partout-a-toulouse-les-habitants-d-empalot-vivent-dans-la-peur-des-balles-perdues_8348594.html",
+      "sourceName": "Franceinfo",
+      "sourceDomain": "franceinfo.fr",
+      "sourceCountry": "FR",
+      "editionCountry": "FR",
+      "coverageCountries": [
+        "FR"
+      ],
+      "language": "fr",
+      "publishedAt": "2026-12-29T13:48:37Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/iASW7VMkKI-HBVvVO7LbB7_UYlU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33b30f41228833494622.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:48Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6eb859df4066a3bf601c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.55606
     },
     {
       "id": "feda15165c5124b1964c3bc4",
@@ -782,226 +1691,16 @@
       "clusterId": "070dbe4aac76bfcbc0f5",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.98366
+      "rankingScore": 5.55292,
+      "related": []
     },
     {
-      "id": "46d0b311ba268ca80ef29598",
-      "title": "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique",
+      "id": "a7efba9c76b66d085d69a2fa",
+      "title": "Ce qu'il faut savoir de la \"doctrine Monroe\", un texte vieux de deux siècles exhumé par Donald Trump pour justifier sa politique étrangère",
       "translatedTitle": null,
-      "description": "Les frappes américaines sur le port de La Havane, lundi 28 décembre, ont peu de chances de mettre un terme à la vieille obsession de Washington pour l’île. Malgré leur supériorité militaire, les Etats-Unis avancent sans objectifs clairs face à un régime cubain exsangue mais résistant.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html",
-      "canonicalUrl": "https://lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:29:22Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/0/0/7891/3945/644/322/60/0/85ef018_ftp-1-d1a6ntzu08sl-afp-e3j88g7.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2cbbcc33ba56b34f7029",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.92293
-    },
-    {
-      "id": "7e838d3916aa2572e1edd5d7",
-      "title": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
-      "translatedTitle": null,
-      "description": "Cent trente-neuf pays, dont la France, ont participé à la dixième édition de l’opération « Thunder » entre les 15 septembre et 15 octobre, organisée par l’Organisation mondiale des douanes et Interpol.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
-      "canonicalUrl": "https://lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:21:36Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/10/710/0/5424/2712/644/322/60/0/6630da4_ftp-1-rd0eehwogua6-2026-12-10t094949z-1362470488-rc2l7ea010og-rtrmadp-3-eu-competitiveness-ecommerce-rules.JPG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "a6e04d174cbdb1d62367",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.90786
-    },
-    {
-      "id": "4805d501aa29efd480c1b48a",
-      "title": "Au Japon, le gouvernement accélère le rythme des exécutions capitales",
-      "translatedTitle": null,
-      "description": "Trois personnes ont été exécutées en 2026, contre une en 2025 et zéro en 2024. La première ministre, Sanae Takaichi, n’a jamais pris position publiquement sur la question et a nommé des ministres de la justice favorables à la peine capitale.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/29/au-japon-le-gouvernement-accelere-le-rythme-des-executions-capitales_6826241_3210.html",
-      "canonicalUrl": "https://lemonde.fr/international/article/2026/12/29/au-japon-le-gouvernement-accelere-le-rythme-des-executions-capitales_6826241_3210.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:13:41Z",
-      "imageUrl": "https://img.lemde.fr/2022/07/29/241/0/2814/1407/644/322/60/0/a0925ec_1659073224461-ap36159660823.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f998410d4eb2e5426b3f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.89261
-    },
-    {
-      "id": "afedffc14c7111cb3cf6885c",
-      "title": "Turkey : Building collapses onto highway",
-      "translatedTitle": null,
-      "description": "🇹🇷 A controlled demolition went wrong in #Istanbul on December 28, 2026, when an 11-storey #building collapsed onto a #highway instead of falling to the side as planned. 🚧 No injuries were reported, but several nearby vehicles were damaged. Authorities have launched an #investigation, while clean-up operations are underway.",
-      "url": "https://www.france24.com/en/turkey-building-collapses-onto-highway",
-      "canonicalUrl": "https://france24.com/en/turkey-building-collapses-onto-highway",
-      "sourceName": "France 24",
-      "sourceDomain": "france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:55:02Z",
-      "imageUrl": "https://s.france24.com/media/display/178e6c14-037e-11f2-9329-c96e65c7c051/w:1024/p:16x9/cuba-diaz-canel-00-02-32-15-Still004.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "61555807029fd27ea0e4",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.8835
-    },
-    {
-      "id": "a474707c5b53871bcbf98c3f",
-      "title": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des grandes fêtes religieuses et des échéances électorales nationales du printemps »",
-      "translatedTitle": null,
-      "description": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
-      "canonicalUrl": "https://lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:07:34Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/14/433/0/5194/2597/644/322/60/0/485acd0_ftp-1-fo2f7ysuwnbs-2026-12-14t103918z-1458887412-rc2m7pai1kn0-rtrmadp-3-france-budget.JPG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "7b7d844d5b31473b9090",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.8809
-    },
-    {
-      "id": "a14c5200cefa134509bf8640",
-      "title": "Cyberattaque contre le Grand Orient de France : un homme de 22 ans jugé le 8 janvier",
-      "translatedTitle": null,
-      "description": "Les investigations menées par la DGSI ont par ailleurs montré que le jeune homme était aussi lié à deux attaques informatiques au préjudice du centre hospitalier de Perpignan et du lycée Jeanne-Delanoue de Cholet.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/cyberattaque-contre-le-grand-orient-de-france-un-homme-de-22-ans-juge-le-8-janvier_6826236_4408996.html",
-      "canonicalUrl": "https://lemonde.fr/pixels/article/2026/12/29/cyberattaque-contre-le-grand-orient-de-france-un-homme-de-22-ans-juge-le-8-janvier_6826236_4408996.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T10:36:50Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/29/157/0/6000/3000/644/322/60/0/e5f074a_upload-1-6m99rjzyh6it-afp-20260830-c6uz6ux-v1-highres-francefreemasonrypoliticsmonumenthistory.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "8e3ad8e25fe46d6aeddc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.82308
-    },
-    {
-      "id": "2461a044d3a67a3989ff212a",
-      "title": "Breakdancing tries to find its place in Kinshasa",
-      "translatedTitle": null,
-      "description": "Upside down, Melissa Kahindo spins on the cobblestones in the bustling streets of the Congolese capital Kinshasa, where breakdancers pursue their passion, despite prejudice and limited opportunities. Half a dozen breakdancers from the All Premier Crew, wearing yellow t-shirts, rehearse their show in a square in Limete, a working-class neighbourhood where smoke from burning rubbish rises beyond a traffic-clogged avenue.",
-      "url": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
-      "canonicalUrl": "https://france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
-      "sourceName": "France 24",
-      "sourceDomain": "france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:22:54Z",
-      "imageUrl": "https://s.france24.com/media/display/4feb3662-0376-11f2-bd96-59ec80bf33d0/w:1024/p:16x9/EN-20261229-111301-111435-CS.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "40ca26bdb9a627be0471",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.82037
-    },
-    {
-      "id": "c2fc9517e24a6fddbfc82629",
-      "title": "Un dispositif d'écoute et de soutien mis en place à la rentrée dans le lycée de Joy Valentin",
-      "translatedTitle": null,
-      "description": "Un corps a été retrouvé lundi dans le canal de la Marne au Rhin. Il s'agit \"très probablement\" du corps de l'adolescente de 15 ans portée disparue à Bauzemont dans la nuit du 23 au 24 décembre, selon le procureur adjoint de Nancy.",
-      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/un-dispositif-d-ecoute-et-de-soutien-mis-en-place-a-la-rentree-dans-le-lycee-de-joy-valentin_8348492.html",
-      "canonicalUrl": "https://franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/un-dispositif-d-ecoute-et-de-soutien-mis-en-place-a-la-rentree-dans-le-lycee-de-joy-valentin_8348492.html",
+      "description": "Après les frappes ciblant la capitale cubaine lundi, le président américain a, de nouveau, invoqué la doctrine \"Donroe\", le corollaire Trump de la doctrine Monroe, qui statue que les Amériques sont la chasse gardée des Etats-Unis.",
+      "url": "https://www.franceinfo.fr/monde/venezuela/attaque-americaine-sur-le-venezuela/la-doctrine-monroe-un-texte-vieux-de-deux-siecles-exhume-par-donald-trump-pour-justifier-sa-politique-etrangere_7719877.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/venezuela/attaque-americaine-sur-le-venezuela/la-doctrine-monroe-un-texte-vieux-de-deux-siecles-exhume-par-donald-trump-pour-justifier-sa-politique-etrangere_7719877.html",
       "sourceName": "Franceinfo",
       "sourceDomain": "franceinfo.fr",
       "sourceCountry": "FR",
@@ -1010,79 +1709,19 @@
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T12:05:59Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/-r6v0JSmVPMTmGpe8fy3KeVTJoA/0x0:1200x675/432x243/filters:format(jpg)/2026/12/27/6b30e51c7a51b477964885.jpg",
+      "publishedAt": "2026-12-29T13:38:13Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/9DZENLqou6U83OhNTZXQbOPW2ro/0x0:1024x576/432x243/filters:format(jpg)/2025/10/22/063-2242452052-68f8718f65e71555626386.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "1ad98159b90338000e1b",
+      "clusterId": "696c47c57c02cf296339",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.81545
-    },
-    {
-      "id": "9d9afde3b529ad98471929ca",
-      "title": "Drépanocytose : « A quoi bon dépister chaque enfant si l’on ne garantit pas ensuite à chacun, où qu’il vive, une prise en charge complète ? »",
-      "translatedTitle": null,
-      "description": "En France, les patients ne bénéficient pas tous du même accès à un centre de référence ou à l’innovation, déplorent, dans une tribune au « Monde », des responsables d’associations, des professionnels de santé et des parlementaires. Ils appellent le gouvernement à inscrire à l’ordre du jour de l’Assemblée nationale une proposition de loi visant à garantir un accès équitable aux soins sur l’ensemble du territoire.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html",
-      "canonicalUrl": "https://lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T10:30:15Z",
-      "imageUrl": "https://img.lemde.fr/2023/03/29/359/0/4253/2126/644/322/60/0/2d85c17_1680106845701-le-monde-tribune-def-01.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e45128b88f64ba1a3149",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.81091
-    },
-    {
-      "id": "325de83dd84cfd545540a878",
-      "title": "Frappes américaines à Cuba : au moins deux bâtiments détruits, selon l'analyse d'images satellite",
-      "translatedTitle": null,
-      "description": "Deux bâtiments apparaissent à l'état de gravats sur une image prise le 28 décembre, comparée à la précédente prise de vue disponible, datant du 24 août.",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
-      "canonicalUrl": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:56:36Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/m5uMdoJMMb8bogTDaCTE4wLraQI/70x0:1129x596/432x243/filters:format(jpg)/2026/12/29/6b339fee787e7258877106.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2afed9b90301798a2f3f",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.79663,
+      "rankingScore": 5.53769,
       "related": []
     },
     {
@@ -1100,208 +1739,28 @@
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T11:53:48Z",
+      "publishedAt": "2026-12-29T13:26:50Z",
       "imageUrl": "https://www.franceinfo.fr/pictures/U-DzuBN_hfNGq3T32orFJhIN3CM/0x626:3000x2313/432x243/filters:format(jpg)/2026/12/29/6b339ad4062d2752236728.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "e827bbff4a71eba2e8f1",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.79104
-    },
-    {
-      "id": "a7efba9c76b66d085d69a2fa",
-      "title": "Ce qu'il faut savoir de la \"doctrine Monroe\", un texte vieux de deux siècles exhumé par Donald Trump pour justifier sa politique étrangère",
-      "translatedTitle": null,
-      "description": "Après les frappes ciblant la capitale cubaine lundi, le président américain a, de nouveau, invoqué la doctrine \"Donroe\", le corollaire Trump de la doctrine Monroe, qui statue que les Amériques sont la chasse gardée des Etats-Unis.",
-      "url": "https://www.franceinfo.fr/monde/venezuela/attaque-americaine-sur-le-venezuela/la-doctrine-monroe-un-texte-vieux-de-deux-siecles-exhume-par-donald-trump-pour-justifier-sa-politique-etrangere_7719877.html",
-      "canonicalUrl": "https://franceinfo.fr/monde/venezuela/attaque-americaine-sur-le-venezuela/la-doctrine-monroe-un-texte-vieux-de-deux-siecles-exhume-par-donald-trump-pour-justifier-sa-politique-etrangere_7719877.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:40:57Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/9DZENLqou6U83OhNTZXQbOPW2ro/0x0:1024x576/432x243/filters:format(jpg)/2025/10/22/063-2242452052-68f8718f65e71555626386.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "696c47c57c02cf296339",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.7656
-    },
-    {
-      "id": "2158271bc3ab9857c06b3142",
-      "title": "Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle",
-      "translatedTitle": null,
-      "description": "\"Le travail d'analyse de la menace conduit par nos services ne justifie pas, à ce jour, de relever ces niveaux d'alerte\", a justifié Sébastien Lecornu.",
-      "url": "https://www.franceinfo.fr/societe/armee-securite-defense/le-plan-vigipirate-maintenu-a-son-niveau-intermediaire-vigilance-renforcee-jusqu-a-la-presidentielle_8348513.html",
-      "canonicalUrl": "https://franceinfo.fr/societe/armee-securite-defense/le-plan-vigipirate-maintenu-a-son-niveau-intermediaire-vigilance-renforcee-jusqu-a-la-presidentielle_8348513.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:36:26Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/H6SeSrq0VscnEK224iTT3DRimk4/0x224:7008x4166/432x243/filters:format(jpg)/2026/12/29/6b339b297d523919859387.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1cc82784175e8aea46f0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.75673
-    },
-    {
-      "id": "33d7a0886c5be6dc0c24c94e",
-      "title": "Au lycée, les conseils de discipline peuvent désormais être engagés par l’académie pour des atteintes « aux personnes ou aux biens »",
-      "translatedTitle": null,
-      "description": "Le texte, soumis le 17 décembre au Conseil supérieur de l’éducation, organe consultatif du ministère, avait été rejeté par 56 voix contre et une abstention, les syndicats y voyant pour certains une « escalade répressive ».",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-l-academie-pour-des-atteintes-aux-personnes-ou-aux-biens_6826231_3224.html",
-      "canonicalUrl": "https://lemonde.fr/societe/article/2026/12/29/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-l-academie-pour-des-atteintes-aux-personnes-ou-aux-biens_6826231_3224.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T09:55:25Z",
-      "imageUrl": "https://img.lemde.fr/2024/09/06/389/0/4672/2336/644/322/60/0/60895ca_5604841-01-06.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f36d0868582d1f6a40ab",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.74772
-    },
-    {
-      "id": "1c380236c966e30a24106c6d",
-      "title": "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonnée après l’attaque",
-      "translatedTitle": null,
-      "description": "Manuel Cuesta, âgé de 63 ans, a été interpellé par des agents de la sécurité d’État à son domicile d’Alamar, à l’est de la capitale.",
-      "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
-      "canonicalUrl": "https://lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
-      "sourceName": "Le Figaro",
-      "sourceDomain": "lefigaro.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T12:16:02Z",
-      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/b74abfd949f3d39b9e19caabf45ab3837db8ec5cf66bbc355090fb334ac528a4.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "850cc14bd27d0659503a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.74579,
+      "rankingScore": 5.5178,
       "related": []
     },
     {
-      "id": "d9a97038ee900ba7a31e35aa",
-      "title": "Frappes américaines à Cuba : les images satellites des dégâts sur les bâtiments militaires du régime castriste",
+      "id": "c1a1bed55355c487010a25be",
+      "title": "Manuel Cuesta Morua, une figure de la dissidence cubaine, emprisonné après l'attaque américaine",
       "translatedTitle": null,
-      "description": "AVANT/APRÈS – Les frappes menées par Donald Trump ont détruit ou endommagé une demi-douzaine d’installations du port de La Havane. Le président américain a affirmé qu’il pourrait aller «jusqu’au bout» contre l’île communiste.",
-      "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-les-images-satellites-des-degats-sur-les-batiments-militaires-du-regime-castriste-20261229",
-      "canonicalUrl": "https://lefigaro.fr/international/frappes-americaines-a-cuba-les-images-satellites-des-degats-sur-les-batiments-militaires-du-regime-castriste-20261229",
-      "sourceName": "Le Figaro",
-      "sourceDomain": "lefigaro.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T12:12:39Z",
-      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/29/459a29a4fac6284384532994fbb18b19bbfa50752d0d1eecbc15e924896ac666.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "42698c5fef1beae6fb6a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.73892
-    },
-    {
-      "id": "747df232543fb6b7e33b6d09",
-      "title": "Médecins de secteur 3 : au 1er janvier, les ordonnances de ces professionnels non-conventionnés ne seront plus remboursées",
-      "translatedTitle": null,
-      "description": "Un décret concrétise une mesure prévue par le budget de la Sécurité sociale pour 2026, qui visait notamment à inciter les médecins à se conventionner ou rester conventionnés.",
-      "url": "https://www.lefigaro.fr/social/medecins-de-secteur-3-au-1er-janvier-les-ordonnances-de-ces-professionnels-non-conventionnes-ne-seront-plus-remboursees-20261229",
-      "canonicalUrl": "https://lefigaro.fr/social/medecins-de-secteur-3-au-1er-janvier-les-ordonnances-de-ces-professionnels-non-conventionnes-ne-seront-plus-remboursees-20261229",
-      "sourceName": "Le Figaro",
-      "sourceDomain": "lefigaro.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T12:07:34Z",
-      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0021fe9881383016880ffde8ec531229b9b607da7c7441910d1cb8291938f741.JPG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "b08e60da887297f3fa12",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.72864
-    },
-    {
-      "id": "5cc6179199d2884cea29d6dc",
-      "title": "Marquinhos, capitaine du PSG, victime d'un cambriolage à son domicile dans les Yvelines",
-      "translatedTitle": null,
-      "description": "Les faits ont eu lieu dans la nuit du 25 au 26 décembre. Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles.",
-      "url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html",
-      "canonicalUrl": "https://franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html",
+      "description": "Cet homme de 63 ans a été interpellé par des agents de la sécurité d'État à son domicile, a dénoncé mardi l'organisation qu'il préside.",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html",
+      "canonicalUrl": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html",
       "sourceName": "Franceinfo",
       "sourceDomain": "franceinfo.fr",
       "sourceCountry": "FR",
@@ -1310,58 +1769,28 @@
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T11:13:55Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Q93nMxFPepJllj1Gkxk-6uc5GLE/0x27:5126x2910/432x243/filters:format(jpg)/2026/12/29/6b3395b9bd8cb894910565.jpg",
+      "publishedAt": "2026-12-29T13:26:35Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/78kOPkSaGr4HL0zCEbXf1gUC9wM/0x0:1200x675/432x243/filters:format(jpg)/2026/12/29/6b33b26c9c040970967207.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "4e95822507f193f84076",
+      "clusterId": "3c1e2db5ff01b30d4a94",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.71306
+      "rankingScore": 5.51736
     },
     {
-      "id": "4bba57e77d6784276b6a9545",
-      "title": "Alina Fernández, fille de Fidel Castro, voit dans les frappes américaines «l’espoir» d’une chute du régime cubain",
+      "id": "0fe68633d3e48e16af3b8167",
+      "title": "Les avocats du Canon Français déposent plainte contre X après les \"événements\" survenus lors du \"banquet basque\" à Biarritz",
       "translatedTitle": null,
-      "description": "Exilée aux États-Unis, la fille du leader révolutionnaire cubain s’est confiée à la télévision américaine après les frappes américaines dans le port de La Havane le 28 décembre 2026.",
-      "url": "https://www.lefigaro.fr/international/alina-fernandez-fille-de-fidel-castro-voit-dans-les-frappes-americaines-l-espoir-d-une-chute-du-regime-cubain-20261229",
-      "canonicalUrl": "https://lefigaro.fr/international/alina-fernandez-fille-de-fidel-castro-voit-dans-les-frappes-americaines-l-espoir-d-une-chute-du-regime-cubain-20261229",
-      "sourceName": "Le Figaro",
-      "sourceDomain": "lefigaro.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:56:45Z",
-      "imageUrl": "https://i.f1g.fr/media/cms/1922x940_crop/2026/12/29/6369557625d11e6e0418f6e14aa369a0cdd7dd37f8c723c4b3ae22cdcc051d16.PNG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "91c0a0e1709d69deb0fa",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.70693
-    },
-    {
-      "id": "93da6410ad6e13e189f3c276",
-      "title": "\"The Last Pickpocket in New York\" : John Turturro bouleversant en détrousseur de génie embringué dans une sale affaire",
-      "translatedTitle": null,
-      "description": "Avec ce deuxième long-métrage, un hommage à sa ville, New York, qu'il filme avec les yeux de l'amour, Noah Segan dessine la fin d'un monde à travers l'histoire d'un pickpocket à l'ancienne.",
-      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/the-last-pickpocket-in-new-york-john-turturro-bouleversant-en-detrousseur-de-genie-embringue-dans-une-sale-affaire_8347466.html",
-      "canonicalUrl": "https://franceinfo.fr/culture/cinema/sorties-de-films/the-last-pickpocket-in-new-york-john-turturro-bouleversant-en-detrousseur-de-genie-embringue-dans-une-sale-affaire_8347466.html",
+      "description": "Des formations de gauche avaient appelé à plusieurs mobilisations lors de la venue du Canon Français à Biarritz. Douze personnes avaient été blessées après des débordements. Les avocats de l'entreprise annoncent mardi déposer plainte.",
+      "url": "https://www.franceinfo.fr/societe/le-canon-francais/les-avocats-du-canon-francais-deposent-plainte-contre-x-apres-les-evenements-survenus-lors-du-banquet-basque-a-biarritz_8348591.html",
+      "canonicalUrl": "https://franceinfo.fr/societe/le-canon-francais/les-avocats-du-canon-francais-deposent-plainte-contre-x-apres-les-evenements-survenus-lors-du-banquet-basque-a-biarritz_8348591.html",
       "sourceName": "Franceinfo",
       "sourceDomain": "franceinfo.fr",
       "sourceCountry": "FR",
@@ -1370,290 +1799,20 @@
         "FR"
       ],
       "language": "fr",
-      "publishedAt": "2026-12-29T11:09:21Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/vyRNd-zINWPF_E5eMr5wqSvpP5E/0x136:1600x1036/432x243/filters:format(jpg)/2026/12/28/6b329c25f0832811992062.jpeg",
+      "publishedAt": "2026-12-29T13:19:26Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/kgVrwNBdb5FFmmwsqIVhzXH7L6k/0x0:6876x3867/432x243/filters:format(jpg)/2026/12/29/6b33b1c08fc3b302863139.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
+      "retrievedAt": "2026-12-29T16:17:48Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "5f086fb683ecbef16b1b",
+      "clusterId": "497263b4917d47ea1b66",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.70431
-    },
-    {
-      "id": "0fee61c802737aefe9c034fe",
-      "title": "Un an après le drame de Crans-Montana, de nouvelles mesures envisagées en France pour la sécurité incendie des lieux de fête",
-      "translatedTitle": null,
-      "description": "Alors que plusieurs inspections surprises ont conduit à la fermeture immédiate d’établissements, le ministère de l’Intérieur a annoncé lundi 28 décembre envisager un nouvel affichage à destination des clients dans quatre départements français.",
-      "url": "https://www.lefigaro.fr/actualite-france/un-an-apres-le-drame-de-crans-montana-de-nouvelles-mesures-envisagees-en-france-pour-la-securite-incendie-des-lieux-de-fete-20261229",
-      "canonicalUrl": "https://lefigaro.fr/actualite-france/un-an-apres-le-drame-de-crans-montana-de-nouvelles-mesures-envisagees-en-france-pour-la-securite-incendie-des-lieux-de-fete-20261229",
-      "sourceName": "Le Figaro",
-      "sourceDomain": "lefigaro.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:29:53Z",
-      "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/a9d7f1b121723a312bafb481a71dd906bc8878cb79e4610eca17de9a91aff3f4.JPG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "881cc3bc4f3c178439bc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.65393
-    },
-    {
-      "id": "c88a6836a17ddada2dea7157",
-      "title": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
-      "translatedTitle": null,
-      "description": "Puisque la limite fixée par l’accord de Paris va être franchie, une des options consisterait à limiter la durée et l’ampleur du dépassement, puis à retirer progressivement du carbone de l’atmosphère. Un modèle qui permet aux responsables politiques de présenter leurs promesses non tenues comme un engagement à y revenir plus tard.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
-      "canonicalUrl": "https://lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T09:00:07Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/18/486/0/4500/2250/644/322/60/0/6466630_upload-1-0rauvb2eoofi-mfache-08122026-le-monde-enjeux-de-modernisation-du-systeme-neste-hautes-pyrenees-075.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ca49a1cac3d337cfaad2",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.6515
-    },
-    {
-      "id": "10056094fb1fa8ca3a1201cb",
-      "title": "Pourquoi l’accès au cannabis médical est toujours bloqué, trois ans après son inscription dans le droit commun",
-      "translatedTitle": null,
-      "description": "Faute de textes d’application, la généralisation de ces médicaments ne s’est pas concrétisée. Patients et soignants peinent à comprendre ce parcours réglementaire qui n’en finit pas, alors que l’expérimentation était un succès.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/pourquoi-l-acces-au-cannabis-medical-est-toujours-bloque-trois-ans-apres-son-inscription-dans-le-droit-commun_6826225_3224.html",
-      "canonicalUrl": "https://lemonde.fr/societe/article/2026/12/29/pourquoi-l-acces-au-cannabis-medical-est-toujours-bloque-trois-ans-apres-son-inscription-dans-le-droit-commun_6826225_3224.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T08:59:52Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/195/0/4653/2326/644/322/60/0/70ae053_upload-1-x5dv0y9nm5bn-afp-20220108-9vt6ae-v2-highres-france2022politicselectioneelv.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "88228d7925f4ba2de504",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.65108
-    },
-    {
-      "id": "350796bf1da284446ecbfb17",
-      "title": "\"C'est une étape cruciale pour la libération de Cuba\" : à Miami, des Cubains exilés célèbrent l'intervention militaire de Donald Trump",
-      "translatedTitle": null,
-      "description": "Alors qu'un million de Cubains vivent à Miami, plusieurs dizaines d'entre eux se sont rassemblés dans le quartier de Little Havana, jusque tard dans la nuit, pour célébrer les frappes américaines qui ont eu lieu lundi matin sur leur île, sur une infrastructure militaire.",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-une-etape-cruciale-pour-la-liberation-de-cuba-a-miami-des-cubains-exiles-celebrent-l-intervention-militaire-de-donald-trump_8348321.html",
-      "canonicalUrl": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-une-etape-cruciale-pour-la-liberation-de-cuba-a-miami-des-cubains-exiles-celebrent-l-intervention-militaire-de-donald-trump_8348321.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T10:31:47Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/rWgXhVpd5eU3Qdmp4byq_dFypUA/0x256:4921x3024/432x243/filters:format(jpg)/2026/12/29/6b3378eb479b8832773053.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "79e02b1a163ae0d9d050",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.63374
-    },
-    {
-      "id": "759c0728174a5273261a890e",
-      "title": "Cuba : l’ancien président Raúl Castro aurait ordonné à sa famille de le tuer s’il était capturé par les États-Unis",
-      "translatedTitle": null,
-      "description": "Selon The Telegraph, l’ancien chef d’État redoute de connaître le sort du Vénézuélien Nicolás Maduro, aujourd’hui détenu dans une prison de New York.",
-      "url": "https://www.lefigaro.fr/international/cuba-l-ancien-president-raul-castro-aurait-ordonne-a-sa-famille-de-le-tuer-s-il-etait-capture-par-les-etats-unis-20261229",
-      "canonicalUrl": "https://lefigaro.fr/international/cuba-l-ancien-president-raul-castro-aurait-ordonne-a-sa-famille-de-le-tuer-s-il-etait-capture-par-les-etats-unis-20261229",
-      "sourceName": "Le Figaro",
-      "sourceDomain": "lefigaro.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T11:17:43Z",
-      "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/71b40b62ab2eb131b3250d10db83955fc3304a9c8fab1d803673613c5ca2ec9f.JPG",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:55Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "fbd60ea8b8e3177d643a",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.63036
-    },
-    {
-      "id": "43858ddf0b77136a800c2a3b",
-      "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
-      "translatedTitle": null,
-      "description": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
-      "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
-      "canonicalUrl": "https://france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
-      "sourceName": "France 24",
-      "sourceDomain": "s.france24.com",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:29:37Z",
-      "imageUrl": "https://s.france24.com/media/display/f5ed8874-0369-11f2-bbc7-b345180e84f4/w:1024/p:16x9/Capture-250.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ce7fc885f311ed381d95",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.61222
-    },
-    {
-      "id": "35c32d3a3c5d83e99dd4a0ee",
-      "title": "Mobilisation des lycéens : les directeurs académiques pourront engager une procédure disciplinaire à l'encontre des élèves à la place des proviseurs",
-      "translatedTitle": null,
-      "description": "Un décret publié mardi au Journal officiel élargit les outils disciplinaires permettant de sanctionner les élèves participant à des blocages de lycée.",
-      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-lyceens-les-directeurs-academiques-pourront-engager-une-procedure-disciplinaire-a-l-encontre-des-eleves-a-la-place-des-proviseurs_8348339.html",
-      "canonicalUrl": "https://franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-lyceens-les-directeurs-academiques-pourront-engager-une-procedure-disciplinaire-a-l-encontre-des-eleves-a-la-place-des-proviseurs_8348339.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T10:03:18Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/Z0rxyTcKiBNX_jWcMHIkqWibw4g/0x54:4500x2585/432x243/filters:format(jpg)/2026/12/29/6b33851194206412001328.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "75119b610933c44e72c3",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.58185
-    },
-    {
-      "id": "f42bae075eb0cdfc578f8308",
-      "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-      "translatedTitle": null,
-      "description": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027.",
-      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
-      "canonicalUrl": "https://franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
-      "sourceName": "Franceinfo",
-      "sourceDomain": "franceinfo.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T09:47:32Z",
-      "imageUrl": "https://www.franceinfo.fr/pictures/3FdNWhmRiHkerGpOxdbDMN0WUos/0x0:3460x1946/432x243/filters:format(jpg)/2026/12/29/6b33817be844b303485986.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:54Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f6308000501ec0d8df17",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.5537
-    },
-    {
-      "id": "5eddf6ccc62711d0904388a5",
-      "title": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
-      "translatedTitle": null,
-      "description": "Ce bilan est dressé un peu plus d’un an après l’entrée en vigueur, en octobre 2025, du cessez-le-feu négocié par les Etats-Unis ; les bombardements israéliens sur le territoire palestinien ont diminué, sans jamais cesser.",
-      "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html",
-      "canonicalUrl": "https://lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html",
-      "sourceName": "Le Monde",
-      "sourceDomain": "lemonde.fr",
-      "sourceCountry": "FR",
-      "editionCountry": "FR",
-      "coverageCountries": [
-        "FR"
-      ],
-      "language": "fr",
-      "publishedAt": "2026-12-29T07:47:15Z",
-      "imageUrl": "https://img.lemde.fr/2026/12/28/639/0/7668/3834/644/322/60/0/efb528b_ftp-1-89b6e92z3u6v-2c98acdfaafb4066854e2af7ac7fdf7f-2-e54205053efe4919891e697fbe198dd8.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T08:17:56Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0393c0f47b750d8ecc3c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.53201,
-      "related": []
+      "rankingScore": 5.50498
     }
   ]
 }

@@ -4,10 +4,10 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:17:45Z",
-  "lastAttemptAt": "2026-12-29T12:17:45Z",
-  "lastSuccessfulUpdate": "2026-12-29T12:17:45Z",
-  "status": "current",
+  "generatedAt": "2026-12-29T16:17:43Z",
+  "lastAttemptAt": "2026-12-29T16:17:43Z",
+  "lastSuccessfulUpdate": "2026-12-29T16:17:43Z",
+  "status": "partial",
   "samplePreview": false,
   "articleCount": 45,
   "publisherCount": 4,
@@ -16,10 +16,10 @@
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:44Z",
-      "lastSuccessAt": "2026-12-29T12:17:44Z",
-      "articlesRetrieved": 37,
-      "responseTimeMs": 529,
+      "lastAttemptAt": "2026-12-29T16:17:42Z",
+      "lastSuccessAt": "2026-12-29T16:17:43Z",
+      "articlesRetrieved": 38,
+      "responseTimeMs": 300,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:44Z",
-      "lastSuccessAt": "2026-12-29T12:17:44Z",
-      "articlesRetrieved": 146,
-      "responseTimeMs": 544,
+      "lastAttemptAt": "2026-12-29T16:17:42Z",
+      "lastSuccessAt": "2026-12-29T16:17:43Z",
+      "articlesRetrieved": 147,
+      "responseTimeMs": 358,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,23 +38,23 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:44Z",
-      "lastSuccessAt": "2026-12-29T12:17:44Z",
+      "lastAttemptAt": "2026-12-29T16:17:42Z",
+      "lastSuccessAt": "2026-12-29T16:17:43Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 492,
+      "responseTimeMs": 883,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2026-12-29T12:17:44Z",
-      "lastSuccessAt": "2026-12-29T12:17:45Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 806,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2026-12-29T16:17:42Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
@@ -78,15 +78,290 @@
       "imageAlt": null,
       "category": "Business",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "68b6dae79ad0d7ca6c58",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 10.08853
+      "rankingScore": 9.68044,
+      "related": []
+    },
+    {
+      "id": "fe4ad285f63a12c4b89e503a",
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "translatedTitle": null,
+      "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cjp33ynd3zd0o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T15:51:58Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "6a4f135f23f4591dbd53",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "f8ca327da043df4937adbd85",
+          "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live",
+          "translatedTitle": null,
+          "description": "UN secretary general Antonio Guterres says Trump’s use of military force against Cuba is ‘a violation of international law’ Explainer: what next for Cuba’s government? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President,",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "canonicalUrl": "https://theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-29T15:57:47Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T16:17:43Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "6a4f135f23f4591dbd53",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "un chief condemns us strikes on cuba and warns of real risk of escalation live"
+        },
+        {
+          "id": "9cf051fab8bb6619dcb53fbc",
+          "title": "Foreign Secretary Ed Miliband says UK Government cannot support Trump’s Cuba strike",
+          "translatedTitle": null,
+          "description": "‘The problems of Cuba aren’t going to be solved militarily’",
+          "url": "https://www.independent.co.uk/news/uk/home-news/cuba-uk-reaction-ed-miliband-trump-b3109434.html",
+          "canonicalUrl": "https://independent.co.uk/news/uk/home-news/cuba-uk-reaction-ed-miliband-trump-b3109434.html",
+          "sourceName": "The Independent",
+          "sourceDomain": "independent.co.uk",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-29T09:47:01Z",
+          "imageUrl": "https://static.independent.co.uk/2026/12/29/08/2026-12-29T082704Z_1958765388_RC2IHPA5O8SW_RTRMADP_3_CUBA-CRISIS-AUSTRALIA-PROTEST.JPG?width=1200&auto=webp&trim=11%2C0%2C11%2C0",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T12:17:45Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "6a4f135f23f4591dbd53",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 5.46319,
+          "normalizedTitle": "foreign secretary ed miliband says uk government cannot support trump s cuba strike",
+          "sourceQuality": 1.0
+        },
+        {
+          "id": "3b7d7ce245ba7b94f76824d5",
+          "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+          "translatedTitle": null,
+          "description": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email, free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation. More than 200 people gathered outside Sydney town hall on Tuesday evening for a snap rally calling for an end to US military action and its long-running economic bloc",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+          "canonicalUrl": "https://theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-29T08:19:45Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a2c6a987453ebb3a9d7dcdd8a32351c5",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T16:17:43Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "6a4f135f23f4591dbd53",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "pro cuba rallies held across australia to denounce us military strikes"
+        }
+      ],
+      "rankingScore": 9.20799
+    },
+    {
+      "id": "fd49c09e5cec02c6beef9508",
+      "title": "How Americans feel about Cuba strikes",
+      "translatedTitle": null,
+      "description": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwj33e3vxmglo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T15:03:20Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "c159d6d17d20d3b85b12",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "ba2fd529ef92426fe8542077",
+          "title": "Chaos erupts in Miami and beyond as Cuban Americans split over Trump’s strikes on Cuba",
+          "translatedTitle": null,
+          "description": "Cuban Americans are responding to the news of U.S. military airstrikes on their homeland with a mix of boisterous celebration and fearful concern",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cuban-americans-trump-military-strikes-b3109455.html",
+          "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/cuban-americans-trump-military-strikes-b3109455.html",
+          "sourceName": "The Independent",
+          "sourceDomain": "independent.co.uk",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-29T09:08:33Z",
+          "imageUrl": "https://static.independent.co.uk/2026/12/29/08/2026-12-29T083449Z_12183202_RC2IHPAMNLLO_RTRMADP_3_CUBA-CRISIS-AUSTRALIA-PROTEST.JPG?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T12:17:45Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "c159d6d17d20d3b85b12",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "rankingScore": 5.39625,
+          "normalizedTitle": "chaos erupts in miami and beyond as cuban americans split over trump s strikes on cuba",
+          "sourceQuality": 1.0
+        }
+      ],
+      "rankingScore": 8.71341
+    },
+    {
+      "id": "9c6bbb2f3a9b811bfe9a2a0e",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "translatedTitle": null,
+      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cq7778nxlre4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T11:19:52Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9d3ae043698221121c68",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "924fa34d076b7aacaccf0ed7",
+          "title": "Vatican publishes photos of new papal puppy Max",
+          "translatedTitle": null,
+          "description": "Pope Leo accepted white chow chow into household to foster a sense of family, Vatican media outlet says The Vatican has unveiled photographic evidence of its newest resident, a six-month-old white chow chow named Max after the pope’s Latin title pontifex maximus and born on 19 June, the anniversary of Leo’s priestly ordination. Already dubbed the papal puppy, Max also sports a pale coat and a “distinctive, lion-like mane” echoing the pontiff’s chosen name, Leo, Vatican News reported, publishing",
+          "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+          "canonicalUrl": "https://theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-29T15:24:59Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/55fa78862e52cd77059d5c8fbcf43e8db48dbb7a/320_194_1006_805/master/1006.jpg?width=140&quality=85&auto=format&fit=max&s=865eea83d7a396c9390b8bfd4d611e81",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T16:17:43Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "9d3ae043698221121c68",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "vatican publishes photos of new papal puppy max"
+        },
+        {
+          "id": "f622a3d154ae9bde06837f21",
+          "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+          "translatedTitle": null,
+          "description": "There is a new four-legged member of Pope Leo XIV’s household",
+          "url": "https://www.independent.co.uk/news/vatican-rome-benedict-xvi-rai-south-america-b3109505.html",
+          "canonicalUrl": "https://independent.co.uk/news/vatican-rome-benedict-xvi-rai-south-america-b3109505.html",
+          "sourceName": "The Independent",
+          "sourceDomain": "independent.co.uk",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2026-12-29T10:38:44Z",
+          "imageUrl": "https://static.independent.co.uk/2026/12/29/10/Vatican_Pope_9876_.jpg?width=1200&auto=webp&crop=3%3A2",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2026-12-29T12:17:45Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "9d3ae043698221121c68",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.0,
+          "normalizedTitle": "habemus canem vatican confirms chow chow puppy is part of pope leo s household"
+        }
+      ],
+      "rankingScore": 8.37961
     },
     {
       "id": "1927744c4d79270715035e39",
@@ -103,20 +378,20 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T10:51:44Z",
+      "publishedAt": "2026-12-29T12:08:45Z",
       "imageUrl": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=140&quality=85&auto=format&fit=max&s=90916d45a23375ae82e20ec061df8c63",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "39d06f6cbaf68eaaba09",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.72134
+      "rankingScore": 8.08692,
+      "related": []
     },
     {
       "id": "9abe06dca6923cd0e0b8ab10",
@@ -145,99 +420,8 @@
       "clusterId": "1f49a22cf5d663408d8c",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 8.27777
-    },
-    {
-      "id": "08538df72616e58526e82de1",
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "translatedTitle": null,
-      "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c3lyyerrvewqo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T02:51:30Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "c083170fdc83bc1f412b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "3364a8b1e6bc3d522a10cd17",
-          "title": "Why has Trump attacked Cuba and what happens next?",
-          "translatedTitle": null,
-          "description": "Trump says that the US could launch further strikes if Cuba responds to the attack",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-attack-cuba-why-us-strikes-what-next-b3109384.html",
-          "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/trump-attack-cuba-why-us-strikes-what-next-b3109384.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-29T05:23:34Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/28/07/2026-12-28T041905Z_1954565629_RC2MEPASI87V_RTRMADP_3_USA-TRUMP-TAIWAN.JPG?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-29T08:17:52Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "c083170fdc83bc1f412b",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "why has trump attacked cuba and what happens next"
-        },
-        {
-          "id": "919515fd8f835627b649e2d8",
-          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-          "translatedTitle": null,
-          "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-          "canonicalUrl": "https://bbc.co.uk/news/articles/c6d99q3lgje4o?at_campaign=rss&at_medium=RSS",
-          "sourceName": "BBC News",
-          "sourceDomain": "bbc.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-29T02:49:28Z",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-29T12:17:44Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "c083170fdc83bc1f412b",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.2,
-          "normalizedTitle": "trump said cuba s drones and weapons were a threat what do analysts believe"
-        }
-      ],
-      "rankingScore": 7.96217
+      "rankingScore": 7.80175,
+      "related": []
     },
     {
       "id": "a772a635b58c2808a64eb9d8",
@@ -266,99 +450,8 @@
       "clusterId": "6017a68f8a0cddd02a9a",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 7.84961,
+      "rankingScore": 7.53095,
       "related": []
-    },
-    {
-      "id": "9c6bbb2f3a9b811bfe9a2a0e",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "translatedTitle": null,
-      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cq7778nxlre4o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:19:52Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "e0b1eeb1d92c3343f3a3",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [
-        {
-          "id": "f622a3d154ae9bde06837f21",
-          "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-          "translatedTitle": null,
-          "description": "There is a new four-legged member of Pope Leo XIV’s household",
-          "url": "https://www.independent.co.uk/news/vatican-rome-benedict-xvi-rai-south-america-b3109505.html",
-          "canonicalUrl": "https://independent.co.uk/news/vatican-rome-benedict-xvi-rai-south-america-b3109505.html",
-          "sourceName": "The Independent",
-          "sourceDomain": "independent.co.uk",
-          "sourceCountry": "GB",
-          "editionCountry": "GB",
-          "coverageCountries": [
-            "GB"
-          ],
-          "language": "en",
-          "publishedAt": "2026-12-29T10:38:44Z",
-          "imageUrl": "https://static.independent.co.uk/2026/12/29/10/Vatican_Pope_9876_.jpg?width=1200&auto=webp&crop=3%3A2",
-          "imageAlt": null,
-          "category": "Domestic",
-          "topics": [],
-          "retrievedAt": "2026-12-29T12:17:45Z",
-          "dataSources": [
-            "publisher-rss"
-          ],
-          "clusterId": "e0b1eeb1d92c3343f3a3",
-          "translationProvider": null,
-          "translationGeneratedAt": null,
-          "sourceQuality": 1.0,
-          "normalizedTitle": "habemus canem vatican confirms chow chow puppy is part of pope leo s household"
-        }
-      ],
-      "rankingScore": 7.39495
-    },
-    {
-      "id": "dff17230b7d169bac2879a25",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "translatedTitle": null,
-      "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cqkggny12j9ro?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:22:35Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f4c6ff779257651f74cb",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.3502
     },
     {
       "id": "242d206784578fc1ce9ae39d",
@@ -387,8 +480,8 @@
       "clusterId": "492886ac9fefa29751a0",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.09415
+      "rankingScore": 6.65706,
+      "related": []
     },
     {
       "id": "9a1767af5d2e43fd14e03f7c",
@@ -417,8 +510,8 @@
       "clusterId": "2885a2820d0ec02ef000",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 7.08557
+      "rankingScore": 6.65018,
+      "related": []
     },
     {
       "id": "726533a54d3b8bce24296c68",
@@ -440,15 +533,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "f251323d9cb6c6ce0880",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.88729
+      "rankingScore": 6.50933,
+      "related": []
     },
     {
       "id": "a2c59216a667cad9bc6bcbd9",
@@ -470,23 +563,23 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "79923b8a879c708aeb21",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "rankingScore": 6.59156,
+      "rankingScore": 6.27252,
       "related": []
     },
     {
-      "id": "242f7ff7ecefcd9e89c2ab5c",
-      "title": "Man arrested over murder of woman in Dulwich",
+      "id": "3914f382dcbb9babd5013b47",
+      "title": "Woman allegedly murdered on Christmas Day named - as family pays tribute",
       "translatedTitle": null,
-      "description": "A man has been arrested on suspicion of murdering a woman in Dulwich Village in south London.",
-      "url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
-      "canonicalUrl": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
+      "description": "The family of a woman allegedly killed by her friend's partner on Christmas Day said they are \"heartbroken that she has been taken from us in this way\".",
+      "url": "https://news.sky.com/story/woman-allegedly-murdered-on-christmas-day-named-as-family-pays-tribute-13628365",
+      "canonicalUrl": "https://news.sky.com/story/woman-allegedly-murdered-on-christmas-day-named-as-family-pays-tribute-13628365",
       "sourceName": "Sky News",
       "sourceDomain": "news.sky.com",
       "sourceCountry": "GB",
@@ -495,118 +588,58 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T09:15:00Z",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-delawyk-crescent-dulwich-village_7443613.jpg?20261229114633",
+      "publishedAt": "2026-12-29T15:21:00Z",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-claire-harvey-hartlepool_7443747.jpg?20261229152720",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "8f16d5e8ba0e0e9d56dd",
+      "clusterId": "f9776e0c39845e952ea0",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.49731
+      "rankingScore": 5.72728
     },
     {
-      "id": "2ffd5b6e267c2b9041e093c6",
-      "title": "Ipswich in advanced talks with Carlos Corberan over vacant manager role",
+      "id": "da731026e9c5606272aa0026",
+      "title": "Appeal for women sexually assaulted in Canary Wharf",
       "translatedTitle": null,
-      "description": "Ipswich are on the hunt for a new manager following Gary O’Neil’s sacking",
-      "url": "https://www.independent.co.uk/sport/football/ipswich-carlos-corberan-new-manager-latest-b3109487.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/ipswich-carlos-corberan-new-manager-latest-b3109487.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmx22epywlv9o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T10:05:44Z",
-      "imageUrl": "https://static.independent.co.uk/2026/09/13/17/2294760252..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-29T12:49:24Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a82f/live/d4389750-038c-11f2-961e-b970dd85c568.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "a0563e24b7b63b69d528",
+      "clusterId": "05ea83ccf96d4b468d5c",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.49664
+      "rankingScore": 5.72392
     },
     {
-      "id": "469e8a08643f8ba21db770e9",
-      "title": "Tottenham boss Roberto De Zerbi backs ex-club Brighton as genuine title contenders",
+      "id": "e11ddc4d2433b6909b85ad1e",
+      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
       "translatedTitle": null,
-      "description": "The Seagulls could move within one point of leaders Arsenal if they win at Spurs on Tuesday night",
-      "url": "https://www.independent.co.uk/sport/football/roberto-de-zerbi-tottenham-brighton-premier-league-title-race-b3109485.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/roberto-de-zerbi-tottenham-brighton-premier-league-title-race-b3109485.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:57:56Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/09/2026-12-26T150739Z_453978751_UP1EMCQ160QHX_RTRMADP_3_SOCCER-ENGLAND-TOT-BOU.JPG?width=1200&auto=webp&trim=6%2C0%2C6%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "554c7abfd51d897d46bb",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.48263
-    },
-    {
-      "id": "63ef9e68256415f20591c66c",
-      "title": "How Trump sparked a family planning crisis in Zimbabwe: ‘Mothers spend two days walking to the clinic’",
-      "translatedTitle": null,
-      "description": "Phoebe Davis visits health workers in Matabeleland North, one of Zimbabwe’s poorest regions, and hears about their fears of what aid cuts will mean the safety of mothers and babies and the number of teenage pregnancies in the area",
-      "url": "https://www.independent.co.uk/news/world/africa/trump-family-planning-aid-cuts-zimbabwe-b3100394.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/africa/trump-family-planning-aid-cuts-zimbabwe-b3100394.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:57:12Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/10/15/29/DSC05442.jpg?width=1200&auto=webp&trim=964%2C1%2C1814%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2107236cf66ed2044572",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.48132
-    },
-    {
-      "id": "803e5f3b673d20aac669db7d",
-      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
-      "translatedTitle": null,
-      "description": "Marie Strickland worked at Lloyds in Ripley for 28 years. Now she helps customers of multiple lenders do their banking from a Cash Access UK hub On an overcast December morning in Ripley, Derbyshire, the longtime bank branch staffer Marie Strickland is helping the steady stream of people filtering into the town’s new banking hub. The 47-year-old has spent the last nine months reacquainting herself with many of the same customers she served before Lloyds bank, her employer of 28 years, closed the",
-      "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
-      "canonicalUrl": "https://theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+      "description": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said it was the victim of a cyber-attack on a “cloud testing environment”, which hosts its popular Gemini AI models over the Christmas holidays. The tech company, which is owned by Alphabet, said on Tuesday that a hacker broke into ⁠the system hosting its Gemini models on Christmas Eve and Christmas Day. They ⁠stole copies of code from two of its widely available AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -615,508 +648,358 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T09:00:45Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/7cc25ae3aaed5bfba951ba831ac75b0401c86de5/998_0_5002_4002/master/5002.jpg?width=140&quality=85&auto=format&fit=max&s=22ec6f7c9078b566af13c3f4532f3d75",
+      "publishedAt": "2026-12-29T15:15:20Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/62d2067f3b73d2faa6ae4e2941364d1e5d9fbb89/766_0_5001_4002/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=57ac0498c8276ac8af5f1b40742b6a21",
       "imageAlt": null,
-      "category": "Business",
+      "category": "Technology",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "689c45acc0e91c7178bf",
+      "clusterId": "4d986ff67f8cf20022d2",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.47296
+      "rankingScore": 5.71636
     },
     {
-      "id": "e70eff898518a5c68b05ed0a",
-      "title": "Three dead and over 1,750 US flights canceled as monster storm batters East Coast with 20-foot waves and snow",
+      "id": "55509b10ef6dc9ebff0d800a",
+      "title": "A ‘plop’ and tiny footprints: water vole scheme brings Ratty back to the Wey",
       "translatedTitle": null,
-      "description": "At least three people were killed Monday in a powerful storm that barreled through the East Coast",
-      "url": "https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Shy rodent depicted in The Wind in the Willows has returned to Hampshire and Surrey riverbanks – helped by water firm fines The tiny, star-shaped footprints in the riverbank form a little line. It is faint, but evidence enough that a famously shy semi-aquatic rodent is living once more in the banks and waters of the River Wey in Hampshire. For more than two decades, the water vole was effectively extinct in this area – their numbers driven down to nothing by predatory American mink, whose popula",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T09:50:14Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/09/2026-12-28T202245Z_838745396_RC27HPAE1G7S_RTRMADP_3_USA-WEATHER-NEW-YORK.JPG?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "c918ed30554c2a9cbacf",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.4689
-    },
-    {
-      "id": "9cf051fab8bb6619dcb53fbc",
-      "title": "Foreign Secretary Ed Miliband says UK Government cannot support Trump’s Cuba strike",
-      "translatedTitle": null,
-      "description": "‘The problems of Cuba aren’t going to be solved militarily’",
-      "url": "https://www.independent.co.uk/news/uk/home-news/cuba-uk-reaction-ed-miliband-trump-b3109434.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/cuba-uk-reaction-ed-miliband-trump-b3109434.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:47:01Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/08/2026-12-29T082704Z_1958765388_RC2IHPA5O8SW_RTRMADP_3_CUBA-CRISIS-AUSTRALIA-PROTEST.JPG?width=1200&auto=webp&trim=11%2C0%2C11%2C0",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/5e70f2f8858c3c245f76762660f93169c094b8a0/1092_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=7856358106684a1180fb8ccc29c9f4ab",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "8cdb4bb54906d581d2f7",
+      "clusterId": "1f8757adb3e5855e9a5c",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.46319
+      "rankingScore": 5.68709
     },
     {
-      "id": "e4ffc9a891af4acf1418caa3",
-      "title": "The six biggest film flops of 2026 and what Hollywood can learn from them",
+      "id": "fbc1f0fefca0b7e8e7d677c2",
+      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
       "translatedTitle": null,
-      "description": "Big‑budget misfires like Tom Cruise’s Digger and the Madden biopic show how creative control, clear storytelling and strategic franchise planning can make or break a film",
-      "url": "https://www.independent.co.uk/arts-entertainment/films/news/film-flops-2026-digger-madden-b3109447.html",
-      "canonicalUrl": "https://independent.co.uk/arts-entertainment/films/news/film-flops-2026-digger-madden-b3109447.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future Poundstretcher says it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of the budget retailer, which is owned by the US private equity firm Fortress, have filed a notice of intention to appoint administrators after failing to",
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T09:44:23Z",
-      "imageUrl": "https://static.independent.co.uk/2026/10/05/15/00/MCDDIGG_WB034.webp?width=1200&auto=webp&trim=78%2C132%2C136%2C188",
+      "publishedAt": "2026-12-29T14:57:05Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/79a5b436a11dd9349f79121c1edb154a53f7779d/57_321_3868_3094/master/3868.jpg?width=140&quality=85&auto=format&fit=max&s=49de215ef2dae1a54ab054cfa5a354c3",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a6835ecdeb5391dba987",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.68156
+    },
+    {
+      "id": "1d2a9b30b8af964de5726c22",
+      "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+      "translatedTitle": null,
+      "description": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis finds Just three petrochemical companies are responsible for over 80% of the toxic chemical pollution released by 10 of the world’s largest petrochemical companies, analysis shows. An assessment of the chemical pollution emitted from 770 facilities operated by the 10 petrochemical companies found that Ineos, Dow and BASF accounted for 82.9% of the total toxici",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:37:50Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b00e38d61342b1f47982296acded404db8047043/1005_0_6630_5303/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=eddbdafab9c3c13e9eaf01d7f1b16891",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "eaec6ffe9e73da2f0cf1",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.6455
+    },
+    {
+      "id": "257e1f96b765d8b49dc018ef",
+      "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+      "translatedTitle": null,
+      "description": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in improving air quality It is a form of death that exacts a far greater toll in reality than those we fear in our imaginations. Every year, tiny particles and toxic gases kill about 300,000 people in the EU – a figure more than 10 times greater than deaths from car crashes, 100 times greater than murders and tens of thousands of times greater than terrorist attacks. But three",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:29:51Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c27eae68e10fa4c89f72c516132e5b074ebc04c6/0_0_4776_3823/master/4776.jpg?width=140&quality=85&auto=format&fit=max&s=304315b6184dd60ab0e53a95221f6325",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "603d9a8cdfbfd4a04394",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.63073
+    },
+    {
+      "id": "7469bbb8853dc41ef5900f21",
+      "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+      "translatedTitle": null,
+      "description": "Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officer A woman who was shot and killed by a police officer outside a rural Oregon grocery store earlier this month was unarmed, lending further questions to the circumstances surrounding the shooting. Katie Timmerman, 26, was traveling to see her family in Utah on 15 December when she was killed in the parking lot of Reid’s Country Store after a confrontation with Burns county police offi",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+      "canonicalUrl": "https://theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:19:13Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/36465f632ba721332e1836113a4e2d0f70e94a8c/532_0_5293_4237/master/5293.jpg?width=140&quality=85&auto=format&fit=max&s=649da75e28ec351c795d34f0de7f7945",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8363f5049fe0cc7f618c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.61122
+    },
+    {
+      "id": "2fe1545d6527320f947ed984",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "translatedTitle": null,
+      "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T11:39:58Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ec07266c47db2d9cec3a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.61097
+    },
+    {
+      "id": "c1048462850e352b2f0bcb0b",
+      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+      "translatedTitle": null,
+      "description": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cqvggpd4z5dvo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T11:27:13Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4980/live/5b036f80-039c-11f2-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a5800ddff663abcec595",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.59101
+    },
+    {
+      "id": "f9a85a78722c547f697b8996",
+      "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+      "translatedTitle": null,
+      "description": "Running for three seasons, the HBO series starred Jeff Daniels as a staunchly centrist news anchor in a divided world Get our weekend culture and lifestyle email How did Aaron Sorkin choose to follow his staggeringly successful drama The West Wing? In 2012, he released The Newsroom. A brilliant and all-too-brief drama, set not in the White House but in a besieged cable news channel, staffed by a crew of plucky, wide-eyed idealists. Sorkin certainly has a type. Taking place between the burgeoning",
+      "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+      "canonicalUrl": "https://theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/7897e50230298158086ba46e86f7f6aec1816bb8/142_0_3900_3120/master/3900.jpg?width=140&quality=85&auto=format&fit=max&s=f2f0c948a7413be3c796ebb0358d7a0e",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "36e8a00665566a988fb5",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57813
+    },
+    {
+      "id": "6899024d1ffd9d0098e317cb",
+      "title": "My dad wasn’t the father I’d have picked. Then dementia made him lovely – just before he died | Anonymous",
+      "translatedTitle": null,
+      "description": "When he was dying and I felt nothing, a friend said to me I might not grieve for my father as a person – but the father I didn’t have “My dad died.” Whenever I say this to people, their faces and tone of voice soften instantly. And it seems the closer they are to their own fathers, the more deeply it hits. I usually follow up quickly with, “Don’t worry, I’m fine. He was not a very nice man.” Actually, I often replace “not a very nice man” with other, more unsavoury expressions. After their initi",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
+      "canonicalUrl": "https://theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/adaffe11119963f6e7046e3fe1d3de1a251fc943/437_0_4323_3459/master/4323.jpg?width=140&quality=85&auto=format&fit=max&s=98cc708bbdc369b0f0ce8c27477500ac",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d84bf7b9d38857593c60",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57813
+    },
+    {
+      "id": "032bee8ddc002a76ef95fc14",
+      "title": "From Amanda Seyfried to Jesse Eisenberg: match the celebrity to the quote they gave in 2026",
+      "translatedTitle": null,
+      "description": "Stars – they’re just like us! In that sometimes they say weird things. See if you can work out who said what … Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/amanda-seyfried-jesse-eisenberg-match-celebrity-quotes-2026",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/30/amanda-seyfried-jesse-eisenberg-match-celebrity-quotes-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b7e55f79c7c34a1089fca7ddb59246edeeff1baf/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=511ee50795aa04ff726ab1c10e4c24fc",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8abad0a8d0ee1041f8e6",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57813
+    },
+    {
+      "id": "9747f9720b1b323264920398",
+      "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+      "translatedTitle": null,
+      "description": "Australia’s museums hold some extraordinary curiosities, from a human skin-bound book to two flamingos that became unlikely LGBTQ+ icons Get our breaking news email, free app or daily news podcast The world’s first museum was in ancient Mesopotamia (modern-day Iraq and surrounding areas) and was curated by priestessand princess Ennigaldi-Nanna. About 2,500 years ago, Ennigaldi-Nanna arranged artefacts including texts, a statue of King Shulgi of Ur, and a ceremonial mace head. Continue reading...",
+      "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+      "canonicalUrl": "https://theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/416f035417e886e0f5380ee879f7d2dac5407c7f/174_0_3765_3013/master/3765.jpg?width=140&quality=85&auto=format&fit=max&s=8bab269205b94492c5557a6b3dcd25b7",
       "imageAlt": null,
       "category": "Culture",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "0fb4b4c1363945ce17d8",
+      "clusterId": "86aee3c1aa55137e51a5",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.45853
+      "rankingScore": 5.57813
     },
     {
-      "id": "408b3f9cdced754da092195a",
-      "title": "Astrid & Miyu’s Boxing Day winter sale is here – shop my top picks",
+      "id": "857c79e93d8071e638ccdea7",
+      "title": "The best money I ever spent was on a mulberry sapling. Homegrown fruit tastes like gaming the system",
       "translatedTitle": null,
-      "description": "You can save on everything from zodiac pendents to ring stacks",
-      "url": "https://www.independent.co.uk/extras/indybest/fashion-beauty/womens-accessories/astrid-miyu-jewellery-winter-sale-b3109472.html",
-      "canonicalUrl": "https://independent.co.uk/extras/indybest/fashion-beauty/womens-accessories/astrid-miyu-jewellery-winter-sale-b3109472.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:40:09Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/22/16/25/astrid-miyu-winter-sale.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "f34cc9ed550560b06b41",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.45107
-    },
-    {
-      "id": "bb9de3c8f9353eed8e366ff2",
-      "title": "Cristiano Ronaldo explains why 1,000 goals means more than the Ballon d’Or",
-      "translatedTitle": null,
-      "description": "Ronaldo sits on 992 career goals and compared the achievement of reaching four figures to winning the Champions League and Ballon d’Or",
-      "url": "https://www.independent.co.uk/sport/football/cristiano-ronaldo-goals-target-ballon-dor-career-latest-b3109459.html",
-      "canonicalUrl": "https://independent.co.uk/sport/football/cristiano-ronaldo-goals-target-ballon-dor-career-latest-b3109459.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:37:23Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/08/2026-12-23T172701Z_687059292_UP1EMCN1CH051_RTRMADP_3_SOCCER-SAUDI-AHL-NSR.JPG?width=1200&auto=webp&trim=85%2C0%2C85%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "aca5b5122f832bda6c0b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.4462
-    },
-    {
-      "id": "96316b160906edbeea1e6a66",
-      "title": "Desperate search launched after British woman, 25, disappears in LA",
-      "translatedTitle": null,
-      "description": "Danielle ‘Dannii’ Weightman was last seen on Christmas Eve",
-      "url": "https://www.independent.co.uk/news/uk/home-news/search-danielle-weightman-missing-la-b3109441.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/search-danielle-weightman-missing-la-b3109441.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:36:28Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/9/06/Screenshot-2026-12-29-at-09-09-50.png?width=1200&auto=webp&trim=0%2C4%2C426%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "d512dd3a1f751b435cb0",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.44459
-    },
-    {
-      "id": "9aa490a995a0ac4e0a4ec1f0",
-      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-      "translatedTitle": null,
-      "description": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
-      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c64gg5nzdd15o?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T05:48:49Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "9d939c91bbfddc25ef57",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.44452
-    },
-    {
-      "id": "a2be753592836d75411863da",
-      "title": "As hate crimes reach record high in Northern Ireland, Belfast is fighting back",
-      "translatedTitle": null,
-      "description": "After three years of riots in Northern Ireland that have inspired far-right actors across the UK, Bryony Gooch speaks to community leaders about Belfast coming together in the face of soaring race hate crimes",
-      "url": "https://www.independent.co.uk/news/uk/home-news/belfast-race-riots-hate-crimes-peak-b3098955.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/belfast-race-riots-hate-crimes-peak-b3098955.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:20:33Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/21/13/06/WhatsApp-Image-2026-12-19-at-20-06-18.jpeg?width=1200&auto=webp&trim=125%2C0%2C47%2C2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "329cd6795fcd0704e52e",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.41688
-    },
-    {
-      "id": "d053ef83da9c66ff5c2faa21",
-      "title": "Former world champion claims Luke Littler’s success is ‘85 per cent luck’",
-      "translatedTitle": null,
-      "description": "The two-time defending world champion is the favourite to complete a famous ‘threepeat’ at Alexandra Palace",
-      "url": "https://www.independent.co.uk/sport/darts/luke-littler-world-darts-championship-peter-wright-b3109460.html",
-      "canonicalUrl": "https://independent.co.uk/sport/darts/luke-littler-world-darts-championship-peter-wright-b3109460.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:18:09Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/28/14/4d6194a5850bedb2b243d1deda0c8064Y29udGVudHNlYXJjaGFwaSwxNzk4NTQ1MTY4-2.86933553.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "62035c8d43db94cbd6a9",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.41273
-    },
-    {
-      "id": "ed4b73c22f25ef2515d9b2b3",
-      "title": "Senior teacher sacked after suggesting he should salute the vice principal everyday",
-      "translatedTitle": null,
-      "description": "Osman Amin said his boss 'ran the college like the military'",
-      "url": "https://www.independent.co.uk/news/uk/home-news/osman-amin-capital-city-college-group-b3109454.html",
-      "canonicalUrl": "https://independent.co.uk/news/uk/home-news/osman-amin-capital-city-college-group-b3109454.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:13:17Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/9/57/Screenshot-2026-12-29-at-09-03-33.png?width=1200&auto=webp&trim=0%2C51%2C0%2C13",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "9f9bc251ef7de9d7c911",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40436
-    },
-    {
-      "id": "3fc0cc09c38fbfff33b8e7c4",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "translatedTitle": null,
-      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
-      "sourceName": "BBC News",
-      "sourceDomain": "bbc.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T05:18:53Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "1aa7e6b3239a79b009f5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.40257
-    },
-    {
-      "id": "084d2edea5c5ee6ec17297b7",
-      "title": "Willie Nelson, 93, offers secret to his long life",
-      "translatedTitle": null,
-      "description": "Grammy winner once didn’t expect to live beyond the age of 21",
-      "url": "https://www.independent.co.uk/arts-entertainment/music/news/willie-nelson-age-health-long-life-b3109445.html",
-      "canonicalUrl": "https://independent.co.uk/arts-entertainment/music/news/willie-nelson-age-health-long-life-b3109445.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:10:01Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/28/11/48/GettyImages-664930196.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "0d9daa2073680fe45c48",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.39876
-    },
-    {
-      "id": "3b368399cfaaa878f009ce04",
-      "title": "Why Mongolia’s new spiritual leader, aged 11, could raise tensions with China",
-      "translatedTitle": null,
-      "description": "The boy has been recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu",
-      "url": "https://www.independent.co.uk/news/world/asia/mongolia-spiritual-leader-china-dalai-lama-b3109446.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/asia/mongolia-spiritual-leader-china-dalai-lama-b3109446.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:09:10Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/08/download.-5.?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "c582bdd0cea214442cf7",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.3973
-    },
-    {
-      "id": "34b7857fc71540ad51588c54",
-      "title": "Pier Paolo Pasolini murder inquiry reopened in Rome amid new evidence",
-      "translatedTitle": null,
-      "description": "Italian prosecutors have launched a fresh inquiry into the 1975 killing of filmmaker Pier Paolo Pasolini, citing a previously unknown witness and unseen archival material",
-      "url": "https://www.independent.co.uk/arts-entertainment/films/news/pier-paolo-pasolini-murder-reopened-italy-b3109412.html",
-      "canonicalUrl": "https://independent.co.uk/arts-entertainment/films/news/pier-paolo-pasolini-murder-reopened-italy-b3109412.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:09:01Z",
-      "imageUrl": "https://static.independent.co.uk/2022/03/16/15/GettyImages-2672726.jpg?width=1200&auto=webp&trim=147%2C0%2C147%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "edc93b4118da8dbbd0c5",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.39705
-    },
-    {
-      "id": "825a6e1bb111df9cce788163",
-      "title": "Your financial reset plan for 2027: From budgeting to investing",
-      "translatedTitle": null,
-      "description": "The new year – if you get a bit of downtime – is the perfect moment to take stock of your financial outlook",
-      "url": "https://www.independent.co.uk/money/personal-finances-planning-budgeting-saving-investing-2027-b3101127.html",
-      "canonicalUrl": "https://independent.co.uk/money/personal-finances-planning-budgeting-saving-investing-2027-b3101127.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:08:41Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/16/11/27/iStock-2287192239.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "df82691116f57c833adc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.39648
-    },
-    {
-      "id": "ba2fd529ef92426fe8542077",
-      "title": "Chaos erupts in Miami and beyond as Cuban Americans split over Trump’s strikes on Cuba",
-      "translatedTitle": null,
-      "description": "Cuban Americans are responding to the news of U.S. military airstrikes on their homeland with a mix of boisterous celebration and fearful concern",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/cuban-americans-trump-military-strikes-b3109455.html",
-      "canonicalUrl": "https://independent.co.uk/news/world/americas/us-politics/cuban-americans-trump-military-strikes-b3109455.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T09:08:33Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/08/2026-12-29T083449Z_12183202_RC2IHPAMNLLO_RTRMADP_3_CUBA-CRISIS-AUSTRALIA-PROTEST.JPG?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "ebb20576ffcd82ea0a95",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.39625
-    },
-    {
-      "id": "4cd33b2a57317e64c14e6c8a",
-      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-      "translatedTitle": null,
-      "description": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may recognise a familiar face, even if they have not caught his appearances in the Carabao Cup this season. He was an unused member of Argentina’s squads, an active chorus-line member, at",
-      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
-      "canonicalUrl": "https://theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "description": "Planting the tree gave me a sense of agency against forces beyond my control. And you don’t have to be a gardener to grow one Get our weekend culture and lifestyle email My mulberry plant probably cost about $20 and I could only guess where I bought it as a sapling in 2021. But now that it has bloomed into a tree , I am transported to a specific time and place when I eat its fruit: inner-suburban Brisbane in the 1990s. When my best mate, Sol, and I roamed the streets of New Farm as boys, we knew",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
+      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1125,28 +1008,178 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T08:00:43Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/4c178a50d00c81b7e5a755cd565c14261782e028/337_0_2442_1953/master/2442.jpg?width=140&quality=85&auto=format&fit=max&s=79ccb74c36c9bd59df78cce7f37e03a7",
+      "publishedAt": "2026-12-29T14:00:55Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/7b9b21d69852e59b34a9f17b1793f1c330aa5e19/1198_170_6667_5334/master/6667.jpg?width=140&quality=85&auto=format&fit=max&s=9ac17e26849de21712dbbc38c1e9e9ca",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "c5546d133b9ea8715f22",
+      "clusterId": "9b0c9b8a4dca49dac3b2",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.37386
+      "rankingScore": 5.5781
     },
     {
-      "id": "6e97040bc83fe3f2f0e68f44",
-      "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+      "id": "5dab7ff1d2da9f2edd421442",
+      "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
       "translatedTitle": null,
-      "description": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_campaign=rss&at_medium=RSS",
+      "description": "A Guardian investigation over the past year shows that millions of Americans are being squeezed by tricks, traps and overcharges This story was supported and co-published by the journalism non-profit the Economic Hardship Reporting Project Last December, a mom in Virginia visited JetBlue.com to buy tickets to Puerto Rico for herself and her son. Her transaction was delayed, a lawsuit says, while she called JetBlue’s hotline for some info. By the time she returned to the website, the suit claims,",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "canonicalUrl": "https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/2204df87d816a4b71e98ddc3422c947fb985fa75/0_522_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0d9f8b0dc5cbfd67bdb41db4fb47ba36",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "16c506215261ce58f37a",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57807
+    },
+    {
+      "id": "17a8b825790b402b16e5a485",
+      "title": "UK electric car charger rollout slows for second year in a row",
+      "translatedTitle": null,
+      "description": "Firms focus on most profitable locations amid uncertainty over government’s plans for EV sales targets Britain’s rollout of electric car chargers slowed for the second year in a row in 2026, according to data which has raised concerns over the infrastructure needed to transition away from fossil fuels. The number of public chargers installed in the UK rose by 13,200 in 2026 to 129,400, according to the data company Zapmap. That represented an 11% increase, compared with a 13% rise the year befor",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9dd26bf5dbf5412c246ddc134adcd0bca751c518/0_0_5806_4645/master/5806.jpg?width=140&quality=85&auto=format&fit=max&s=22a46dcb699737e0f583640b79b31fea",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "145f9c5dc8777c10624b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57804
+    },
+    {
+      "id": "c99c147ec99571505f638e6e",
+      "title": "Black Box: The Chatbots | 14 Days | Episode 2",
+      "translatedTitle": null,
+      "description": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, believes changed their lives forever. It was from Google, inviting him to try the company’s AI chatbot, Gemini. Continue reading...",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+      "canonicalUrl": "https://theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T14:00:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "19b93d28c12d07b39d4f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57804
+    },
+    {
+      "id": "6c0a6664a52093237687e07a",
+      "title": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+      "translatedTitle": null,
+      "description": "American extends record with 74th slalom victory Paula Moltzan finishes 0.66sec behind compatriot Austria’s Raphael Haaser wins Bormio men’s super-G Mikaela Shiffrin clinched a record-extending 111th World Cup victory by winning the women’s slalom ahead of fellow American Paula Moltzan on Tuesday. It was Shiffrin’s 74th World Cup slalom triumph and 101st podium in her best discipline. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+      "canonicalUrl": "https://theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:59:07Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/1a1f714155ccfbdafe31e6821d85d7a65b63dede/619_84_4587_3671/master/4587.jpg?width=140&quality=85&auto=format&fit=max&s=2588da91988df5d7501bba1e170811b2",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f9783f917ee6c074afde",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57488
+    },
+    {
+      "id": "11a168116b725461c484a6da",
+      "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+      "translatedTitle": null,
+      "description": "Government and Ofcom asked to respond to safety concerns after Adriana Retyte took own life after viewing TikTok content about suicide A coroner has asked the government to respond to concerns that “harmful algorithms” are still pushing dangerous content to children despite new online safety laws, after a 14-year-old girl died by suicide. Adriana Retyte, a pupil at Langley school in Norfolk, died after viewing harmful online content in the week before she attempted to take her own life on 8 May",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:55:27Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6522c2778b9b52942a7af02cd5dda0507a95648a/0_156_1098_878/master/1098.jpg?width=140&quality=85&auto=format&fit=max&s=52eeac7c0abdcd52fe56f14ff26a538e",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "87ff8495669eec5b6181",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.56832
+    },
+    {
+      "id": "fdb668993a7b5f0ea924d736",
+      "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+      "translatedTitle": null,
+      "description": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cxg55y535y61o?at_campaign=rss&at_medium=RSS",
       "sourceName": "BBC News",
       "sourceDomain": "bbc.co.uk",
       "sourceCountry": "GB",
@@ -1155,238 +1188,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T04:56:34Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83d0/live/d5cf1ad0-0355-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-29T11:00:35Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7537/live/91c3c5e0-b835-11f1-b4bc-39c67eb36497.jpg",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "6468ab8dd173ec4a0d85",
+      "clusterId": "8a5d8c590681fd73548d",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.37205
+      "rankingScore": 5.55006
     },
     {
-      "id": "df0c607c6b1a0b73a9519a83",
-      "title": "Nearly two-thirds of Americans disapprove of Trump in brutal new poll led by his own campaign pollster",
+      "id": "85271e6f72f641afee5e7951",
+      "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
       "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/trump-aarp-poll-approval-rating-b3109558.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/trump-aarp-poll-approval-rating-b3109558.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T12:14:35Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/09/download.-1.?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "002bb416d6bd7b0683dc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.3433
-    },
-    {
-      "id": "9cbe7d9fd8d3b7ea8f471bcd",
-      "title": "Emmerdale star feels ‘terrible’ about romantic storyline",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/culture/emmerdale-patsy-kensit-will-ash-b3109556.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/culture/emmerdale-patsy-kensit-will-ash-b3109556.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T12:08:09Z",
-      "imageUrl": "https://static.independent.co.uk/2026/08/28/9/28/Screenshot-2026-08-28-at-10-32-00.png?width=1200&auto=webp&trim=0%2C44%2C0%2C43",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "74331a6e9d89640f3896",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.33028
-    },
-    {
-      "id": "84c19756cf7e06c71cd0ed45",
-      "title": "Poundstretcher stores to remain open as chain confirms administration",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/poundstretcher-job-cuts-risk-administration-b3109554.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/poundstretcher-job-cuts-risk-administration-b3109554.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T12:07:00Z",
-      "imageUrl": "https://static.independent.co.uk/2026/05/07/13/07132815-85d3c98a-6704-4ae1-aa33-d753dfc479aa.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "8cd7e08177158a926a2c",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.32796
-    },
-    {
-      "id": "5c6bf0cb581eee569b103a39",
-      "title": "Jeremy Clarkson shoots singer’s albums over beer feud",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/culture/jeremy-clarkson-james-blunt-album-shooting-b3109547.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/culture/jeremy-clarkson-james-blunt-album-shooting-b3109547.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T12:06:20Z",
-      "imageUrl": "https://static.independent.co.uk/2026/09/10/07/d3d037194a3b3db01eed3360dc42f852Y29udGVudHNlYXJjaGFwaSwxNzg5MTA3Mjg4-2.85194308.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "5390d70dc54c2a45835b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.32661
-    },
-    {
-      "id": "5cf467a3640baef1e53ba62c",
-      "title": "Former Trump loyalist calls him a ‘complete narcissist’ and says GOP is doomed in 2028",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/marjorie-greene-trump-cuba-strikes-b3109550.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/marjorie-greene-trump-cuba-strikes-b3109550.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T12:00:23Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/10/2311019367..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "cc08993ff754f7d8bf87",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.31466
-    },
-    {
-      "id": "75f891ef7308b68704b8f312",
-      "title": "Everything we know about the Nigeria plane crash that killed four",
-      "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/nigeria-owerri-plane-crash-why-b3109538.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/nigeria-owerri-plane-crash-why-b3109538.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T11:57:25Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/11/2026-12-29T115408Z_208934196_RC2IHPAPCNMR_RTRMADP_3_NIGERIA-PLANE-CRASH.JPG?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "2e411dfa05ccde5933fc",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.30872
-    },
-    {
-      "id": "d72d843fa206f3617a0d3a70",
-      "title": "These foods contain a key mineral that eases gut inflammation, study shows",
-      "translatedTitle": null,
-      "description": "Mineral found in Brazil nuts, seafood and eggs helps body recover from flare-ups associated with inflammatory bowel disease",
-      "url": "https://www.independent.co.uk/news/science/mineral-gut-inflammation-irritable-bowel-b3109401.html",
-      "canonicalUrl": "https://independent.co.uk/news/science/mineral-gut-inflammation-irritable-bowel-b3109401.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
-      "sourceCountry": "GB",
-      "editionCountry": "GB",
-      "coverageCountries": [
-        "GB"
-      ],
-      "language": "en",
-      "publishedAt": "2026-12-29T08:14:36Z",
-      "imageUrl": "https://static.independent.co.uk/2026/01/05/22/53/iStock-1628291772.jpeg?width=1200&auto=webp&trim=48%2C0%2C49%2C0",
-      "imageAlt": null,
-      "category": "Domestic",
-      "topics": [],
-      "retrievedAt": "2026-12-29T08:17:52Z",
-      "dataSources": [
-        "publisher-rss"
-      ],
-      "clusterId": "4e653e75697f138de52b",
-      "translationProvider": null,
-      "translationGeneratedAt": null,
-      "rankingScore": 5.30629,
-      "related": []
-    },
-    {
-      "id": "3324a85d903adf11bf1451bb",
-      "title": "The relationship that made me: Miriam, my fitness instructor, who taught me the secret of commitment",
-      "translatedTitle": null,
-      "description": "I first went to her class when I was 19 – and more than three decades on, I still haven’t found anyone like her. She makes aerobics feel like a club night with your best friends The first time I went to Miriam’s group fitness class was as an exercise-avoidant 19-year-old. The last time I went was earlier this week, as a 53-year-old who loves movement-to-music workouts. I’ve been going to her classes for more than three decades because Miriam, as a fitness instructor, has not only shown me the sh",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-relationship-that-made-me-miriam-my-fitness-instructor-who-taught-me-the-secret-of-commitment",
-      "canonicalUrl": "https://theguardian.com/lifeandstyle/2026/dec/29/the-relationship-that-made-me-miriam-my-fitness-instructor-who-taught-me-the-secret-of-commitment",
+      "description": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump administration against Cuba, the response of US allies has again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted. There were nuances in the responses, revealing something of national poli",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1395,28 +1218,28 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T07:00:44Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/4778f4a87f7f1baed1f31247448129b40d79928d/0_0_2500_2000/master/2500.png?width=140&quality=85&auto=format&fit=max&s=ca25c5f9db21e75afb51bfe5585cfcd0",
+      "publishedAt": "2026-12-29T13:28:39Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=48586c130dbda3fe1ede2f83e5c30328",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "a8d8d6e34e92d425c711",
+      "clusterId": "49fe4ccc26abfe14a0ff",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.28018
+      "rankingScore": 5.52106
     },
     {
-      "id": "3d41ae5e7e84e70814697b59",
-      "title": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
+      "id": "cf7a12ef2cd120ca23a69dfe",
+      "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
       "translatedTitle": null,
-      "description": "A grieving mother harvests her dead son’s sperm in a comic satire that speaks to our times Bad mothers stalk through literature, overprotecting and neglecting their children by turns. In her polemical essay Mothers, Jacqueline Rose challenges our tendency to blame mothers, making them the objects of “licensed cruelty”. Now a pretty terrible mother is at the heart of Augustine Cerf’s funny, savage, tender debut novel: a plot-driven riff on our contemporary moment, in which a mother is so consumed",
-      "url": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
-      "canonicalUrl": "https://theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+      "description": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to population projections. According to analysis by the accountancy firm PwC, the overall UK population is on track to rise by 47,000 in the year to June 2027, the smallest annual increase this century. Co",
+      "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
       "sourceName": "The Guardian",
       "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
@@ -1425,80 +1248,350 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T07:00:42Z",
-      "imageUrl": "https://i.guim.co.uk/img/media/4e194021d0e7f46fa585039cffc47b7a310a1d23/18_696_1976_1579/master/1976.jpg?width=140&quality=85&auto=format&fit=max&s=06d24c0d7eee90f30b5e16ba40b3ed4f",
+      "publishedAt": "2026-12-29T13:01:56Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/30ff7e27214885ae2a703eef7d6b4ac7e5f6a5b0/497_216_2668_2134/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=1eb208b5fb2a678121f8646764b18342",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:44Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "afe54bec90eaa635a870",
+      "clusterId": "d0add5b33558a7ad37b5",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.28013
+      "rankingScore": 5.47509
     },
     {
-      "id": "ee2772a5849598766c549302",
-      "title": "UK’s new smoking ban explained - including whether vapes are exempt",
+      "id": "ed52e70debf692916d1994d0",
+      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
       "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/uk-smoking-ban-january-2027-b3109502.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/uk-smoking-ban-january-2027-b3109502.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next. Trump said on Monday that his secretary of state, Marco Rubio, had presented Havana with “the outline of our vision for how to achieve a new and free future for the Cuban people”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "canonicalUrl": "https://theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T11:27:16Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/28/11/c5cf335678281982f74e2fe065d6a6aeY29udGVudHNlYXJjaGFwaSwxNzk4NDczODAw-2.16025391.jpg?width=1200&auto=webp&crop=3%3A2",
+      "publishedAt": "2026-12-29T13:00:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=140&quality=85&auto=format&fit=max&s=0083997e75925666acbcbdd0556d6289",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "aaa83dc68112a3ba267c",
+      "clusterId": "1bb06a879a4bec978d54",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.24929
+      "rankingScore": 5.47334
     },
     {
-      "id": "bab879dd20055d293e28c0ab",
-      "title": "Brigitte Bardot’s partner hits man with stick in inheritance row",
+      "id": "b067d5d0c90cd243aa67a19f",
+      "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
       "translatedTitle": null,
-      "description": null,
-      "url": "https://www.independent.co.uk/bulletin/news/max-guazzini-brigitte-bardot-d-ormale-b3109501.html",
-      "canonicalUrl": "https://independent.co.uk/bulletin/news/max-guazzini-brigitte-bardot-d-ormale-b3109501.html",
-      "sourceName": "The Independent",
-      "sourceDomain": "independent.co.uk",
+      "description": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 December The father of a girl who died after crossing the Channel in a small boat said she would definitely be alive today if refugee family reunion had not been suspended last year. It is the first death of an asylum seeker and a child that can be linked to the closure of a legal arrival route for refugees. The father asked for his family not to be identified but confirmed his 11-year-old daughter was cal",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
+      "canonicalUrl": "https://theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
       "sourceCountry": "GB",
       "editionCountry": "GB",
       "coverageCountries": [
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2026-12-29T11:26:57Z",
-      "imageUrl": "https://static.independent.co.uk/2026/12/29/09/2310597315..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-29T13:00:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/9cf518498e1a83e5afde1061d1c7b809542a1ced/0_256_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=6137af0c31eb0b9bbc7d1ffb61264d16",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2026-12-29T12:17:45Z",
+      "retrievedAt": "2026-12-29T16:17:43Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "43409019801cefa21f5b",
+      "clusterId": "4aeb7d9af059e670e3cc",
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 5.24867
+      "rankingScore": 5.47334
+    },
+    {
+      "id": "65521c7b4dc7bb8e6f15f79a",
+      "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+      "translatedTitle": null,
+      "description": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile up The first steelworks that Sanjeev Gupta bought in the UK was in Newport, south Wales. In 2015, VIPs gathered at a champagne reception at his nearby mansion to celebrate the start of production, with dancing, fireworks and a steel sculpture of the Hindu god Ganesh to bring good luck. Gupta was in ebullient mood. “This concept that UK steel is not competitive is a complete mi",
+      "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+      "canonicalUrl": "https://theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:00:54Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/b8adb6c17f1c5b1839776022ab87ad4590ee22bb/0_1982_3840_3072/master/3840.jpg?width=140&quality=85&auto=format&fit=max&s=fca682dff8790d9f008f4e84dc8fc8e3",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "92392b6500d6e87cba1c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.47334
+    },
+    {
+      "id": "f609ce86b99ffb68d61a52ec",
+      "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+      "translatedTitle": null,
+      "description": "From a Minehead dance duo to a Korean mega boyband, music fans share their favourite LPs of 2026 As well as compiling a list of the year’s top 50 albums, the Guardian asked readers to name their favourite LP of 2026. Of the more than 350 people’s responses via an online callout, some tallied with our writers’ choices such as Olivia Rodrigo, Michael Kiwanuka, Fontaines DC, Aldous Harding and Charli xcx. However, many others wanted to shine a light on other, sometimes overlooked, releases. Here ar",
+      "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+      "canonicalUrl": "https://theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:00:53Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/6f5f6ce321f4f594c71042074e268f2dcbb2cbfe/589_0_4988_3991/master/4988.jpg?width=140&quality=85&auto=format&fit=max&s=4e7fc7c98a31d7c545721f40a7a8dc63",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4602db23c7dc57c12d73",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.47331
+    },
+    {
+      "id": "a7c8af051da51e4cbd2e5507",
+      "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+      "translatedTitle": null,
+      "description": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer be ignored It was a simple “thank you” sign held up by a group of children that gave the British lawyer Philippe Sands a timely reminder that international law, under assault from the highest levels of world leadership, can provide hope. That sign arrived on his mobile phone from the Rohingya refugee camps of Banglades",
+      "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+      "canonicalUrl": "https://theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:00:52Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/80e90ad693cb80b0fb2356052effceebcf449fdb/1459_514_6238_4990/master/6238.jpg?width=140&quality=85&auto=format&fit=max&s=06b6e0aff98d56beb8861173e4849b71",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "754ec79c7f7ad815973e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.47328
+    },
+    {
+      "id": "8d0832aca1500e3581e25432",
+      "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+      "translatedTitle": null,
+      "description": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead At any point in the last 13 years, if you had asked me what I thought I would be doing in the next instalment of Grand Theft Auto, I would have said robbing banks, stealing cars, planning heists and many other gargantuan criminal acts. But I’ve now clocked about 70 hours in the game, and what have I done? Very few crimes. Instead I h",
+      "url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+      "canonicalUrl": "https://theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:00:52Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b06328bbdbad065c2e9a2755223d1f06",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "7cb3096f65fcde6b360c",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.47328
+    },
+    {
+      "id": "f38909da7ed5d5eb65a405cf",
+      "title": "‘Extra marks for a screw cap’: the best New Year’s Eve party wines",
+      "translatedTitle": null,
+      "description": "Someone will always bring the fizz, so concentrate on serving up gluggable, unpretentious reds and whites There’s nothing I love more than coming up with a title, so the naming of a child-free festive party was a fun task. Sleigh queen? Too try-hard. Feliz NaviDads left the mums out in the cold. Or, a friend’s idea, bubbles and Bublé, which is annoyingly brilliant, though it does promise sparkling wine. Much as I love a party fuelled by fizz, the cost can add up. Party wine is all about price –",
+      "url": "https://www.theguardian.com/food/2026/dec/29/our-pick-of-new-years-eve-party-wines",
+      "canonicalUrl": "https://theguardian.com/food/2026/dec/29/our-pick-of-new-years-eve-party-wines",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T13:00:51Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f9e266cf44e3bb4f982367d92fb3d85e4a251bad/794_71_3866_3093/master/3866.jpg?width=140&quality=85&auto=format&fit=max&s=b0551de954cc0be6a300c841136f2b24",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1405b927461c106b1aee",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.47326
+    },
+    {
+      "id": "6b0bd3b9b297e7e53c98e6e8",
+      "title": "Australian rules player Impey dies in boat accident",
+      "translatedTitle": null,
+      "description": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
+      "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T09:48:37Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a57/live/f3cb76b0-0363-11f2-aad7-afc42b7c34d6.jpg",
+      "imageAlt": null,
+      "category": "Sports",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ca44791dc8084369da15",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.44434
+    },
+    {
+      "id": "30221ed031e3930abdc35108",
+      "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+      "translatedTitle": null,
+      "description": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates say For the first time in modern history, a family of barn owls took up residence in Manhattan in October, exciting avid birdwatchers, known as birders, and non-birders alike. The nest, located in a water tower on the Upper West Side, drew crowds – often holding up cameras or phones to capture it. Social media pages dedicated to birdwatching in New York City, including the New York",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+      "canonicalUrl": "https://theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T12:41:20Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/67261c29bf7c4d3827fa8d34b683eb23cf271ca9/541_0_3501_2801/master/3501.jpg?width=140&quality=85&auto=format&fit=max&s=c46c716818b53c8f698e67b7d0997659",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d6338b7294445027e2e9",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.44042
+    },
+    {
+      "id": "f13f665c8e048ffe356f0778",
+      "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+      "translatedTitle": null,
+      "description": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities Do people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence or deranged killers? For some the answer is yes, but the real reason readers love crime fiction, research shows, is far more profound: we want to understand life. “People often assume readers are attracted to crime fiction because of the crime itself,” said Min Yong, a psycholog",
+      "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+      "canonicalUrl": "https://theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T12:04:52Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/dcbc4152da36eb018e1915654985e18aeba63814/107_0_2951_2362/master/2951.jpg?width=140&quality=85&auto=format&fit=max&s=033b93aaeb263d9475e7c45e719947e4",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "73f0f998a834508d1404",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.38065
+    },
+    {
+      "id": "ef251693476dbb5a3393b4d7",
+      "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+      "translatedTitle": null,
+      "description": "Ahead of the US singer’s 100th birthday, we celebrate an extraordinary career – from Porgy and Bess to Puccini, and an unforgettable moment of patriotism On 23 January 1955, NBC Opera Theater presented Puccini’s Tosca. It starred Leontyne Price – the first time a Black singer had performed a leading opera role on US television. At the time, several NBC affiliate stations in the south, including in Price’s home state of Mississippi, refused to air the broadcast because it featured a Black woman o",
+      "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "canonicalUrl": "https://theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2026-12-29T12:00:51Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/c802293870015e5eda116a74b6438a336b49b4bb/0_169_2023_1617/master/2023.jpg?width=140&quality=85&auto=format&fit=max&s=47fccc1ac65ab3f47d8bafc1ce61585f",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2026-12-29T16:17:43Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9e0cc2a976d911ced77b",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.37418
     }
   ]
 }
