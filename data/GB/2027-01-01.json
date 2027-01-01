@@ -4,22 +4,22 @@
   "countryName": "United Kingdom",
   "timeZone": "Europe/London",
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T00:18:01Z",
-  "lastAttemptAt": "2027-01-01T00:18:01Z",
-  "lastSuccessfulUpdate": "2027-01-01T00:18:01Z",
-  "status": "current",
+  "generatedAt": "2027-01-01T04:18:05Z",
+  "lastAttemptAt": "2027-01-01T04:18:05Z",
+  "lastSuccessfulUpdate": "2027-01-01T04:18:05Z",
+  "status": "partial",
   "samplePreview": false,
-  "articleCount": 14,
-  "publisherCount": 3,
+  "articleCount": 29,
+  "publisherCount": 4,
   "sourceHealth": [
     {
       "sourceId": "bbc-news",
       "sourceName": "BBC News",
       "status": "success",
-      "lastAttemptAt": "2027-01-01T00:18:00Z",
-      "lastSuccessAt": "2027-01-01T00:18:00Z",
-      "articlesRetrieved": 41,
-      "responseTimeMs": 353,
+      "lastAttemptAt": "2027-01-01T04:18:03Z",
+      "lastSuccessAt": "2027-01-01T04:18:04Z",
+      "articlesRetrieved": 36,
+      "responseTimeMs": 376,
       "errorType": null,
       "errorMessage": null
     },
@@ -27,10 +27,10 @@
       "sourceId": "guardian-uk",
       "sourceName": "The Guardian",
       "status": "success",
-      "lastAttemptAt": "2027-01-01T00:18:00Z",
-      "lastSuccessAt": "2027-01-01T00:18:00Z",
+      "lastAttemptAt": "2027-01-01T04:18:03Z",
+      "lastSuccessAt": "2027-01-01T04:18:04Z",
       "articlesRetrieved": 143,
-      "responseTimeMs": 402,
+      "responseTimeMs": 390,
       "errorType": null,
       "errorMessage": null
     },
@@ -38,29 +38,59 @@
       "sourceId": "sky-news-home",
       "sourceName": "Sky News",
       "status": "success",
-      "lastAttemptAt": "2027-01-01T00:18:00Z",
-      "lastSuccessAt": "2027-01-01T00:18:00Z",
+      "lastAttemptAt": "2027-01-01T04:18:03Z",
+      "lastSuccessAt": "2027-01-01T04:18:04Z",
       "articlesRetrieved": 10,
-      "responseTimeMs": 516,
+      "responseTimeMs": 580,
       "errorType": null,
       "errorMessage": null
     },
     {
       "sourceId": "independent-uk",
       "sourceName": "The Independent",
-      "status": "success",
-      "lastAttemptAt": "2027-01-01T00:18:00Z",
-      "lastSuccessAt": "2027-01-01T00:18:00Z",
-      "articlesRetrieved": 100,
-      "responseTimeMs": 365,
-      "errorType": null,
-      "errorMessage": null
+      "status": "failed",
+      "lastAttemptAt": "2027-01-01T04:18:03Z",
+      "lastSuccessAt": null,
+      "articlesRetrieved": 0,
+      "responseTimeMs": null,
+      "errorType": "RuntimeError",
+      "errorMessage": "Client error '429 ' for url 'https://www.independent.co.uk/rss' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "articles": [
     {
-      "id": "a25d2acabd5bad14a69d86ba",
-      "title": "UK, Europe, Middle East and Africa welcome in 2027 as world celebrates New Year’s Eve – live",
+      "id": "63e6bd5d23e953950ed9130a",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "translatedTitle": null,
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T04:10:27Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "f277e3e5d2cd404db339",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 9.14449
+    },
+    {
+      "id": "d3d6c05d2d71616f86430d7d",
+      "title": "Rio, UK, Europe and Middle East welcome in 2027 as world celebrates New Year’s Eve – live",
       "translatedTitle": null,
       "description": "Millions around the world celebrate new year with street parties and fireworks We now have some early images of the New Year’s Eve fireworks display in Auckland, New Zealand: Turning to Ukraine, where Moscow and Kyiv have begun a 48-hour ceasefire today to mark the new year. Continue reading...",
       "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
@@ -73,18 +103,19 @@
         "GB"
       ],
       "language": "en",
-      "publishedAt": "2027-01-01T00:07:39Z",
+      "publishedAt": "2027-01-01T03:38:09Z",
       "imageUrl": "https://i.guim.co.uk/img/media/b0de17ddb9da135c8fb2f5bfa6f15c3bb9fd0869/978_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=420f1a85011ddb140b59dddd73afd87d",
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
-      "clusterId": "151b032d1a683a16971e",
+      "clusterId": "3f7dedb6041ced229937",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 8.51013,
       "related": [
         {
           "id": "f2420e22f818c42d39d4ab4a",
@@ -110,17 +141,167 @@
           "dataSources": [
             "publisher-rss"
           ],
-          "clusterId": "151b032d1a683a16971e",
+          "clusterId": "3f7dedb6041ced229937",
           "translationProvider": null,
           "translationGeneratedAt": null,
           "sourceQuality": 1.0,
           "normalizedTitle": "new year revellers see in 2027 with fireworks drinking and parties across uk"
         }
-      ],
-      "rankingScore": 8.91897
+      ]
     },
     {
-      "id": "cfe1fd175f50f6479cda6817",
+      "id": "86e346697b39d8f929955830",
+      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "translatedTitle": null,
+      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/weather/articles/crvgg8jelg1xo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T04:01:24Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "ef3788ab4997a63791af",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.42626
+    },
+    {
+      "id": "661793212241e5bd538f8414",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "translatedTitle": null,
+      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T02:52:11Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "fb7806709b4517390f50",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.29179
+    },
+    {
+      "id": "798ad42b1212b8b04592141e",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "translatedTitle": null,
+      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmwyynz2qyvlo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T01:08:55Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "68ea2b2444ffc4ac124e",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [
+        {
+          "id": "7b3bc51111443a28edcc7430",
+          "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+          "translatedTitle": null,
+          "description": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago. On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury.",
+          "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+          "canonicalUrl": "https://theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+          "sourceName": "The Guardian",
+          "sourceDomain": "theguardian.com",
+          "sourceCountry": "GB",
+          "editionCountry": "GB",
+          "coverageCountries": [
+            "GB"
+          ],
+          "language": "en",
+          "publishedAt": "2027-01-01T03:16:35Z",
+          "imageUrl": "https://i.guim.co.uk/img/media/fa25ebb10986dbe45c0061ad716e9f8b45c6ad89/0_122_3194_2556/master/3194.jpg?width=140&quality=85&auto=format&fit=max&s=0a41bd7b2ea3ecbdb46dd34287ccd53b",
+          "imageAlt": null,
+          "category": "Domestic",
+          "topics": [],
+          "retrievedAt": "2027-01-01T04:18:04Z",
+          "dataSources": [
+            "publisher-rss"
+          ],
+          "clusterId": "68ea2b2444ffc4ac124e",
+          "translationProvider": null,
+          "translationGeneratedAt": null,
+          "sourceQuality": 1.05,
+          "normalizedTitle": "kiefer sutherland charged with three misdemeanors after alleged assault of uber driver"
+        }
+      ],
+      "rankingScore": 7.15651
+    },
+    {
+      "id": "666aca29eb1ce9f2483958ba",
+      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+      "translatedTitle": null,
+      "description": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6lyywgkd0jjo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T00:23:20Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc5/live/c3f183d0-0534-11f2-99bc-6bc8f8b395ce.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9ff60de88d54537b7d53",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 7.0302
+    },
+    {
+      "id": "6dd140f0b6217693e5587544",
       "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
       "translatedTitle": null,
       "description": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
@@ -139,7 +320,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -147,7 +328,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.45429
+      "rankingScore": 7.01694
     },
     {
       "id": "0690e9be49f5ea386b576263",
@@ -169,7 +350,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -177,7 +358,7 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.43058
+      "rankingScore": 6.99796
     },
     {
       "id": "8323a09bc824a9539a2a5503",
@@ -206,8 +387,38 @@
       "clusterId": "263076841b43ea926aa2",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.98461,
+      "related": []
+    },
+    {
+      "id": "85f3a0be63325df0744d2eb4",
+      "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+      "translatedTitle": null,
+      "description": "Both sides made modest territorial gains at different points during the year, ending with a virtually static frontline. What we know on day 1,773 Russia made almost no advances in Ukraine in 2026, as Ukrainian forces retook substantial territory, an Agence France-Presse analysis of data from the Institute for the Study of War (ISW) has found. Russian forces gained less than 70 sq km (27 sq miles) in Ukraine over the year, roughly equivalent to the average area of a district in Kyiv, according to",
+      "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+      "canonicalUrl": "https://theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+      "sourceName": "The Guardian",
+      "sourceDomain": "theguardian.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T01:10:10Z",
+      "imageUrl": "https://i.guim.co.uk/img/media/f4e54bfe3a0436ed25d79eece732cb3c2e345c97/906_0_5771_4617/master/5771.jpg?width=140&quality=85&auto=format&fit=max&s=f60c63861b8abca9443a2cf30e943179",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8d47a01376cf456f14cd",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.4164
+      "rankingScore": 6.83865
     },
     {
       "id": "085aa3baad254149420c1f78",
@@ -236,8 +447,218 @@
       "clusterId": "21237521c0cce295ddce",
       "translationProvider": null,
       "translationGeneratedAt": null,
+      "rankingScore": 6.65513,
+      "related": []
+    },
+    {
+      "id": "96986643f11a815106c9e00e",
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "translatedTitle": null,
+      "description": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cxlyyqglyr4jo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T02:07:11Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "14064e9ca2ae62c6d68f",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 7.09202
+      "rankingScore": 5.85887
+    },
+    {
+      "id": "50b96ae58b4ff77577c5460a",
+      "title": "'They only want change' - One Cuban's hope for the future of the island",
+      "translatedTitle": null,
+      "description": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+      "url": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/videos/c6j99epwepd4o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T02:05:31Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5bb/live/70729100-0547-11f2-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "d238ecf2a704b627eedb",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.85586
+    },
+    {
+      "id": "e4c2b3d8d3ef43916e85a9d5",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "translatedTitle": null,
+      "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw0778394981o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T01:43:18Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "1c4c042aeb96f83497c3",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.81624
+    },
+    {
+      "id": "949366650fc1c20aa2ed3d63",
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
+      "translatedTitle": null,
+      "description": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cq23jm3lde5vo?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T01:43:13Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "9860334fe2933026efd8",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.8161
+    },
+    {
+      "id": "e3a8091ae8fc80727ff4cc66",
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "translatedTitle": null,
+      "description": "Here is what you need to know about the payment that millions will receive from January.",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c35yn8x748e9o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T01:36:19Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c06e/live/66b0c920-d2ed-11f1-8d86-83eebc838351.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "8ce0a519c6fac0d8af70",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80396
+    },
+    {
+      "id": "a3c18882c7bee3d1711c7f4a",
+      "title": "Four things to consider as energy prices soar",
+      "translatedTitle": null,
+      "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crm4rygl4m3o?at_campaign=rss&at_medium=RSS",
+      "sourceName": "BBC News",
+      "sourceDomain": "bbc.co.uk",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T01:34:37Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "4ba76152b5d82070aab0",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.80098
+    },
+    {
+      "id": "7ac8685c4da9c05c1908e82e",
+      "title": "Obese toddlers getting hospital care at highest level in a decade",
+      "translatedTitle": null,
+      "description": "Rising numbers of obese toddlers are being treated in English hospitals.",
+      "url": "https://news.sky.com/story/obese-toddlers-getting-hospital-care-at-highest-level-in-a-decade-13629011",
+      "canonicalUrl": "https://news.sky.com/story/obese-toddlers-getting-hospital-care-at-highest-level-in-a-decade-13629011",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T03:42:00Z",
+      "imageUrl": "https://e3.365dm.com/27/01/1920x1080/skynews-junk-food-obesity_7445455.jpg?20270101034525",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "3be93cc4aa3862d2f977",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.7677
     },
     {
       "id": "d9304d5c3dc02a453f620782",
@@ -259,15 +680,15 @@
       "imageAlt": null,
       "category": "Sports",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "bca42f2050e4aaa48fc8",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 6.15376
+      "rankingScore": 5.7225,
+      "related": []
     },
     {
       "id": "03663c19648a9273e9a47263",
@@ -289,7 +710,7 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
@@ -297,7 +718,67 @@
       "translationProvider": null,
       "translationGeneratedAt": null,
       "related": [],
-      "rankingScore": 6.08078
+      "rankingScore": 5.64812
+    },
+    {
+      "id": "942e3d26d846f3cddc6f3c5a",
+      "title": "Energy price cap jumps 26% - and may not fall for some time yet",
+      "translatedTitle": null,
+      "description": "The energy price cap has jumped by 26% - just as the UK gets to grips with the wintry effects of Storm Eric.",
+      "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978",
+      "canonicalUrl": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T02:30:00Z",
+      "imageUrl": "https://e3.365dm.com/25/01/1920x1080/skynews-cost-of-living-energy-price-cap_6789796.png?20250102121246",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a633cdcfcbe5e0c0a652",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.63048
+    },
+    {
+      "id": "29eceb650f7447158f9a7696",
+      "title": "Millions of Britons banned from ever buying tobacco from today",
+      "translatedTitle": null,
+      "description": "A new law has come into force making it illegal to sell tobacco to anyone born on or after 1 January 2009.",
+      "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967",
+      "canonicalUrl": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967",
+      "sourceName": "Sky News",
+      "sourceDomain": "news.sky.com",
+      "sourceCountry": "GB",
+      "editionCountry": "GB",
+      "coverageCountries": [
+        "GB"
+      ],
+      "language": "en",
+      "publishedAt": "2027-01-01T02:01:00Z",
+      "imageUrl": "https://e3.365dm.com/23/07/1920x1080/skynews-smoking-cigarette_6219189.jpg?20240101112744",
+      "imageAlt": null,
+      "category": "Domestic",
+      "topics": [],
+      "retrievedAt": "2027-01-01T04:18:04Z",
+      "dataSources": [
+        "publisher-rss"
+      ],
+      "clusterId": "a7bf78909075855149c7",
+      "translationProvider": null,
+      "translationGeneratedAt": null,
+      "related": [],
+      "rankingScore": 5.57774
     },
     {
       "id": "69cc2b8a3b23c7031f541dab",
@@ -319,15 +800,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "2e7975f874624a0c7a4f",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80573
+      "rankingScore": 5.37407,
+      "related": []
     },
     {
       "id": "595ecece9c4ee2421fc5cd77",
@@ -349,15 +830,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "0399a42d31353c5263c0",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80569
+      "rankingScore": 5.37405,
+      "related": []
     },
     {
       "id": "cff1fd8ed869a2d896298cac",
@@ -379,15 +860,15 @@
       "imageAlt": null,
       "category": "Domestic",
       "topics": [],
-      "retrievedAt": "2027-01-01T00:18:00Z",
+      "retrievedAt": "2027-01-01T04:18:04Z",
       "dataSources": [
         "publisher-rss"
       ],
       "clusterId": "4458872b0d675b78483e",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.80376
+      "rankingScore": 5.3725,
+      "related": []
     },
     {
       "id": "222b91c7e894328bf0eb403b",
@@ -416,8 +897,8 @@
       "clusterId": "16cab4b37fbbe8c09262",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71666
+      "rankingScore": 5.28482,
+      "related": []
     },
     {
       "id": "84506c041111a5dab93cf117",
@@ -446,8 +927,8 @@
       "clusterId": "0c505d0742a1bbc333d3",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71616
+      "rankingScore": 5.28442,
+      "related": []
     },
     {
       "id": "fd86190d100f39f018c51e97",
@@ -476,8 +957,8 @@
       "clusterId": "ddfcf9cd09573dec2578",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71559
+      "rankingScore": 5.28397,
+      "related": []
     },
     {
       "id": "fc64ea9c35710619c9c65d97",
@@ -506,8 +987,8 @@
       "clusterId": "05b517062cd89aa280c0",
       "translationProvider": null,
       "translationGeneratedAt": null,
-      "related": [],
-      "rankingScore": 5.71559
+      "rankingScore": 5.28397,
+      "related": []
     }
   ]
 }
